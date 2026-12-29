@@ -66,6 +66,7 @@ To follow the OS setting instead, use `darkModeSelector: 'system'` and drop the 
 | Persona 5 Royal                   | `/p5r`   | `src/app/games/p5r`  | `public/data/p5r/`   |
 | Persona 4 Golden                  | `/p4g`   | `src/app/games/p4g`  | `public/data/p4g/`   |
 | Persona 3 Reload                  | `/p3r`   | `src/app/games/p3r`  | `public/data/p3r/`   |
+| Persona Q: Shadow of the Labyrinth | `/pq`   | `src/app/games/pq`   | `public/data/pq/`    |
 | Shin Megami Tensei III: Nocturne  | `/smt3`  | `src/app/games/smt3` | `public/data/smt3/`  |
 
 Each game is a self-contained folder registered in `src/app/games/game.registry.ts`; the shell,
@@ -102,6 +103,16 @@ a skill-aware route finder, the arcana chart, a compendium with export/import, a
 It wears the Abyss skin: deep water, light from the surface, and the result as a white card that
 surfaces.
 
+The PQ companion covers all 190 personas (the HP and SP each adds, the skill elements it can inherit,
+learn-sets), 384 skills, 91 shadows and FOEs (damage taken per element, ailment and bind chances,
+drops, labyrinth floors; bosses are not in the source data), a fusion calculator (pairs, triples and
+the nine special recipes; reverse lists every pair and, on request, every triple), a skill-aware
+route finder that uses triples for the arcana two personas can't reach, both arcana charts, a
+compendium with export/import, and its own settings (level cap, request and DLC unlock groups). It
+wears the Two Teams skin: a screen split between Persona 3 blue and Persona 4 yellow. The P3/P4 team
+switch in the header recolours it. That switch comes from `GameTheme.variants`, which any game can
+declare; the choice is stored per game and applied before the first paint.
+
 Skins are lazy: each builds to its own `skin-<name>.css` (`src/styles/skin-bundles/`, `angular.json`
 `inject: false`) and only the active game's sheet loads (`src/app/theme/skin-stylesheet.ts`), so a
 new skin costs nothing in the initial bundle.
@@ -112,7 +123,8 @@ new skin costs nothing in the initial bundle.
 and element charts, advanced recipes, and the inheritance matrix. `public/data/smt3/` holds
 Nocturne's demons, skills, magatama, fusion/element charts and special recipes. `public/data/p4g/`
 holds Golden's personas, skills, shadows, the normal and triangle charts, special recipes and the
-inheritance matrix. `public/data/p3r/` holds Reload's personas, skills, shadows, the arcana chart,
+inheritance matrix. `public/data/pq/` holds Persona Q's personas, skills, shadows,
+the pair and triple charts and special recipes. `public/data/p3r/` holds Reload's personas, skills, shadows, the arcana chart,
 special recipes and the inheritance masks. They are static
 assets fetched at runtime, not bundled, so they stay out of the initial-bundle budget and cache
 independently of app code. **A fresh clone needs no network access to produce them.**
@@ -140,6 +152,7 @@ node --test scripts/import/smt3/test/smt3.test.mjs
 node scripts/import/p4g/import.mjs         # Persona 4 Golden: same upstream, same pinned commit
 node --test scripts/import/p4g/test/p4g.test.mjs
 
+node scripts/import/pq/import.mjs --from <folder of upstream pq files>   # Persona Q: same pinned commit
 node scripts/import/p3r/import.mjs         # Persona 3 Reload: same upstream, same pinned commit
 node --test scripts/import/p3r/test/p3r.test.mjs
 ```

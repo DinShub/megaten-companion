@@ -26,12 +26,14 @@ export type GameFeature =
  * layer expands the name into the `--p-primary-*` ramp; nothing else needs to
  * know the concrete colour.
  *
- * `ember` (a burnt, dark orange) and `spot` (a print spot blue) are app-defined
- * ramps — see app-preset; the rest are Lara's base primitives.
+ * `ember` (a burnt, dark orange), `spot` (a print spot blue) and Persona Q's two
+ * team colours (`p3-blue`, `p4-gold`) are app-defined ramps — see app-preset; the rest are Lara's base primitives.
  */
 export type PrimaryColor =
   | 'ember'
   | 'spot'
+  | 'p3-blue'
+  | 'p4-gold'
   | 'red'
   | 'orange'
   | 'amber'
@@ -66,8 +68,18 @@ export type PrimaryColor =
  *   surfaces (P3R).
  * - `guidebook` — a Japanese strategy guide of the PS1 era: a two-ink paper sheet
  *   on a dark desk, katakana over names, data boxes and a thumb index (SMT1).
+ * - `two-teams` — the crossover: a screen split between Persona 3's blue and
+ *   Persona 4's yellow with the result on a black card over the seam. The player
+ *   picks a side, which moves the split and sets the accent (Persona Q).
  */
-export type GameSkin = 'calling-card' | 'comp' | 'midnight-channel' | 'abyss' | 'guidebook';
+export type GameSkin = 'calling-card' | 'comp' | 'midnight-channel' | 'abyss' | 'guidebook' | 'two-teams';
+
+/** One look a player can pick within a game: an accent under the same skin. */
+export interface ThemeVariant {
+  readonly id: string;
+  readonly label: string;
+  readonly primary: PrimaryColor;
+}
 
 /** A game's visual identity (§4.8). */
 export interface GameTheme {
@@ -75,6 +87,16 @@ export interface GameTheme {
   readonly primary: PrimaryColor;
   /** The skin the whole app wears while this game is active. */
   readonly skin: GameSkin;
+  /**
+   * Optional looks to choose between, the first being the default. The choice is
+   * stored under `<id>-variant`, which the game lists in `storedData`; skins read
+   * it as `data-variant` on `<html>`.
+   */
+  readonly variants?: {
+    /** Names the choice, e.g. "Your team". */
+    readonly label: string;
+    readonly options: readonly ThemeVariant[];
+  };
 }
 
 /**

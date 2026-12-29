@@ -1,0 +1,65 @@
+{
+ "datasets": {
+  "fusion-chart": {
+   "bytes": 24274,
+   "entries": 21,
+   "file": "fusion-chart.json",
+   "sourceUrls": [
+    "https://raw.githubusercontent.com/aqiu384/megaten-fusion-tool/f7d41c3f947a232d41bd8272de4221eb55f721c8/src/app/pq/data/fusion-chart.json"
+   ]
+  },
+  "personas": {
+   "bytes": 207467,
+   "entries": 190,
+   "file": "personas.json",
+   "sourceUrls": [
+    "https://raw.githubusercontent.com/aqiu384/megaten-fusion-tool/f7d41c3f947a232d41bd8272de4221eb55f721c8/src/app/pq/data/demon-data.json",
+    "https://raw.githubusercontent.com/aqiu384/megaten-fusion-tool/f7d41c3f947a232d41bd8272de4221eb55f721c8/src/app/pq/data/demon-unlocks.json",
+    "https://raw.githubusercontent.com/aqiu384/megaten-fusion-tool/f7d41c3f947a232d41bd8272de4221eb55f721c8/src/app/pq/data/special-recipes.json",
+    "https://raw.githubusercontent.com/aqiu384/megaten-fusion-tool/f7d41c3f947a232d41bd8272de4221eb55f721c8/src/app/pq/data/comp-config.json"
+   ]
+  },
+  "shadows": {
+   "bytes": 98058,
+   "entries": 91,
+   "file": "shadows.json",
+   "sourceUrls": [
+    "https://raw.githubusercontent.com/aqiu384/megaten-fusion-tool/f7d41c3f947a232d41bd8272de4221eb55f721c8/src/app/pq/data/enemy-data.json",
+    "https://raw.githubusercontent.com/aqiu384/megaten-fusion-tool/f7d41c3f947a232d41bd8272de4221eb55f721c8/src/app/pq/data/comp-config.json"
+   ]
+  },
+  "skills": {
+   "bytes": 98551,
+   "entries": 384,
+   "file": "skills.json",
+   "sourceUrls": [
+    "https://raw.githubusercontent.com/aqiu384/megaten-fusion-tool/f7d41c3f947a232d41bd8272de4221eb55f721c8/src/app/pq/data/skill-data.json",
+    "https://raw.githubusercontent.com/aqiu384/megaten-fusion-tool/f7d41c3f947a232d41bd8272de4221eb55f721c8/src/app/compendium/data/skill-effects.json"
+   ]
+  },
+  "special-recipes": {
+   "bytes": 967,
+   "entries": 9,
+   "file": "special-recipes.json",
+   "sourceUrls": [
+    "https://raw.githubusercontent.com/aqiu384/megaten-fusion-tool/f7d41c3f947a232d41bd8272de4221eb55f721c8/src/app/pq/data/special-recipes.json"
+   ]
+  }
+ },
+ "game": "pq",
+ "importedAt": "2026-12-29",
+ "notes": [
+  "Personas have no stats, affinities or ailment resistances of their own in Persona Q: they add HP and SP to the character who equips them. Upstream stores both in tenths; they import rounded down to whole points, with growth per level kept to one decimal.",
+  "Fusion chart: fusion-chart.json is one 21 × 21 grid holding two charts. The upper triangle is the two-persona chart; the lower triangle with the diagonal is the three-persona chart, as upstream's PersonaFusionChart slices it.",
+  "Inheritance: each persona lists the skill elements it can take, decoded from upstream's 12-place inherit mask. Ailment, support and navigation skills have no place in the mask and are open to every persona. Rank > 89 is never inheritable.",
+  "Shadows: damage and ailments are percentages (100 is normal, 0 blocks, a negative number drains), decoded from upstream's resist codes. Upstream carries a tenth resist character for a few shadows and ignores it; so does this import.",
+  "Drops: upstream marks an item that needs a special way of finishing the shadow with a number above 100. It imports as conditional, and which condition applies is not decoded.",
+  "Skill cards: upstream c[2] names the personas whose skill card carries the skill; it imports as cardPersonaIds.",
+  "Party personas (party-data.json) are not imported: they cannot be fused."
+ ],
+ "upstream": {
+  "licence": "The Unlicense (public domain)",
+  "repo": "aqiu384/megaten-fusion-tool",
+  "sha": "f7d41c3f947a232d41bd8272de4221eb55f721c8"
+ }
+}

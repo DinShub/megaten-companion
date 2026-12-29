@@ -1,0 +1,5310 @@
+[
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 200,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "magician",
+    "damage": {
+      "cut": 90,
+      "bash": 100,
+      "stab": 110,
+      "fire": 50,
+      "ice": 50,
+      "elec": 50,
+      "wind": 120,
+      "light": 200,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Clapper Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Clapper Skin"
+      }
+    ],
+    "exp": 399,
+    "floors": "3",
+    "hp": 326,
+    "id": "agitating-hablerie",
+    "labyrinth": "You in Wonderland",
+    "level": 9,
+    "name": "Agitating Hablerie",
+    "skillIds": [
+      "thorn-chains",
+      "rakunda"
+    ],
+    "stats": {
+      "agility": 14,
+      "endurance": 10,
+      "luck": 16,
+      "magic": 11,
+      "strength": 19
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 150,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 50,
+      "agility-bind": 100,
+      "down": 60,
+      "ko": 100
+    },
+    "arcana": "hermit",
+    "damage": {
+      "cut": 50,
+      "bash": 100,
+      "stab": 100,
+      "fire": 50,
+      "ice": 110,
+      "elec": 110,
+      "wind": 120,
+      "light": 100,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 50,
+        "conditional": false,
+        "item": "Raven Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Raven Feather"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Raven Beak"
+      }
+    ],
+    "exp": 6850,
+    "floors": "4",
+    "hp": 693,
+    "id": "amenti-raven",
+    "labyrinth": "Evil Spirit Club",
+    "level": 41,
+    "name": "Amenti Raven",
+    "skillIds": [
+      "bufula",
+      "mabufula",
+      "ice-corrosion"
+    ],
+    "stats": {
+      "agility": 40,
+      "endurance": 38,
+      "luck": 35,
+      "magic": 49,
+      "strength": 42
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 300,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "lovers",
+    "damage": {
+      "cut": 110,
+      "bash": 100,
+      "stab": 90,
+      "fire": 120,
+      "ice": 50,
+      "elec": 90,
+      "wind": 50,
+      "light": 100,
+      "dark": 200
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Serpent Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Serpent Ring"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Serpent Scale"
+      }
+    ],
+    "exp": 2905,
+    "floors": "4",
+    "hp": 384,
+    "id": "amorous-snake",
+    "labyrinth": "Group Date Cafe",
+    "level": 26,
+    "name": "Amorous Snake",
+    "skillIds": [
+      "tentarafoo",
+      "thorn-cuffs"
+    ],
+    "stats": {
+      "agility": 24,
+      "endurance": 28,
+      "luck": 32,
+      "magic": 27,
+      "strength": 30
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 0,
+      "poison": 100,
+      "curse": 50,
+      "paralysis": 50,
+      "strength-bind": 50,
+      "magic-bind": 50,
+      "agility-bind": 50,
+      "down": 0,
+      "ko": 0
+    },
+    "arcana": null,
+    "damage": {
+      "cut": 100,
+      "bash": 100,
+      "stab": 100,
+      "fire": 10,
+      "ice": 10,
+      "elec": 100,
+      "wind": 100,
+      "light": 0,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 100,
+        "conditional": false,
+        "item": "Love Shard"
+      }
+    ],
+    "exp": 5398,
+    "floors": "2, 4",
+    "hp": 3180,
+    "id": "angel-of-love",
+    "labyrinth": "Group Date Cafe",
+    "level": 27,
+    "name": "Angel of Love",
+    "skillIds": [
+      "mow-down",
+      "mabufu",
+      "tentarafoo"
+    ],
+    "stats": {
+      "agility": 14,
+      "endurance": 45,
+      "luck": 28,
+      "magic": 30,
+      "strength": 30
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 50,
+      "agility-bind": 100,
+      "down": 70,
+      "ko": 100
+    },
+    "arcana": "hierophant",
+    "damage": {
+      "cut": 110,
+      "bash": 110,
+      "stab": 50,
+      "fire": 90,
+      "ice": 90,
+      "elec": 90,
+      "wind": 90,
+      "light": 200,
+      "dark": 200
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Tower Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Tower Crown"
+      },
+      {
+        "chance": 30,
+        "conditional": false,
+        "item": "Tower Eye"
+      }
+    ],
+    "exp": 4319,
+    "floors": "3, 4",
+    "hp": 555,
+    "id": "apostate-tower",
+    "labyrinth": "Inaba Pride Exhibit",
+    "level": 51,
+    "name": "Apostate Tower",
+    "skillIds": [
+      "garudyne",
+      "bufudyne",
+      "lullaby-song"
+    ],
+    "stats": {
+      "agility": 40,
+      "endurance": 48,
+      "luck": 46,
+      "magic": 58,
+      "strength": 53
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 50,
+      "magic-bind": 50,
+      "agility-bind": 100,
+      "down": 40,
+      "ko": 100
+    },
+    "arcana": "chariot",
+    "damage": {
+      "cut": 80,
+      "bash": 50,
+      "stab": 100,
+      "fire": 120,
+      "ice": 50,
+      "elec": 100,
+      "wind": 50,
+      "light": 100,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Turret Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Turret Cannon"
+      },
+      {
+        "chance": 100,
+        "conditional": true,
+        "item": "Turret Belt"
+      }
+    ],
+    "exp": 6745,
+    "floors": "1-5",
+    "hp": 862,
+    "id": "arcane-turret",
+    "labyrinth": "Clock Tower",
+    "level": 55,
+    "name": "Arcane Turret",
+    "skillIds": [
+      "bufudyne",
+      "charge-shot",
+      "double-action"
+    ],
+    "stats": {
+      "agility": 43,
+      "endurance": 48,
+      "luck": 41,
+      "magic": 58,
+      "strength": 61
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 150,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "priestess",
+    "damage": {
+      "cut": 100,
+      "bash": 100,
+      "stab": 110,
+      "fire": 110,
+      "ice": 110,
+      "elec": 120,
+      "wind": 110,
+      "light": 200,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 50,
+        "conditional": false,
+        "item": "Rock Piece"
+      },
+      {
+        "chance": 35,
+        "conditional": false,
+        "item": "Rock Hand"
+      },
+      {
+        "chance": 35,
+        "conditional": false,
+        "item": "Rock Lump"
+      }
+    ],
+    "exp": 554,
+    "floors": "1",
+    "hp": 294,
+    "id": "autonomic-basalt",
+    "labyrinth": "Group Date Cafe",
+    "level": 13,
+    "name": "Autonomic Basalt",
+    "skillIds": [
+      "fang-smash",
+      "kidney-smash"
+    ],
+    "stats": {
+      "agility": 12,
+      "endurance": 19,
+      "luck": 13,
+      "magic": 14,
+      "strength": 12
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 50,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 70,
+      "ko": 100
+    },
+    "arcana": "chariot",
+    "damage": {
+      "cut": 90,
+      "bash": 90,
+      "stab": 50,
+      "fire": 110,
+      "ice": 120,
+      "elec": 110,
+      "wind": 110,
+      "light": 100,
+      "dark": 200
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Tire Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Tire Axle"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Tire Mane"
+      }
+    ],
+    "exp": 2732,
+    "floors": "1, 2",
+    "hp": 383,
+    "id": "battle-wheel",
+    "labyrinth": "Inaba Pride Exhibit",
+    "level": 43,
+    "name": "Battle Wheel",
+    "skillIds": [
+      "lightning-smash",
+      "scorching-blast"
+    ],
+    "stats": {
+      "agility": 42,
+      "endurance": 41,
+      "luck": 34,
+      "magic": 40,
+      "strength": 52
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 50,
+      "poison": 100,
+      "curse": 50,
+      "paralysis": 50,
+      "strength-bind": 50,
+      "magic-bind": 50,
+      "agility-bind": 100,
+      "down": 0,
+      "ko": 0
+    },
+    "arcana": null,
+    "damage": {
+      "cut": 100,
+      "bash": 100,
+      "stab": 100,
+      "fire": 10,
+      "ice": 10,
+      "elec": 10,
+      "wind": 10,
+      "light": 0,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 100,
+        "conditional": false,
+        "item": "Lust Shard"
+      }
+    ],
+    "exp": 9435,
+    "floors": "3, 4",
+    "hp": 3680,
+    "id": "beast-of-lust",
+    "labyrinth": "Group Date Cafe",
+    "level": 34,
+    "name": "Beast of Lust",
+    "skillIds": [
+      "gigantic-fist",
+      "bestial-roar",
+      "silent-song"
+    ],
+    "stats": {
+      "agility": 14,
+      "endurance": 53,
+      "luck": 33,
+      "magic": 30,
+      "strength": 50
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 50,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 40,
+      "ko": 100
+    },
+    "arcana": "strength",
+    "damage": {
+      "cut": 80,
+      "bash": 50,
+      "stab": 90,
+      "fire": 110,
+      "ice": 110,
+      "elec": 110,
+      "wind": 120,
+      "light": 100,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Biceps Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Biceps Mask"
+      }
+    ],
+    "exp": 4626,
+    "floors": "1, 2",
+    "hp": 876,
+    "id": "beastly-gigas",
+    "labyrinth": "Inaba Pride Exhibit",
+    "level": 47,
+    "name": "Beastly Gigas",
+    "skillIds": [
+      "heavy-shot",
+      "brain-shake",
+      "double-action"
+    ],
+    "stats": {
+      "agility": 40,
+      "endurance": 46,
+      "luck": 38,
+      "magic": 44,
+      "strength": 56
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 150,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "hermit",
+    "damage": {
+      "cut": 50,
+      "bash": 100,
+      "stab": 100,
+      "fire": 100,
+      "ice": 90,
+      "elec": 120,
+      "wind": 50,
+      "light": 100,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Crow Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Crow Feather"
+      }
+    ],
+    "exp": 3090,
+    "floors": "1-3",
+    "hp": 364,
+    "id": "black-raven",
+    "labyrinth": "Evil Spirit Club",
+    "level": 30,
+    "name": "Black Raven",
+    "skillIds": [
+      "mighty-swing",
+      "rakunda"
+    ],
+    "stats": {
+      "agility": 38,
+      "endurance": 31,
+      "luck": 22,
+      "magic": 38,
+      "strength": 37
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 300,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "lovers",
+    "damage": {
+      "cut": 100,
+      "bash": 110,
+      "stab": 90,
+      "fire": 80,
+      "ice": 90,
+      "elec": 90,
+      "wind": 120,
+      "light": 100,
+      "dark": 200
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Eros Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Eros Arrow"
+      },
+      {
+        "chance": 100,
+        "conditional": true,
+        "item": "Eros Wings"
+      }
+    ],
+    "exp": 1844,
+    "floors": "3",
+    "hp": 211,
+    "id": "blind-cupid",
+    "labyrinth": "Group Date Cafe",
+    "level": 20,
+    "name": "Blind Cupid",
+    "skillIds": [
+      "mabufu",
+      "thorn-chains"
+    ],
+    "stats": {
+      "agility": 28,
+      "endurance": 22,
+      "luck": 28,
+      "magic": 28,
+      "strength": 23
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 300,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 50,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 60,
+      "ko": 100
+    },
+    "arcana": "hierophant",
+    "damage": {
+      "cut": 90,
+      "bash": 50,
+      "stab": 90,
+      "fire": 100,
+      "ice": 100,
+      "elec": 100,
+      "wind": 120,
+      "light": 100,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Cop Badge"
+      },
+      {
+        "chance": 50,
+        "conditional": false,
+        "item": "Cop Piece"
+      }
+    ],
+    "exp": 3200,
+    "floors": "2-4",
+    "hp": 450,
+    "id": "bribed-fuzz",
+    "labyrinth": "Evil Spirit Club",
+    "level": 34,
+    "name": "Bribed Fuzz",
+    "skillIds": [
+      "assault-shot",
+      "bestial-roar"
+    ],
+    "stats": {
+      "agility": 32,
+      "endurance": 38,
+      "luck": 24,
+      "magic": 34,
+      "strength": 42
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 150,
+      "panic": 150,
+      "poison": 150,
+      "curse": 150,
+      "paralysis": 150,
+      "strength-bind": 80,
+      "magic-bind": 80,
+      "agility-bind": 100,
+      "down": 50,
+      "ko": 150
+    },
+    "arcana": "emperor",
+    "damage": {
+      "cut": 90,
+      "bash": 100,
+      "stab": 110,
+      "fire": 100,
+      "ice": 120,
+      "elec": 100,
+      "wind": 100,
+      "light": 50,
+      "dark": 50
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Bug Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Bug Horn"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Bug Shell"
+      }
+    ],
+    "exp": 625,
+    "floors": "3",
+    "hp": 420,
+    "id": "burning-beetle",
+    "labyrinth": "You in Wonderland",
+    "level": 14,
+    "name": "Burning Beetle",
+    "skillIds": [
+      "maragi",
+      "thorn-chains"
+    ],
+    "stats": {
+      "agility": 15,
+      "endurance": 18,
+      "luck": 18,
+      "magic": 15,
+      "strength": 23
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 150,
+      "strength-bind": 150,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "priestess",
+    "damage": {
+      "cut": 110,
+      "bash": 100,
+      "stab": 100,
+      "fire": 100,
+      "ice": 100,
+      "elec": 120,
+      "wind": 100,
+      "light": 100,
+      "dark": 200
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Fish Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Fish Filet"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Fish Eye"
+      }
+    ],
+    "exp": 125,
+    "floors": "2, 3",
+    "hp": 188,
+    "id": "calm-pesce",
+    "labyrinth": "You in Wonderland",
+    "level": 3,
+    "name": "Calm Pesce",
+    "skillIds": [
+      "buchikamashi",
+      "tarukaja"
+    ],
+    "stats": {
+      "agility": 14,
+      "endurance": 12,
+      "luck": 8,
+      "magic": 10,
+      "strength": 10
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 50,
+      "panic": 40,
+      "poison": 30,
+      "curse": 50,
+      "paralysis": 50,
+      "strength-bind": 30,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 0,
+      "ko": 0
+    },
+    "arcana": null,
+    "damage": {
+      "cut": 100,
+      "bash": 100,
+      "stab": 100,
+      "fire": 100,
+      "ice": 100,
+      "elec": 100,
+      "wind": 100,
+      "light": 0,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 100,
+        "conditional": false,
+        "item": "Ripped Card"
+      }
+    ],
+    "exp": 1447,
+    "floors": "1-3",
+    "hp": 2700,
+    "id": "card-soldier",
+    "labyrinth": "You in Wonderland",
+    "level": 12,
+    "name": "Card Soldier",
+    "skillIds": [
+      "mow-down",
+      "binding-cry"
+    ],
+    "stats": {
+      "agility": 1,
+      "endurance": 25,
+      "luck": 16,
+      "magic": 20,
+      "strength": 22
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 50,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 50
+    },
+    "arcana": "empress",
+    "damage": {
+      "cut": 50,
+      "bash": 50,
+      "stab": 110,
+      "fire": 50,
+      "ice": 120,
+      "elec": 90,
+      "wind": 50,
+      "light": 100,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Statue Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Statue Hinges"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Statue Blade"
+      }
+    ],
+    "exp": 2930,
+    "floors": "3, 4",
+    "hp": 456,
+    "id": "change-relic",
+    "labyrinth": "Evil Spirit Club",
+    "level": 33,
+    "name": "Change Relic",
+    "skillIds": [
+      "hard-slash",
+      "heat-wave",
+      "marakunda"
+    ],
+    "stats": {
+      "agility": 41,
+      "endurance": 38,
+      "luck": 29,
+      "magic": 34,
+      "strength": 44
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "magician",
+    "damage": {
+      "cut": 100,
+      "bash": 110,
+      "stab": 110,
+      "fire": 120,
+      "ice": 120,
+      "elec": 120,
+      "wind": 120,
+      "light": 100,
+      "dark": 200
+    },
+    "drops": [
+      {
+        "chance": 45,
+        "conditional": false,
+        "item": "Adhesive Piece"
+      },
+      {
+        "chance": 30,
+        "conditional": false,
+        "item": "Adhesive Hand"
+      }
+    ],
+    "exp": 55,
+    "floors": "0, 1",
+    "hp": 84,
+    "id": "cowardly-maya",
+    "labyrinth": "You in Wonderland",
+    "level": 1,
+    "name": "Cowardly Maya",
+    "skillIds": [
+      "buchikamashi"
+    ],
+    "stats": {
+      "agility": 6,
+      "endurance": 5,
+      "luck": 6,
+      "magic": 7,
+      "strength": 5
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 200,
+      "panic": 200,
+      "poison": 200,
+      "curse": 100,
+      "paralysis": 200,
+      "strength-bind": 100,
+      "magic-bind": 30,
+      "agility-bind": 100,
+      "down": 40,
+      "ko": 100
+    },
+    "arcana": "fortune",
+    "damage": {
+      "cut": 50,
+      "bash": 50,
+      "stab": 50,
+      "fire": 80,
+      "ice": 80,
+      "elec": 80,
+      "wind": 80,
+      "light": 120,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Red Ring Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Red Ring Lump"
+      }
+    ],
+    "exp": 8632,
+    "floors": "8, 9",
+    "hp": 975,
+    "id": "curse-dice",
+    "labyrinth": "Clock Tower",
+    "level": 67,
+    "name": "Curse Dice",
+    "skillIds": [
+      "mudoon",
+      "evil-smile",
+      "self-destruct"
+    ],
+    "stats": {
+      "agility": 54,
+      "endurance": 64,
+      "luck": 46,
+      "magic": 71,
+      "strength": 73
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 30,
+      "panic": 10,
+      "poison": 10,
+      "curse": 10,
+      "paralysis": 10,
+      "strength-bind": 25,
+      "magic-bind": 25,
+      "agility-bind": 25,
+      "down": 0,
+      "ko": 5
+    },
+    "arcana": null,
+    "damage": {
+      "cut": 50,
+      "bash": 100,
+      "stab": 100,
+      "fire": 100,
+      "ice": 100,
+      "elec": 125,
+      "wind": 75,
+      "light": 5,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 100,
+        "conditional": false,
+        "item": "Old Pacifier"
+      }
+    ],
+    "exp": 13104,
+    "floors": "1-4",
+    "hp": 3800,
+    "id": "cute-baby",
+    "labyrinth": "Evil Spirit Club",
+    "level": 49,
+    "name": "Cute Baby",
+    "skillIds": [
+      "binding-cry",
+      "gigantic-fist",
+      "drain-touch",
+      "heavy-shot",
+      "guillotine",
+      "wide-effect-ii",
+      "phys-boost"
+    ],
+    "stats": {
+      "agility": 36,
+      "endurance": 42,
+      "luck": 54,
+      "magic": 48,
+      "strength": 53
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "hermit",
+    "damage": {
+      "cut": 100,
+      "bash": 100,
+      "stab": 50,
+      "fire": 50,
+      "ice": 120,
+      "elec": 90,
+      "wind": 100,
+      "light": 200,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 50,
+        "conditional": false,
+        "item": "Sticky Piece"
+      },
+      {
+        "chance": 35,
+        "conditional": false,
+        "item": "Sticky Hand"
+      },
+      {
+        "chance": 35,
+        "conditional": false,
+        "item": "Sticky Jelly"
+      }
+    ],
+    "exp": 2195,
+    "floors": "1, 2",
+    "hp": 369,
+    "id": "desirous-maya",
+    "labyrinth": "Evil Spirit Club",
+    "level": 29,
+    "name": "Desirous Maya",
+    "skillIds": [
+      "stab-shower",
+      "tarukaja"
+    ],
+    "stats": {
+      "agility": 28,
+      "endurance": 31,
+      "luck": 25,
+      "magic": 33,
+      "strength": 36
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 300,
+      "panic": 300,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 300,
+      "strength-bind": 100,
+      "magic-bind": 200,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 200
+    },
+    "arcana": "hanged",
+    "damage": {
+      "cut": 90,
+      "bash": 90,
+      "stab": 50,
+      "fire": 90,
+      "ice": 90,
+      "elec": 90,
+      "wind": 90,
+      "light": 300,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 50,
+        "conditional": false,
+        "item": "Mushy Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Mushy Hand"
+      }
+    ],
+    "exp": 2695,
+    "floors": "3, 4",
+    "hp": 336,
+    "id": "devious-maya",
+    "labyrinth": "Evil Spirit Club",
+    "level": 35,
+    "name": "Devious Maya",
+    "skillIds": [
+      "life-wall",
+      "matarukaja"
+    ],
+    "stats": {
+      "agility": 34,
+      "endurance": 34,
+      "luck": 31,
+      "magic": 36,
+      "strength": 46
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "hanged",
+    "damage": {
+      "cut": 100,
+      "bash": 100,
+      "stab": 100,
+      "fire": 100,
+      "ice": 100,
+      "elec": 100,
+      "wind": 100,
+      "light": 100,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 50,
+        "conditional": false,
+        "item": "Calocy Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Calocy Glasses"
+      }
+    ],
+    "exp": 5070,
+    "floors": "4",
+    "hp": 528,
+    "id": "earnest-calocy",
+    "labyrinth": "Evil Spirit Club",
+    "level": 38,
+    "name": "Earnest Calocy",
+    "skillIds": [
+      "silent-song",
+      "muscle-down",
+      "spiderweb"
+    ],
+    "stats": {
+      "agility": 40,
+      "endurance": 42,
+      "luck": 43,
+      "magic": 34,
+      "strength": 52
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 150,
+      "panic": 150,
+      "poison": 150,
+      "curse": 150,
+      "paralysis": 150,
+      "strength-bind": 100,
+      "magic-bind": 300,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 150
+    },
+    "arcana": "empress",
+    "damage": {
+      "cut": 110,
+      "bash": 110,
+      "stab": 110,
+      "fire": 90,
+      "ice": 90,
+      "elec": 90,
+      "wind": 90,
+      "light": 300,
+      "dark": 300
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Madam Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Madam Hat"
+      }
+    ],
+    "exp": 1652,
+    "floors": "2-4",
+    "hp": 189,
+    "id": "elegant-mother",
+    "labyrinth": "Group Date Cafe",
+    "level": 17,
+    "name": "Elegant Mother",
+    "skillIds": [
+      "ice-dance",
+      "media"
+    ],
+    "stats": {
+      "agility": 12,
+      "endurance": 20,
+      "luck": 13,
+      "magic": 27,
+      "strength": 24
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 150,
+      "panic": 150,
+      "poison": 150,
+      "curse": 150,
+      "paralysis": 150,
+      "strength-bind": 200,
+      "magic-bind": 150,
+      "agility-bind": 150,
+      "down": 100,
+      "ko": 150
+    },
+    "arcana": "strength",
+    "damage": {
+      "cut": 90,
+      "bash": 90,
+      "stab": 110,
+      "fire": 120,
+      "ice": 100,
+      "elec": 100,
+      "wind": 100,
+      "light": 300,
+      "dark": 300
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Lion Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Lion Iron Ball"
+      }
+    ],
+    "exp": 285,
+    "floors": "2, 3",
+    "hp": 374,
+    "id": "enslaved-beast",
+    "labyrinth": "You in Wonderland",
+    "level": 7,
+    "name": "Enslaved Beast",
+    "skillIds": [
+      "twin-slash",
+      "bestial-roar"
+    ],
+    "stats": {
+      "agility": 9,
+      "endurance": 14,
+      "luck": 11,
+      "magic": 9,
+      "strength": 16
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 10,
+      "panic": 30,
+      "poison": 10,
+      "curse": 10,
+      "paralysis": 10,
+      "strength-bind": 25,
+      "magic-bind": 25,
+      "agility-bind": 50,
+      "down": 0,
+      "ko": 0
+    },
+    "arcana": null,
+    "damage": {
+      "cut": 50,
+      "bash": 50,
+      "stab": 25,
+      "fire": 150,
+      "ice": 100,
+      "elec": 100,
+      "wind": 100,
+      "light": 0,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 100,
+        "conditional": false,
+        "item": "Speed Mask"
+      }
+    ],
+    "exp": 26283,
+    "floors": "2, 4",
+    "hp": 4550,
+    "id": "fast-guy",
+    "labyrinth": "Inaba Pride Exhibit",
+    "level": 64,
+    "name": "Fast Guy",
+    "skillIds": [
+      "megaton-slam",
+      "gigantic-fist",
+      "spin-slash",
+      "fang-smash",
+      "kidney-smash",
+      "tarukaja",
+      "sukukaja",
+      "power-charge",
+      "phys-boost"
+    ],
+    "stats": {
+      "agility": 56,
+      "endurance": 55,
+      "luck": 55,
+      "magic": 53,
+      "strength": 62
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 50,
+      "panic": 100,
+      "poison": 100,
+      "curse": 300,
+      "paralysis": 100,
+      "strength-bind": 40,
+      "magic-bind": 20,
+      "agility-bind": 100,
+      "down": 30,
+      "ko": 100
+    },
+    "arcana": "hermit",
+    "damage": {
+      "cut": 90,
+      "bash": 90,
+      "stab": 90,
+      "fire": 100,
+      "ice": 120,
+      "elec": 100,
+      "wind": 100,
+      "light": 50,
+      "dark": 50
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Monitor Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Monitor Brow"
+      },
+      {
+        "chance": 100,
+        "conditional": true,
+        "item": "Monitor Eye"
+      }
+    ],
+    "exp": 10000,
+    "floors": "3, 4",
+    "hp": 1800,
+    "id": "fate-seeker",
+    "labyrinth": "Evil Spirit Club",
+    "level": 44,
+    "name": "Fate Seeker",
+    "skillIds": [
+      "megido",
+      "bestial-roar",
+      "rakunda"
+    ],
+    "stats": {
+      "agility": 42,
+      "endurance": 46,
+      "luck": 28,
+      "magic": 38,
+      "strength": 56
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 10,
+      "panic": 10,
+      "poison": 30,
+      "curse": 10,
+      "paralysis": 10,
+      "strength-bind": 25,
+      "magic-bind": 10,
+      "agility-bind": 25,
+      "down": 0,
+      "ko": 0
+    },
+    "arcana": null,
+    "damage": {
+      "cut": 100,
+      "bash": 100,
+      "stab": 25,
+      "fire": 50,
+      "ice": 125,
+      "elec": 100,
+      "wind": 120,
+      "light": 0,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 100,
+        "conditional": false,
+        "item": "Hyottoko Mask"
+      }
+    ],
+    "exp": 26691,
+    "floors": "2, 4",
+    "hp": 9800,
+    "id": "festival-dudes",
+    "labyrinth": "Inaba Pride Exhibit",
+    "level": 70,
+    "name": "Festival Dudes",
+    "skillIds": [
+      "gigantic-fist",
+      "crazed-slash",
+      "rampage",
+      "megaton-slam",
+      "spin-slash",
+      "maragidyne",
+      "spiderweb",
+      "power-charge",
+      "diarahan",
+      "magic-boost",
+      "phys-boost"
+    ],
+    "stats": {
+      "agility": 55,
+      "endurance": 59,
+      "luck": 63,
+      "magic": 58,
+      "strength": 70
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 200,
+      "panic": 200,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 200,
+      "strength-bind": 100,
+      "magic-bind": 200,
+      "agility-bind": 100,
+      "down": 70,
+      "ko": 100
+    },
+    "arcana": "hanged",
+    "damage": {
+      "cut": 90,
+      "bash": 90,
+      "stab": 90,
+      "fire": 110,
+      "ice": 110,
+      "elec": 110,
+      "wind": 110,
+      "light": 200,
+      "dark": 200
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Hanged Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Hanged Cuffs"
+      },
+      {
+        "chance": 100,
+        "conditional": true,
+        "item": "Hanged Thorn"
+      }
+    ],
+    "exp": 3703,
+    "floors": "2-4",
+    "hp": 525,
+    "id": "fierce-cyclops",
+    "labyrinth": "Inaba Pride Exhibit",
+    "level": 47,
+    "name": "Fierce Cyclops",
+    "skillIds": [
+      "life-wall",
+      "marakunda"
+    ],
+    "stats": {
+      "agility": 48,
+      "endurance": 48,
+      "luck": 32,
+      "magic": 38,
+      "strength": 66
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 50,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 0,
+      "ko": 0
+    },
+    "arcana": null,
+    "damage": {
+      "cut": 100,
+      "bash": 100,
+      "stab": 100,
+      "fire": 80,
+      "ice": 120,
+      "elec": 100,
+      "wind": 100,
+      "light": 0,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 100,
+        "conditional": false,
+        "item": "Romance Shard"
+      }
+    ],
+    "exp": 10000,
+    "floors": "3",
+    "hp": 2800,
+    "id": "god-of-romance",
+    "labyrinth": "Group Date Cafe",
+    "level": 26,
+    "name": "God of Romance",
+    "skillIds": [
+      "tempest-slash",
+      "assault-shot",
+      "agilao",
+      "maragi",
+      "poison-breath",
+      "tarukaja",
+      "rakukaja",
+      "power-charge",
+      "mind-charge",
+      "magic-boost-ii"
+    ],
+    "stats": {
+      "agility": 29,
+      "endurance": 29,
+      "luck": 18,
+      "magic": 33,
+      "strength": 30
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 60,
+      "magic-bind": 40,
+      "agility-bind": 100,
+      "down": 40,
+      "ko": 100
+    },
+    "arcana": "emperor",
+    "damage": {
+      "cut": 100,
+      "bash": 100,
+      "stab": 100,
+      "fire": 120,
+      "ice": 100,
+      "elec": 100,
+      "wind": 100,
+      "light": 50,
+      "dark": 50
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Royal Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Royal Stache"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Royal Crown"
+      }
+    ],
+    "exp": 4200,
+    "floors": "2-4",
+    "hp": 2400,
+    "id": "gorgeous-king",
+    "labyrinth": "Group Date Cafe",
+    "level": 30,
+    "name": "Gorgeous King",
+    "skillIds": [
+      "evil-smile",
+      "diarahan"
+    ],
+    "stats": {
+      "agility": 28,
+      "endurance": 6,
+      "luck": 48,
+      "magic": 8,
+      "strength": 34
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 200,
+      "panic": 200,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 200,
+      "strength-bind": 100,
+      "magic-bind": 200,
+      "agility-bind": 100,
+      "down": 70,
+      "ko": 100
+    },
+    "arcana": "fortune",
+    "damage": {
+      "cut": 110,
+      "bash": 110,
+      "stab": 110,
+      "fire": 110,
+      "ice": 110,
+      "elec": 110,
+      "wind": 110,
+      "light": 0,
+      "dark": 200
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Spiral Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Spiral Spring"
+      }
+    ],
+    "exp": 3860,
+    "floors": "1, 2",
+    "hp": 383,
+    "id": "happy-gene",
+    "labyrinth": "Inaba Pride Exhibit",
+    "level": 45,
+    "name": "Happy Gene",
+    "skillIds": [
+      "tentarafoo",
+      "mudoon"
+    ],
+    "stats": {
+      "agility": 35,
+      "endurance": 42,
+      "luck": 34,
+      "magic": 49,
+      "strength": 53
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 200,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "justice",
+    "damage": {
+      "cut": 100,
+      "bash": 100,
+      "stab": 100,
+      "fire": 50,
+      "ice": 50,
+      "elec": 120,
+      "wind": 120,
+      "light": 200,
+      "dark": 200
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Scale Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Scale Dish"
+      }
+    ],
+    "exp": 423,
+    "floors": "3",
+    "hp": 284,
+    "id": "heat-balance",
+    "labyrinth": "You in Wonderland",
+    "level": 10,
+    "name": "Heat Balance",
+    "skillIds": [
+      "maragi",
+      "mabufu",
+      "mind-charge"
+    ],
+    "stats": {
+      "agility": 13,
+      "endurance": 16,
+      "luck": 10,
+      "magic": 10,
+      "strength": 15
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 200,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 150,
+      "strength-bind": 200,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "empress",
+    "damage": {
+      "cut": 50,
+      "bash": 50,
+      "stab": 110,
+      "fire": 110,
+      "ice": 110,
+      "elec": 120,
+      "wind": 110,
+      "light": 200,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Boulder Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Boulder Hand"
+      }
+    ],
+    "exp": 1437,
+    "floors": "2, 4",
+    "hp": 394,
+    "id": "idle-basalt",
+    "labyrinth": "Group Date Cafe",
+    "level": 24,
+    "name": "Idle Basalt",
+    "skillIds": [
+      "stona",
+      "power-charge"
+    ],
+    "stats": {
+      "agility": 25,
+      "endurance": 28,
+      "luck": 28,
+      "magic": 22,
+      "strength": 32
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 50,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 40,
+      "ko": 100
+    },
+    "arcana": "strength",
+    "damage": {
+      "cut": 80,
+      "bash": 50,
+      "stab": 90,
+      "fire": 110,
+      "ice": 50,
+      "elec": 100,
+      "wind": 120,
+      "light": 100,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Triceps Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Triceps Mask"
+      }
+    ],
+    "exp": 4803,
+    "floors": "4",
+    "hp": 885,
+    "id": "immortal-gigas",
+    "labyrinth": "Inaba Pride Exhibit",
+    "level": 55,
+    "name": "Immortal Gigas",
+    "skillIds": [
+      "drain-touch",
+      "megaton-press",
+      "bestial-roar",
+      "double-action"
+    ],
+    "stats": {
+      "agility": 46,
+      "endurance": 54,
+      "luck": 38,
+      "magic": 52,
+      "strength": 68
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 20,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 20,
+      "ko": 100
+    },
+    "arcana": "justice",
+    "damage": {
+      "cut": 90,
+      "bash": 90,
+      "stab": 90,
+      "fire": 100,
+      "ice": 100,
+      "elec": 120,
+      "wind": 100,
+      "light": 50,
+      "dark": 50
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Machine Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Machine Mallet"
+      }
+    ],
+    "exp": 12500,
+    "floors": "3, 4",
+    "hp": 2000,
+    "id": "indignant-machine",
+    "labyrinth": "Inaba Pride Exhibit",
+    "level": 57,
+    "name": "Indignant Machine",
+    "skillIds": [
+      "lightning-smash",
+      "tousatsujin",
+      "scorching-blast",
+      "double-action-ii",
+      "wide-effect-ii"
+    ],
+    "stats": {
+      "agility": 42,
+      "endurance": 56,
+      "luck": 44,
+      "magic": 58,
+      "strength": 73
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 30,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 40,
+      "ko": 100
+    },
+    "arcana": "emperor",
+    "damage": {
+      "cut": 80,
+      "bash": 90,
+      "stab": 80,
+      "fire": 90,
+      "ice": 90,
+      "elec": 90,
+      "wind": 120,
+      "light": 120,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Knight Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Knight Reins"
+      },
+      {
+        "chance": 30,
+        "conditional": false,
+        "item": "Knight Lance"
+      }
+    ],
+    "exp": 9972,
+    "floors": "6-9",
+    "hp": 1228,
+    "id": "intrepid-knight",
+    "labyrinth": "Clock Tower",
+    "level": 66,
+    "name": "Intrepid Knight",
+    "skillIds": [
+      "lunge",
+      "torrent-shot",
+      "safeguard"
+    ],
+    "stats": {
+      "agility": 49,
+      "endurance": 61,
+      "luck": 46,
+      "magic": 67,
+      "strength": 72
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 50,
+      "agility-bind": 100,
+      "down": 70,
+      "ko": 100
+    },
+    "arcana": "strength",
+    "damage": {
+      "cut": 110,
+      "bash": 110,
+      "stab": 110,
+      "fire": 120,
+      "ice": 100,
+      "elec": 50,
+      "wind": 50,
+      "light": 100,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Nyogo Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Nyogo Kimono"
+      }
+    ],
+    "exp": 3029,
+    "floors": "1",
+    "hp": 363,
+    "id": "inviting-nyogo",
+    "labyrinth": "Inaba Pride Exhibit",
+    "level": 43,
+    "name": "Inviting Nyogo",
+    "skillIds": [
+      "garula",
+      "magarula",
+      "matarukaja"
+    ],
+    "stats": {
+      "agility": 38,
+      "endurance": 40,
+      "luck": 37,
+      "magic": 47,
+      "strength": 46
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 200,
+      "panic": 200,
+      "poison": 200,
+      "curse": 100,
+      "paralysis": 200,
+      "strength-bind": 100,
+      "magic-bind": 150,
+      "agility-bind": 100,
+      "down": 70,
+      "ko": 100
+    },
+    "arcana": "fortune",
+    "damage": {
+      "cut": 50,
+      "bash": 50,
+      "stab": 90,
+      "fire": 50,
+      "ice": 110,
+      "elec": 120,
+      "wind": 50,
+      "light": 200,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Dice Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Dice Dip"
+      }
+    ],
+    "exp": 2715,
+    "floors": "2, 3",
+    "hp": 428,
+    "id": "iron-dice",
+    "labyrinth": "Inaba Pride Exhibit",
+    "level": 46,
+    "name": "Iron Dice",
+    "skillIds": [
+      "self-destruct",
+      "bane-slice"
+    ],
+    "stats": {
+      "agility": 45,
+      "endurance": 45,
+      "luck": 40,
+      "magic": 42,
+      "strength": 56
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 30,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 20,
+      "ko": 100
+    },
+    "arcana": "hanged",
+    "damage": {
+      "cut": 90,
+      "bash": 50,
+      "stab": 50,
+      "fire": 100,
+      "ice": 50,
+      "elec": 120,
+      "wind": 100,
+      "light": 100,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "W Horse Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "W Horse Cuffs"
+      }
+    ],
+    "exp": 9163,
+    "floors": "5-7",
+    "hp": 972,
+    "id": "jotun-of-grief",
+    "labyrinth": "Clock Tower",
+    "level": 64,
+    "name": "Jotun of Grief",
+    "skillIds": [
+      "drain-touch",
+      "primal-force",
+      "marakunda"
+    ],
+    "stats": {
+      "agility": 50,
+      "endurance": 58,
+      "luck": 43,
+      "magic": 63,
+      "strength": 74
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 30,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 20,
+      "ko": 100
+    },
+    "arcana": "hanged",
+    "damage": {
+      "cut": 90,
+      "bash": 50,
+      "stab": 50,
+      "fire": 100,
+      "ice": 120,
+      "elec": 50,
+      "wind": 100,
+      "light": 100,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "B Horse Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "B Horse Cuffs"
+      },
+      {
+        "chance": 30,
+        "conditional": false,
+        "item": "B Horse Chain"
+      }
+    ],
+    "exp": 6881,
+    "floors": "1, 2, 5",
+    "hp": 919,
+    "id": "jotun-of-power",
+    "labyrinth": "Clock Tower",
+    "level": 56,
+    "name": "Jotun of Power",
+    "skillIds": [
+      "drain-touch",
+      "primal-force",
+      "matarukaja"
+    ],
+    "stats": {
+      "agility": 44,
+      "endurance": 53,
+      "luck": 38,
+      "magic": 56,
+      "strength": 62
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 150,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 150,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "empress",
+    "damage": {
+      "cut": 110,
+      "bash": 100,
+      "stab": 100,
+      "fire": 100,
+      "ice": 100,
+      "elec": 100,
+      "wind": 120,
+      "light": 200,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Eagle Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Eagle Wings"
+      }
+    ],
+    "exp": 160,
+    "floors": "2, 3",
+    "hp": 142,
+    "id": "jupiter-eagle",
+    "labyrinth": "You in Wonderland",
+    "level": 4,
+    "name": "Jupiter Eagle",
+    "skillIds": [
+      "makajam",
+      "cleave"
+    ],
+    "stats": {
+      "agility": 10,
+      "endurance": 12,
+      "luck": 14,
+      "magic": 8,
+      "strength": 9
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 150,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 200,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "justice",
+    "damage": {
+      "cut": 100,
+      "bash": 110,
+      "stab": 100,
+      "fire": 100,
+      "ice": 120,
+      "elec": 100,
+      "wind": 100,
+      "light": 100,
+      "dark": 200
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Sword Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Sword Hilt"
+      }
+    ],
+    "exp": 225,
+    "floors": "2, 3",
+    "hp": 162,
+    "id": "justice-sword",
+    "labyrinth": "You in Wonderland",
+    "level": 5,
+    "name": "Justice Sword",
+    "skillIds": [
+      "stunning-slice",
+      "toxic-slice"
+    ],
+    "stats": {
+      "agility": 9,
+      "endurance": 12,
+      "luck": 10,
+      "magic": 14,
+      "strength": 12
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 20,
+      "ko": 100
+    },
+    "arcana": "emperor",
+    "damage": {
+      "cut": 80,
+      "bash": 80,
+      "stab": 90,
+      "fire": 100,
+      "ice": 100,
+      "elec": 120,
+      "wind": 100,
+      "light": 0,
+      "dark": 120
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Castle Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Castle Rubble"
+      },
+      {
+        "chance": 30,
+        "conditional": false,
+        "item": "Castle Cannon"
+      }
+    ],
+    "exp": 7956,
+    "floors": "2-5",
+    "hp": 977,
+    "id": "king-castle",
+    "labyrinth": "Clock Tower",
+    "level": 58,
+    "name": "King Castle",
+    "skillIds": [
+      "poison-breath",
+      "myriad-arrows",
+      "masukukaja"
+    ],
+    "stats": {
+      "agility": 47,
+      "endurance": 52,
+      "luck": 45,
+      "magic": 62,
+      "strength": 57
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 10,
+      "panic": 10,
+      "poison": 10,
+      "curse": 30,
+      "paralysis": 10,
+      "strength-bind": 25,
+      "magic-bind": 25,
+      "agility-bind": 25,
+      "down": 0,
+      "ko": 0
+    },
+    "arcana": null,
+    "damage": {
+      "cut": 100,
+      "bash": 50,
+      "stab": 100,
+      "fire": 125,
+      "ice": 100,
+      "elec": 100,
+      "wind": 100,
+      "light": 0,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 100,
+        "conditional": false,
+        "item": "Kanroshu"
+      }
+    ],
+    "exp": 20101,
+    "floors": "1, 4",
+    "hp": 6450,
+    "id": "kowakashu",
+    "labyrinth": "Inaba Pride Exhibit",
+    "level": 60,
+    "name": "Kowakashu",
+    "skillIds": [
+      "rampage",
+      "spin-slash",
+      "vorpal-blade",
+      "ziodyne",
+      "maziodyne",
+      "garudyne",
+      "magarudyne",
+      "hamaon",
+      "mahamaon",
+      "lullaby-song",
+      "masukunda",
+      "diarahan",
+      "magic-boost"
+    ],
+    "stats": {
+      "agility": 46,
+      "endurance": 70,
+      "luck": 55,
+      "magic": 67,
+      "strength": 60
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 10,
+      "panic": 10,
+      "poison": 10,
+      "curse": 30,
+      "paralysis": 10,
+      "strength-bind": 25,
+      "magic-bind": 25,
+      "agility-bind": 25,
+      "down": 0,
+      "ko": 0
+    },
+    "arcana": null,
+    "damage": {
+      "cut": 100,
+      "bash": 50,
+      "stab": 100,
+      "fire": 100,
+      "ice": 50,
+      "elec": 50,
+      "wind": 50,
+      "light": 0,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 100,
+        "conditional": false,
+        "item": "Daiginjo"
+      }
+    ],
+    "exp": 20118,
+    "floors": "1, 4",
+    "hp": 6600,
+    "id": "kumiashira",
+    "labyrinth": "Inaba Pride Exhibit",
+    "level": 62,
+    "name": "Kumiashira",
+    "skillIds": [
+      "spin-slash",
+      "ziodyne",
+      "magarudyne",
+      "mahamaon",
+      "tentarafoo",
+      "lullaby-song",
+      "tarukaja",
+      "magic-boost",
+      "phys-boost"
+    ],
+    "stats": {
+      "agility": 48,
+      "endurance": 54,
+      "luck": 58,
+      "magic": 53,
+      "strength": 55
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 200,
+      "panic": 200,
+      "poison": 200,
+      "curse": 300,
+      "paralysis": 200,
+      "strength-bind": 100,
+      "magic-bind": 300,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "magician",
+    "damage": {
+      "cut": 100,
+      "bash": 120,
+      "stab": 110,
+      "fire": 120,
+      "ice": 100,
+      "elec": 100,
+      "wind": 100,
+      "light": 300,
+      "dark": 300
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Desk Piece"
+      },
+      {
+        "chance": 50,
+        "conditional": false,
+        "item": "Desk Leg"
+      }
+    ],
+    "exp": 80,
+    "floors": "1, 2",
+    "hp": 124,
+    "id": "laughing-table",
+    "labyrinth": "You in Wonderland",
+    "level": 3,
+    "name": "Laughing Table",
+    "skillIds": [
+      "mabufu"
+    ],
+    "stats": {
+      "agility": 4,
+      "endurance": 12,
+      "luck": 2,
+      "magic": 1,
+      "strength": 6
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 10,
+      "panic": 10,
+      "poison": 10,
+      "curse": 0,
+      "paralysis": 30,
+      "strength-bind": 10,
+      "magic-bind": 25,
+      "agility-bind": 50,
+      "down": 0,
+      "ko": 0
+    },
+    "arcana": null,
+    "damage": {
+      "cut": 100,
+      "bash": 100,
+      "stab": 50,
+      "fire": 75,
+      "ice": 100,
+      "elec": 125,
+      "wind": 100,
+      "light": 0,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 100,
+        "conditional": false,
+        "item": "Red Clothes"
+      }
+    ],
+    "exp": 14302,
+    "floors": "2-4",
+    "hp": 4900,
+    "id": "lovely-doll",
+    "labyrinth": "Evil Spirit Club",
+    "level": 50,
+    "name": "Lovely Doll",
+    "skillIds": [
+      "gigantic-fist",
+      "tousatsujin",
+      "bufudyne",
+      "megidola",
+      "mamudo",
+      "evil-smile",
+      "marakunda",
+      "trick-step",
+      "phys-boost"
+    ],
+    "stats": {
+      "agility": 37,
+      "endurance": 41,
+      "luck": 52,
+      "magic": 50,
+      "strength": 50
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 200,
+      "magic-bind": 100,
+      "agility-bind": 200,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "lovers",
+    "damage": {
+      "cut": 110,
+      "bash": 100,
+      "stab": 90,
+      "fire": 120,
+      "ice": 90,
+      "elec": 50,
+      "wind": 50,
+      "light": 200,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Snake Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Snake Ring"
+      },
+      {
+        "chance": 100,
+        "conditional": true,
+        "item": "Snake Skin"
+      }
+    ],
+    "exp": 831,
+    "floors": "1, 2, 4",
+    "hp": 264,
+    "id": "lustful-snake",
+    "labyrinth": "Group Date Cafe",
+    "level": 14,
+    "name": "Lustful Snake",
+    "skillIds": [
+      "binding-cry",
+      "thorn-cuffs"
+    ],
+    "stats": {
+      "agility": 19,
+      "endurance": 18,
+      "luck": 21,
+      "magic": 21,
+      "strength": 23
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 30,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "magician",
+    "damage": {
+      "cut": 5,
+      "bash": 5,
+      "stab": 5,
+      "fire": 5,
+      "ice": 5,
+      "elec": 5,
+      "wind": 5,
+      "light": 5,
+      "dark": 5
+    },
+    "drops": [
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Luxury Piece"
+      }
+    ],
+    "exp": 31500,
+    "floors": "1-9",
+    "hp": 5,
+    "id": "luxury-hand",
+    "labyrinth": "Clock Tower",
+    "level": 56,
+    "name": "Luxury Hand",
+    "skillIds": [
+      "megido",
+      "stona",
+      "mutudi",
+      "trick-step"
+    ],
+    "stats": {
+      "agility": 55,
+      "endurance": 62,
+      "luck": 52,
+      "magic": 99,
+      "strength": 58
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 200,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 150,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "magician",
+    "damage": {
+      "cut": 100,
+      "bash": 110,
+      "stab": 120,
+      "fire": 120,
+      "ice": 100,
+      "elec": 120,
+      "wind": 100,
+      "light": 200,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 55,
+        "conditional": false,
+        "item": "Tongue Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Tongue Skin"
+      }
+    ],
+    "exp": 60,
+    "floors": "0-3",
+    "hp": 144,
+    "id": "lying-hablerie",
+    "labyrinth": "You in Wonderland",
+    "level": 2,
+    "name": "Lying Hablerie",
+    "skillIds": [
+      "bufu"
+    ],
+    "stats": {
+      "agility": 7,
+      "endurance": 8,
+      "luck": 5,
+      "magic": 2,
+      "strength": 5
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 50,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 70,
+      "ko": 100
+    },
+    "arcana": "chariot",
+    "damage": {
+      "cut": 90,
+      "bash": 90,
+      "stab": 50,
+      "fire": 110,
+      "ice": 120,
+      "elec": 110,
+      "wind": 50,
+      "light": 100,
+      "dark": 200
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Wheel Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Wheel Axle"
+      },
+      {
+        "chance": 100,
+        "conditional": true,
+        "item": "Wheel Tail"
+      }
+    ],
+    "exp": 3312,
+    "floors": "3, 4",
+    "hp": 640,
+    "id": "mach-wheel",
+    "labyrinth": "Inaba Pride Exhibit",
+    "level": 49,
+    "name": "Mach Wheel",
+    "skillIds": [
+      "stardrop",
+      "power-charge"
+    ],
+    "stats": {
+      "agility": 52,
+      "endurance": 45,
+      "luck": 36,
+      "magic": 52,
+      "strength": 58
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 50,
+      "poison": 100,
+      "curse": 50,
+      "paralysis": 0,
+      "strength-bind": 50,
+      "magic-bind": 50,
+      "agility-bind": 150,
+      "down": 0,
+      "ko": 0
+    },
+    "arcana": null,
+    "damage": {
+      "cut": 100,
+      "bash": 100,
+      "stab": 100,
+      "fire": 150,
+      "ice": 150,
+      "elec": 10,
+      "wind": 10,
+      "light": 0,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 100,
+        "conditional": false,
+        "item": "Passion Shard"
+      }
+    ],
+    "exp": 5082,
+    "floors": "1, 4",
+    "hp": 3180,
+    "id": "messenger-of-love",
+    "labyrinth": "Group Date Cafe",
+    "level": 23,
+    "name": "Messenger of Love",
+    "skillIds": [
+      "lightning-smash",
+      "mazio",
+      "binding-cry"
+    ],
+    "stats": {
+      "agility": 21,
+      "endurance": 24,
+      "luck": 20,
+      "magic": 30,
+      "strength": 30
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 200,
+      "panic": 200,
+      "poison": 200,
+      "curse": 100,
+      "paralysis": 200,
+      "strength-bind": 100,
+      "magic-bind": 50,
+      "agility-bind": 100,
+      "down": 40,
+      "ko": 100
+    },
+    "arcana": "fortune",
+    "damage": {
+      "cut": 50,
+      "bash": 50,
+      "stab": 90,
+      "fire": 80,
+      "ice": 80,
+      "elec": 80,
+      "wind": 80,
+      "light": 0,
+      "dark": 120
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Ring Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Ring Lump"
+      },
+      {
+        "chance": 100,
+        "conditional": true,
+        "item": "Fire Ring Lump"
+      }
+    ],
+    "exp": 6475,
+    "floors": "1-4, 9",
+    "hp": 762,
+    "id": "mind-dice",
+    "labyrinth": "Clock Tower",
+    "level": 54,
+    "name": "Mind Dice",
+    "skillIds": [
+      "hamaon",
+      "lullaby-song",
+      "self-destruct"
+    ],
+    "stats": {
+      "agility": 46,
+      "endurance": 52,
+      "luck": 43,
+      "magic": 58,
+      "strength": 67
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 30,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 20,
+      "ko": 100
+    },
+    "arcana": "hanged",
+    "damage": {
+      "cut": 90,
+      "bash": 50,
+      "stab": 50,
+      "fire": 120,
+      "ice": 90,
+      "elec": 90,
+      "wind": 90,
+      "light": 90,
+      "dark": 90
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Bull Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Bull Chain"
+      },
+      {
+        "chance": 100,
+        "conditional": true,
+        "item": "Bull Horn"
+      }
+    ],
+    "exp": 14406,
+    "floors": "8, 9",
+    "hp": 1488,
+    "id": "minotaur-i",
+    "labyrinth": "Clock Tower",
+    "level": 69,
+    "name": "Minotaur I",
+    "skillIds": [
+      "brain-shake",
+      "rampage",
+      "power-charge",
+      "wide-effect-ii"
+    ],
+    "stats": {
+      "agility": 46,
+      "endurance": 60,
+      "luck": 51,
+      "magic": 70,
+      "strength": 76
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 300,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "lovers",
+    "damage": {
+      "cut": 90,
+      "bash": 90,
+      "stab": 90,
+      "fire": 90,
+      "ice": 120,
+      "elec": 100,
+      "wind": 90,
+      "light": 200,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Hoofer Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Hoofer Shoes"
+      }
+    ],
+    "exp": 1915,
+    "floors": "3",
+    "hp": 424,
+    "id": "natural-dancer",
+    "labyrinth": "Group Date Cafe",
+    "level": 23,
+    "name": "Natural Dancer",
+    "skillIds": [
+      "double-shot",
+      "single-shot"
+    ],
+    "stats": {
+      "agility": 24,
+      "endurance": 26,
+      "luck": 19,
+      "magic": 24,
+      "strength": 29
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 10,
+      "panic": 10,
+      "poison": 30,
+      "curse": 0,
+      "paralysis": 10,
+      "strength-bind": 25,
+      "magic-bind": 10,
+      "agility-bind": 25,
+      "down": 0,
+      "ko": 5
+    },
+    "arcana": null,
+    "damage": {
+      "cut": 150,
+      "bash": 150,
+      "stab": 25,
+      "fire": 25,
+      "ice": 25,
+      "elec": 150,
+      "wind": 25,
+      "light": 5,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 100,
+        "conditional": false,
+        "item": "Blue Clothes"
+      }
+    ],
+    "exp": 18590,
+    "floors": "4",
+    "hp": 9800,
+    "id": "old-doll",
+    "labyrinth": "Evil Spirit Club",
+    "level": 55,
+    "name": "Old Doll",
+    "skillIds": [
+      "deathbound",
+      "blade-of-fury",
+      "brain-shake",
+      "mabufudyne",
+      "mamudoon",
+      "evil-smile",
+      "marakunda",
+      "diarahan",
+      "phys-boost",
+      "wide-effect-ii"
+    ],
+    "stats": {
+      "agility": 60,
+      "endurance": 38,
+      "luck": 58,
+      "magic": 43,
+      "strength": 45
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "magician",
+    "damage": {
+      "cut": 5,
+      "bash": 5,
+      "stab": 5,
+      "fire": 5,
+      "ice": 5,
+      "elec": 5,
+      "wind": 5,
+      "light": 5,
+      "dark": 5
+    },
+    "drops": [
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Opulent Piece"
+      }
+    ],
+    "exp": 15000,
+    "floors": "1-4",
+    "hp": 5,
+    "id": "opulent-hand",
+    "labyrinth": "Inaba Pride Exhibit",
+    "level": 40,
+    "name": "Opulent Hand",
+    "skillIds": [
+      "lullaby-song",
+      "spiderweb",
+      "mutudi",
+      "trick-step"
+    ],
+    "stats": {
+      "agility": 50,
+      "endurance": 51,
+      "luck": 36,
+      "magic": 53,
+      "strength": 56
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 50,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 50,
+      "strength-bind": 0,
+      "magic-bind": 0,
+      "agility-bind": 100,
+      "down": 10,
+      "ko": 50
+    },
+    "arcana": "justice",
+    "damage": {
+      "cut": 80,
+      "bash": 80,
+      "stab": 80,
+      "fire": 100,
+      "ice": 120,
+      "elec": 100,
+      "wind": 100,
+      "light": 50,
+      "dark": 50
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Giant Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Giant Hilt"
+      },
+      {
+        "chance": 100,
+        "conditional": true,
+        "item": "Giant Sword"
+      }
+    ],
+    "exp": 21900,
+    "floors": "8, 9",
+    "hp": 2800,
+    "id": "order-giant",
+    "labyrinth": "Clock Tower",
+    "level": 72,
+    "name": "Order Giant",
+    "skillIds": [
+      "megaton-press",
+      "deathbound",
+      "bestial-roar",
+      "double-action-ii",
+      "wide-effect-ii"
+    ],
+    "stats": {
+      "agility": 54,
+      "endurance": 64,
+      "luck": 55,
+      "magic": 71,
+      "strength": 74
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 50,
+      "panic": 30,
+      "poison": 20,
+      "curse": 50,
+      "paralysis": 50,
+      "strength-bind": 20,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 0,
+      "ko": 0
+    },
+    "arcana": null,
+    "damage": {
+      "cut": 100,
+      "bash": 100,
+      "stab": 100,
+      "fire": 100,
+      "ice": 100,
+      "elec": 100,
+      "wind": 100,
+      "light": 0,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 100,
+        "conditional": false,
+        "item": "Painted Card"
+      }
+    ],
+    "exp": 5053,
+    "floors": "3",
+    "hp": 3500,
+    "id": "painting-soldier",
+    "labyrinth": "You in Wonderland",
+    "level": 15,
+    "name": "Painting Soldier",
+    "skillIds": [
+      "mighty-swing",
+      "silent-song",
+      "spiderweb"
+    ],
+    "stats": {
+      "agility": 1,
+      "endurance": 32,
+      "luck": 20,
+      "magic": 28,
+      "strength": 25
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 50,
+      "agility-bind": 150,
+      "down": 60,
+      "ko": 100
+    },
+    "arcana": "hermit",
+    "damage": {
+      "cut": 110,
+      "bash": 110,
+      "stab": 110,
+      "fire": 120,
+      "ice": 90,
+      "elec": 90,
+      "wind": 50,
+      "light": 100,
+      "dark": 50
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Ghost Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Ghost Lamp"
+      }
+    ],
+    "exp": 3060,
+    "floors": "1, 2",
+    "hp": 424,
+    "id": "phantom-mage",
+    "labyrinth": "Evil Spirit Club",
+    "level": 30,
+    "name": "Phantom Mage",
+    "skillIds": [
+      "garula",
+      "magarula",
+      "wind-corrosion"
+    ],
+    "stats": {
+      "agility": 32,
+      "endurance": 31,
+      "luck": 28,
+      "magic": 35,
+      "strength": 31
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 50,
+      "agility-bind": 150,
+      "down": 60,
+      "ko": 100
+    },
+    "arcana": "hermit",
+    "damage": {
+      "cut": 110,
+      "bash": 110,
+      "stab": 110,
+      "fire": 120,
+      "ice": 90,
+      "elec": 90,
+      "wind": 50,
+      "light": 100,
+      "dark": 50
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Phantom Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Phantom Lamp"
+      }
+    ],
+    "exp": 3445,
+    "floors": "3, 4",
+    "hp": 635,
+    "id": "phantom-master",
+    "labyrinth": "Evil Spirit Club",
+    "level": 36,
+    "name": "Phantom Master",
+    "skillIds": [
+      "agilao",
+      "maragion",
+      "fire-corrosion"
+    ],
+    "stats": {
+      "agility": 34,
+      "endurance": 34,
+      "luck": 28,
+      "magic": 41,
+      "strength": 38
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 200,
+      "panic": 200,
+      "poison": 200,
+      "curse": 100,
+      "paralysis": 200,
+      "strength-bind": 100,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 70,
+      "ko": 100
+    },
+    "arcana": "fortune",
+    "damage": {
+      "cut": 50,
+      "bash": 50,
+      "stab": 50,
+      "fire": 50,
+      "ice": 120,
+      "elec": 110,
+      "wind": 50,
+      "light": 0,
+      "dark": 200
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Craps Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Craps Lump"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Craps Eye"
+      }
+    ],
+    "exp": 3705,
+    "floors": "3, 4",
+    "hp": 582,
+    "id": "platinum-dice",
+    "labyrinth": "Inaba Pride Exhibit",
+    "level": 52,
+    "name": "Platinum Dice",
+    "skillIds": [
+      "self-destruct",
+      "dream-slice",
+      "mind-charge"
+    ],
+    "stats": {
+      "agility": 46,
+      "endurance": 56,
+      "luck": 33,
+      "magic": 58,
+      "strength": 56
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 150,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 200,
+      "magic-bind": 200,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": null,
+    "damage": {
+      "cut": 100,
+      "bash": 110,
+      "stab": 100,
+      "fire": 90,
+      "ice": 90,
+      "elec": 90,
+      "wind": 120,
+      "light": 100,
+      "dark": 200
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Angel Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Angel Arrow"
+      }
+    ],
+    "exp": 599,
+    "floors": "1, 2",
+    "hp": 186,
+    "id": "possessive-cupid",
+    "labyrinth": "Group Date Cafe",
+    "level": 13,
+    "name": "Possessive Cupid",
+    "skillIds": [
+      "bufu",
+      "thorn-chains"
+    ],
+    "stats": {
+      "agility": 24,
+      "endurance": 17,
+      "luck": 18,
+      "magic": 19,
+      "strength": 21
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 300,
+      "panic": 300,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 300,
+      "strength-bind": 100,
+      "magic-bind": 200,
+      "agility-bind": 150,
+      "down": 100,
+      "ko": 200
+    },
+    "arcana": "hanged",
+    "damage": {
+      "cut": 90,
+      "bash": 50,
+      "stab": 90,
+      "fire": 100,
+      "ice": 100,
+      "elec": 100,
+      "wind": 100,
+      "light": 0,
+      "dark": 300
+    },
+    "drops": [
+      {
+        "chance": 50,
+        "conditional": false,
+        "item": "Lexy Piece"
+      },
+      {
+        "chance": 35,
+        "conditional": false,
+        "item": "Lexy Ribbon"
+      },
+      {
+        "chance": 100,
+        "conditional": true,
+        "item": "Lexy Cotton"
+      }
+    ],
+    "exp": 2850,
+    "floors": "1",
+    "hp": 398,
+    "id": "protective-lexy",
+    "labyrinth": "Evil Spirit Club",
+    "level": 29,
+    "name": "Protective Lexy",
+    "skillIds": [
+      "diarama",
+      "safeguard"
+    ],
+    "stats": {
+      "agility": 36,
+      "endurance": 36,
+      "luck": 36,
+      "magic": 27,
+      "strength": 34
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 30,
+      "agility-bind": 100,
+      "down": 20,
+      "ko": 100
+    },
+    "arcana": "hierophant",
+    "damage": {
+      "cut": 110,
+      "bash": 110,
+      "stab": 110,
+      "fire": 120,
+      "ice": 50,
+      "elec": 50,
+      "wind": 50,
+      "light": 50,
+      "dark": 50
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Talisman Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Talisman Cape"
+      },
+      {
+        "chance": 30,
+        "conditional": false,
+        "item": "Talisman Staff"
+      }
+    ],
+    "exp": 11196,
+    "floors": "3-8",
+    "hp": 1158,
+    "id": "purple-sigil",
+    "labyrinth": "Clock Tower",
+    "level": 60,
+    "name": "Purple Sigil",
+    "skillIds": [
+      "garudyne",
+      "ziodyne",
+      "stone-mist"
+    ],
+    "stats": {
+      "agility": 52,
+      "endurance": 55,
+      "luck": 38,
+      "magic": 68,
+      "strength": 64
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 50,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 40,
+      "ko": 100
+    },
+    "arcana": "strength",
+    "damage": {
+      "cut": 50,
+      "bash": 90,
+      "stab": 90,
+      "fire": 110,
+      "ice": 120,
+      "elec": 110,
+      "wind": 50,
+      "light": 100,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Musha Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Musha Helm"
+      }
+    ],
+    "exp": 4668,
+    "floors": "2, 3",
+    "hp": 946,
+    "id": "rain-leg-musha",
+    "labyrinth": "Inaba Pride Exhibit",
+    "level": 50,
+    "name": "Rain Leg Musha",
+    "skillIds": [
+      "guillotine",
+      "blade-of-fury",
+      "wide-effect"
+    ],
+    "stats": {
+      "agility": 46,
+      "endurance": 48,
+      "luck": 38,
+      "magic": 49,
+      "strength": 63
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "strength",
+    "damage": {
+      "cut": 90,
+      "bash": 90,
+      "stab": 90,
+      "fire": 100,
+      "ice": 100,
+      "elec": 120,
+      "wind": 100,
+      "light": 200,
+      "dark": 200
+    },
+    "drops": [
+      {
+        "chance": 50,
+        "conditional": false,
+        "item": "Elder Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Elder Mist"
+      },
+      {
+        "chance": 100,
+        "conditional": true,
+        "item": "Elder Core"
+      }
+    ],
+    "exp": 6670,
+    "floors": "4",
+    "hp": 588,
+    "id": "rainy-brother-1",
+    "labyrinth": "Evil Spirit Club",
+    "level": 40,
+    "name": "Rainy Brother 1",
+    "skillIds": [
+      "tousatsujin",
+      "scorching-blast",
+      "masukunda"
+    ],
+    "stats": {
+      "agility": 38,
+      "endurance": 38,
+      "luck": 32,
+      "magic": 42,
+      "strength": 42
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "lovers",
+    "damage": {
+      "cut": 90,
+      "bash": 90,
+      "stab": 90,
+      "fire": 100,
+      "ice": 100,
+      "elec": 120,
+      "wind": 100,
+      "light": 200,
+      "dark": 200
+    },
+    "drops": [
+      {
+        "chance": 50,
+        "conditional": false,
+        "item": "Rainy Piece"
+      },
+      {
+        "chance": 35,
+        "conditional": false,
+        "item": "Rainy Breath"
+      },
+      {
+        "chance": 35,
+        "conditional": false,
+        "item": "Rainy Core"
+      }
+    ],
+    "exp": 3040,
+    "floors": "2-4",
+    "hp": 533,
+    "id": "rainy-brother-2",
+    "labyrinth": "Evil Spirit Club",
+    "level": 32,
+    "name": "Rainy Brother 2",
+    "skillIds": [
+      "fang-smash",
+      "kidney-smash",
+      "masukunda"
+    ],
+    "stats": {
+      "agility": 36,
+      "endurance": 34,
+      "luck": 28,
+      "magic": 36,
+      "strength": 44
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 50,
+      "agility-bind": 100,
+      "down": 60,
+      "ko": 100
+    },
+    "arcana": "priestess",
+    "damage": {
+      "cut": 90,
+      "bash": 90,
+      "stab": 90,
+      "fire": 120,
+      "ice": 100,
+      "elec": 100,
+      "wind": 50,
+      "light": 100,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Urn Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Urn Hair"
+      }
+    ],
+    "exp": 3195,
+    "floors": "2-4",
+    "hp": 441,
+    "id": "rainy-pot",
+    "labyrinth": "Evil Spirit Club",
+    "level": 37,
+    "name": "Rainy Pot",
+    "skillIds": [
+      "zionga",
+      "mazionga",
+      "elec-corrosion"
+    ],
+    "stats": {
+      "agility": 34,
+      "endurance": 35,
+      "luck": 31,
+      "magic": 36,
+      "strength": 32
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 50,
+      "magic-bind": 50,
+      "agility-bind": 100,
+      "down": 40,
+      "ko": 100
+    },
+    "arcana": "chariot",
+    "damage": {
+      "cut": 50,
+      "bash": 90,
+      "stab": 50,
+      "fire": 100,
+      "ice": 50,
+      "elec": 100,
+      "wind": 120,
+      "light": 100,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "H Drive Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "H Drive Wheel"
+      },
+      {
+        "chance": 100,
+        "conditional": true,
+        "item": "H Drive Gear"
+      }
+    ],
+    "exp": 8897,
+    "floors": "1, 2, 5, 8",
+    "hp": 877,
+    "id": "rampage-drive",
+    "labyrinth": "Clock Tower",
+    "level": 57,
+    "name": "Rampage Drive",
+    "skillIds": [
+      "ziodyne",
+      "blade-of-fury",
+      "tarukaja",
+      "wide-effect"
+    ],
+    "stats": {
+      "agility": 49,
+      "endurance": 54,
+      "luck": 44,
+      "magic": 56,
+      "strength": 64
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 50,
+      "agility-bind": 100,
+      "down": 70,
+      "ko": 100
+    },
+    "arcana": "hermit",
+    "damage": {
+      "cut": 110,
+      "bash": 110,
+      "stab": 110,
+      "fire": 120,
+      "ice": 100,
+      "elec": 50,
+      "wind": 50,
+      "light": 100,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Sage Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Sage Coat"
+      }
+    ],
+    "exp": 4110,
+    "floors": "4",
+    "hp": 569,
+    "id": "reckless-okina",
+    "labyrinth": "Inaba Pride Exhibit",
+    "level": 53,
+    "name": "Reckless Okina",
+    "skillIds": [
+      "ziodyne",
+      "mazionga",
+      "mudoon"
+    ],
+    "stats": {
+      "agility": 45,
+      "endurance": 52,
+      "luck": 40,
+      "magic": 63,
+      "strength": 52
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 50,
+      "magic-bind": 50,
+      "agility-bind": 100,
+      "down": 40,
+      "ko": 100
+    },
+    "arcana": "chariot",
+    "damage": {
+      "cut": 80,
+      "bash": 50,
+      "stab": 100,
+      "fire": 50,
+      "ice": 120,
+      "elec": 100,
+      "wind": 50,
+      "light": 100,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "R Turret Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "R Cannon"
+      }
+    ],
+    "exp": 8761,
+    "floors": "4-7",
+    "hp": 922,
+    "id": "scarlet-turret",
+    "labyrinth": "Clock Tower",
+    "level": 62,
+    "name": "Scarlet Turret",
+    "skillIds": [
+      "agidyne",
+      "charge-shot",
+      "double-action-ii"
+    ],
+    "stats": {
+      "agility": 47,
+      "endurance": 56,
+      "luck": 48,
+      "magic": 64,
+      "strength": 71
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 50,
+      "agility-bind": 100,
+      "down": 70,
+      "ko": 100
+    },
+    "arcana": "hermit",
+    "damage": {
+      "cut": 110,
+      "bash": 110,
+      "stab": 110,
+      "fire": 50,
+      "ice": 50,
+      "elec": 120,
+      "wind": 100,
+      "light": 100,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Okina Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Okina Coat"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Okina Staff"
+      }
+    ],
+    "exp": 3884,
+    "floors": "1, 2",
+    "hp": 388,
+    "id": "shallow-okina",
+    "labyrinth": "Inaba Pride Exhibit",
+    "level": 44,
+    "name": "Shallow Okina",
+    "skillIds": [
+      "bufula",
+      "mabufula",
+      "marakunda"
+    ],
+    "stats": {
+      "agility": 39,
+      "endurance": 42,
+      "luck": 37,
+      "magic": 49,
+      "strength": 44
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 50,
+      "magic-bind": 50,
+      "agility-bind": 100,
+      "down": 40,
+      "ko": 100
+    },
+    "arcana": "chariot",
+    "damage": {
+      "cut": 50,
+      "bash": 90,
+      "stab": 50,
+      "fire": 100,
+      "ice": 120,
+      "elec": 100,
+      "wind": 50,
+      "light": 100,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Drive Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Drive Wheel"
+      },
+      {
+        "chance": 30,
+        "conditional": false,
+        "item": "Drive Sword"
+      }
+    ],
+    "exp": 10044,
+    "floors": "8, 9",
+    "hp": 975,
+    "id": "slaughter-drive",
+    "labyrinth": "Clock Tower",
+    "level": 68,
+    "name": "Slaughter Drive",
+    "skillIds": [
+      "garudyne",
+      "spin-slash",
+      "rakunda",
+      "wide-effect-ii"
+    ],
+    "stats": {
+      "agility": 54,
+      "endurance": 62,
+      "luck": 52,
+      "magic": 70,
+      "strength": 75
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 300,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "magician",
+    "damage": {
+      "cut": 100,
+      "bash": 110,
+      "stab": 100,
+      "fire": 100,
+      "ice": 120,
+      "elec": 100,
+      "wind": 100,
+      "light": 300,
+      "dark": 300
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Table Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Table Leg"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Table Silverware"
+      }
+    ],
+    "exp": 195,
+    "floors": "2, 3",
+    "hp": 243,
+    "id": "sleeping-table",
+    "labyrinth": "You in Wonderland",
+    "level": 6,
+    "name": "Sleeping Table",
+    "skillIds": [
+      "garu",
+      "lullaby-song"
+    ],
+    "stats": {
+      "agility": 13,
+      "endurance": 12,
+      "luck": 12,
+      "magic": 12,
+      "strength": 14
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 300,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "lovers",
+    "damage": {
+      "cut": 90,
+      "bash": 90,
+      "stab": 90,
+      "fire": 90,
+      "ice": 120,
+      "elec": 90,
+      "wind": 90,
+      "light": 100,
+      "dark": 200
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Dancer Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Dancer Shoes"
+      }
+    ],
+    "exp": 1722,
+    "floors": "2",
+    "hp": 342,
+    "id": "soul-dancer",
+    "labyrinth": "Group Date Cafe",
+    "level": 18,
+    "name": "Soul Dancer",
+    "skillIds": [
+      "mow-down",
+      "thorn-shackles"
+    ],
+    "stats": {
+      "agility": 24,
+      "endurance": 21,
+      "luck": 28,
+      "magic": 24,
+      "strength": 26
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 200,
+      "agility-bind": 200,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "priestess",
+    "damage": {
+      "cut": 100,
+      "bash": 90,
+      "stab": 110,
+      "fire": 100,
+      "ice": 120,
+      "elec": 100,
+      "wind": 100,
+      "light": 100,
+      "dark": 200
+    },
+    "drops": [
+      {
+        "chance": 55,
+        "conditional": false,
+        "item": "Scripture Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Scripture Latch"
+      }
+    ],
+    "exp": 636,
+    "floors": "1-3",
+    "hp": 184,
+    "id": "spurious-book",
+    "labyrinth": "Group Date Cafe",
+    "level": 14,
+    "name": "Spurious Book",
+    "skillIds": [
+      "garu",
+      "zio"
+    ],
+    "stats": {
+      "agility": 18,
+      "endurance": 16,
+      "luck": 15,
+      "magic": 21,
+      "strength": 14
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "magician",
+    "damage": {
+      "cut": 5,
+      "bash": 5,
+      "stab": 5,
+      "fire": 5,
+      "ice": 5,
+      "elec": 5,
+      "wind": 5,
+      "light": 5,
+      "dark": 5
+    },
+    "drops": [
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Supreme Piece"
+      }
+    ],
+    "exp": 12500,
+    "floors": "1-4",
+    "hp": 5,
+    "id": "supreme-hand",
+    "labyrinth": "Evil Spirit Club",
+    "level": 25,
+    "name": "Supreme Hand",
+    "skillIds": [
+      "hama",
+      "mudo",
+      "mutudi",
+      "trick-step"
+    ],
+    "stats": {
+      "agility": 35,
+      "endurance": 37,
+      "luck": 46,
+      "magic": 36,
+      "strength": 40
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 10,
+      "panic": 10,
+      "poison": 10,
+      "curse": 10,
+      "paralysis": 30,
+      "strength-bind": 25,
+      "magic-bind": 25,
+      "agility-bind": 25,
+      "down": 0,
+      "ko": 0
+    },
+    "arcana": null,
+    "damage": {
+      "cut": 100,
+      "bash": 75,
+      "stab": 25,
+      "fire": 75,
+      "ice": 100,
+      "elec": 25,
+      "wind": 125,
+      "light": 0,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 100,
+        "conditional": false,
+        "item": "Dripping Sweat"
+      }
+    ],
+    "exp": 26283,
+    "floors": "3, 4",
+    "hp": 8000,
+    "id": "sweaty-guy",
+    "labyrinth": "Inaba Pride Exhibit",
+    "level": 65,
+    "name": "Sweaty Guy",
+    "skillIds": [
+      "deathbound",
+      "spin-slash",
+      "megaton-slam",
+      "lunge",
+      "maragidyne",
+      "tentarafoo",
+      "spiderweb",
+      "sukukaja",
+      "bestial-roar",
+      "power-charge",
+      "marakunda",
+      "trick-step",
+      "phys-boost"
+    ],
+    "stats": {
+      "agility": 56,
+      "endurance": 58,
+      "luck": 63,
+      "magic": 55,
+      "strength": 65
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 30,
+      "panic": 10,
+      "poison": 0,
+      "curse": 10,
+      "paralysis": 10,
+      "strength-bind": 25,
+      "magic-bind": 25,
+      "agility-bind": 25,
+      "down": 0,
+      "ko": 0
+    },
+    "arcana": null,
+    "damage": {
+      "cut": 50,
+      "bash": 50,
+      "stab": 100,
+      "fire": 100,
+      "ice": 100,
+      "elec": 125,
+      "wind": 50,
+      "light": 0,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 100,
+        "conditional": false,
+        "item": "Tangled Thread"
+      }
+    ],
+    "exp": 41236,
+    "floors": "8, 9",
+    "hp": 11050,
+    "id": "the-capturer",
+    "labyrinth": "Clock Tower",
+    "level": 80,
+    "name": "The Capturer",
+    "skillIds": [
+      "primal-force",
+      "rampage",
+      "blade-of-fury",
+      "maziodyne",
+      "mahamaon",
+      "mamudoon",
+      "stone-mist",
+      "poison-breath",
+      "silent-song",
+      "marakunda",
+      "magic-boost"
+    ],
+    "stats": {
+      "agility": 60,
+      "endurance": 63,
+      "luck": 75,
+      "magic": 73,
+      "strength": 70
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 10,
+      "panic": 10,
+      "poison": 10,
+      "curse": 10,
+      "paralysis": 10,
+      "strength-bind": 10,
+      "magic-bind": 10,
+      "agility-bind": 10,
+      "down": 0,
+      "ko": 0
+    },
+    "arcana": null,
+    "damage": {
+      "cut": 100,
+      "bash": 100,
+      "stab": 100,
+      "fire": 100,
+      "ice": 100,
+      "elec": 100,
+      "wind": 100,
+      "light": 0,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 100,
+        "conditional": false,
+        "item": "Death's Order"
+      }
+    ],
+    "exp": 98966,
+    "floors": "2, 4, 6, 8, 9",
+    "hp": 13666,
+    "id": "the-reaper",
+    "labyrinth": "Clock Tower",
+    "level": 90,
+    "name": "The Reaper",
+    "skillIds": [
+      "myriad-arrows",
+      "charge-shot",
+      "deathbound",
+      "maragidyne",
+      "mabufudyne",
+      "maziodyne",
+      "magarudyne",
+      "megidolaon",
+      "mamudoon",
+      "tentarafoo",
+      "lullaby-song",
+      "silent-song",
+      "spiderweb",
+      "marakunda",
+      "power-charge",
+      "mind-charge",
+      "magic-boost",
+      "phys-boost",
+      "wide-effect-iii"
+    ],
+    "stats": {
+      "agility": 65,
+      "endurance": 72,
+      "luck": 84,
+      "magic": 80,
+      "strength": 90
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 10,
+      "panic": 10,
+      "poison": 0,
+      "curse": 10,
+      "paralysis": 30,
+      "strength-bind": 25,
+      "magic-bind": 25,
+      "agility-bind": 50,
+      "down": 0,
+      "ko": 0
+    },
+    "arcana": null,
+    "damage": {
+      "cut": 50,
+      "bash": 50,
+      "stab": 100,
+      "fire": 100,
+      "ice": 100,
+      "elec": 120,
+      "wind": 50,
+      "light": 0,
+      "dark": 0
+    },
+    "drops": [
+      {
+        "chance": 100,
+        "conditional": false,
+        "item": "Compound Eye"
+      }
+    ],
+    "exp": 49483,
+    "floors": "1, 3, 4, 7",
+    "hp": 9150,
+    "id": "the-watcher",
+    "labyrinth": "Clock Tower",
+    "level": 72,
+    "name": "The Watcher",
+    "skillIds": [
+      "torrent-shot",
+      "mabufudyne",
+      "garudyne",
+      "magarudyne",
+      "megidola",
+      "mamudoon",
+      "silent-song",
+      "muscle-down",
+      "marakunda",
+      "magic-boost"
+    ],
+    "stats": {
+      "agility": 56,
+      "endurance": 58,
+      "luck": 70,
+      "magic": 60,
+      "strength": 68
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 200,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 60,
+      "ko": 100
+    },
+    "arcana": "hierophant",
+    "damage": {
+      "cut": 100,
+      "bash": 100,
+      "stab": 100,
+      "fire": 100,
+      "ice": 100,
+      "elec": 100,
+      "wind": 120,
+      "light": 100,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Twins' Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Twins' Handcuffs"
+      }
+    ],
+    "exp": 3155,
+    "floors": "1-3",
+    "hp": 429,
+    "id": "trance-twins",
+    "labyrinth": "Evil Spirit Club",
+    "level": 31,
+    "name": "Trance Twins",
+    "skillIds": [
+      "broadshot",
+      "power-charge"
+    ],
+    "stats": {
+      "agility": 32,
+      "endurance": 35,
+      "luck": 30,
+      "magic": 30,
+      "strength": 39
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 150,
+      "panic": 150,
+      "poison": 100,
+      "curse": 150,
+      "paralysis": 150,
+      "strength-bind": 100,
+      "magic-bind": 300,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "priestess",
+    "damage": {
+      "cut": 100,
+      "bash": 100,
+      "stab": 100,
+      "fire": 50,
+      "ice": 120,
+      "elec": 50,
+      "wind": 50,
+      "light": 200,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Idol Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Idol Veil"
+      }
+    ],
+    "exp": 840,
+    "floors": "1-4",
+    "hp": 283,
+    "id": "tranquil-idol",
+    "labyrinth": "Group Date Cafe",
+    "level": 15,
+    "name": "Tranquil Idol",
+    "skillIds": [
+      "fire-dance",
+      "wind-dance",
+      "tarukaja"
+    ],
+    "stats": {
+      "agility": 14,
+      "endurance": 21,
+      "luck": 15,
+      "magic": 26,
+      "strength": 22
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "magician",
+    "damage": {
+      "cut": 5,
+      "bash": 5,
+      "stab": 5,
+      "fire": 5,
+      "ice": 5,
+      "elec": 5,
+      "wind": 5,
+      "light": 5,
+      "dark": 5
+    },
+    "drops": [
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Treasure Piece"
+      }
+    ],
+    "exp": 6000,
+    "floors": "1-4",
+    "hp": 5,
+    "id": "treasure-hand",
+    "labyrinth": "Group Date Cafe",
+    "level": 11,
+    "name": "Treasure Hand",
+    "skillIds": [
+      "megido",
+      "trick-step"
+    ],
+    "stats": {
+      "agility": 28,
+      "endurance": 22,
+      "luck": 24,
+      "magic": 18,
+      "strength": 27
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 50,
+      "agility-bind": 100,
+      "down": 70,
+      "ko": 100
+    },
+    "arcana": "strength",
+    "damage": {
+      "cut": 110,
+      "bash": 110,
+      "stab": 110,
+      "fire": 50,
+      "ice": 50,
+      "elec": 120,
+      "wind": 100,
+      "light": 0,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Leaf Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Leaf Kimono"
+      }
+    ],
+    "exp": 3906,
+    "floors": "3, 4",
+    "hp": 549,
+    "id": "valuing-nyogo",
+    "labyrinth": "Inaba Pride Exhibit",
+    "level": 53,
+    "name": "Valuing Nyogo",
+    "skillIds": [
+      "agidyne",
+      "maragion",
+      "hamaon"
+    ],
+    "stats": {
+      "agility": 44,
+      "endurance": 42,
+      "luck": 40,
+      "magic": 60,
+      "strength": 49
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 150,
+      "panic": 100,
+      "poison": 100,
+      "curse": 150,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 300,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "priestess",
+    "damage": {
+      "cut": 100,
+      "bash": 100,
+      "stab": 100,
+      "fire": 100,
+      "ice": 120,
+      "elec": 100,
+      "wind": 100,
+      "light": 100,
+      "dark": 200
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Madonna Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Madonna Veil"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Madonna Stool"
+      }
+    ],
+    "exp": 2760,
+    "floors": "4",
+    "hp": 480,
+    "id": "vehement-idol",
+    "labyrinth": "Group Date Cafe",
+    "level": 27,
+    "name": "Vehement Idol",
+    "skillIds": [
+      "wind-dance",
+      "elec-dance",
+      "mind-charge"
+    ],
+    "stats": {
+      "agility": 22,
+      "endurance": 30,
+      "luck": 25,
+      "magic": 38,
+      "strength": 26
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 100,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "magician",
+    "damage": {
+      "cut": 5,
+      "bash": 5,
+      "stab": 5,
+      "fire": 5,
+      "ice": 5,
+      "elec": 5,
+      "wind": 5,
+      "light": 5,
+      "dark": 5
+    },
+    "drops": [
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Wealth Piece"
+      }
+    ],
+    "exp": 2000,
+    "floors": "0-3",
+    "hp": 5,
+    "id": "wealth-hand",
+    "labyrinth": "You in Wonderland",
+    "level": 4,
+    "name": "Wealth Hand",
+    "skillIds": [
+      "trick-step"
+    ],
+    "stats": {
+      "agility": 14,
+      "endurance": 15,
+      "luck": 11,
+      "magic": 14,
+      "strength": 16
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 300,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "lovers",
+    "damage": {
+      "cut": 110,
+      "bash": 110,
+      "stab": 110,
+      "fire": 90,
+      "ice": 90,
+      "elec": 90,
+      "wind": 120,
+      "light": 200,
+      "dark": 100
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Butterfly Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Butterfly Wing"
+      }
+    ],
+    "exp": 2324,
+    "floors": "3, 4",
+    "hp": 324,
+    "id": "whimsical-papillon",
+    "labyrinth": "Group Date Cafe",
+    "level": 25,
+    "name": "Whimsical Papillon",
+    "skillIds": [
+      "poison-breath",
+      "hama",
+      "mudo"
+    ],
+    "stats": {
+      "agility": 27,
+      "endurance": 32,
+      "luck": 34,
+      "magic": 30,
+      "strength": 29
+    }
+  },
+  {
+    "ailments": {
+      "sleep": 100,
+      "panic": 100,
+      "poison": 100,
+      "curse": 100,
+      "paralysis": 100,
+      "strength-bind": 100,
+      "magic-bind": 300,
+      "agility-bind": 100,
+      "down": 100,
+      "ko": 100
+    },
+    "arcana": "magician",
+    "damage": {
+      "cut": 100,
+      "bash": 100,
+      "stab": 100,
+      "fire": 50,
+      "ice": 50,
+      "elec": 120,
+      "wind": 50,
+      "light": 100,
+      "dark": 200
+    },
+    "drops": [
+      {
+        "chance": 60,
+        "conditional": false,
+        "item": "Shaman Piece"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Shaman Robe"
+      },
+      {
+        "chance": 40,
+        "conditional": false,
+        "item": "Shaman Ring"
+      }
+    ],
+    "exp": 1708,
+    "floors": "2-4",
+    "hp": 280,
+    "id": "wondrous-magus",
+    "labyrinth": "Group Date Cafe",
+    "level": 19,
+    "name": "Wondrous Magus",
+    "skillIds": [
+      "elec-dance",
+      "spiderweb"
+    ],
+    "stats": {
+      "agility": 22,
+      "endurance": 23,
+      "luck": 26,
+      "magic": 28,
+      "strength": 25
+    }
+  }
+]

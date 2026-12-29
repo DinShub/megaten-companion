@@ -46,6 +46,7 @@
   </nav>
 
   <div class="app-bar__actions">
+    <app-variant-switch [game]="game()" />
     <a class="app-iconbtn" [routerLink]="settingsLink()" aria-label="Settings">
       <i class="pi pi-cog" aria-hidden="true"></i>
     </a>
@@ -104,6 +105,8 @@
         }
       </div>
     }
+
+    <app-variant-switch [game]="game()" />
 
     @for (entry of navEntries(); track entry.feature) {
       <a

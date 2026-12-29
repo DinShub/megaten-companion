@@ -9,6 +9,7 @@ import toggleswitch from '@primeuix/themes/lara/toggleswitch';
 
 import type { GameTheme, PrimaryColor } from '../games/game.model';
 import { DEFAULT_GAME_ID, GAMES, getGame } from '../games/game.registry';
+import { type ActiveTheme, resolveTheme, storedVariant } from './active-theme';
 import { SKINS } from './skins';
 
 /**
@@ -78,6 +79,34 @@ const APP_PRIMITIVES = {
     900: '#0a2350',
     950: '#06152f',
   },
+  // Persona Q's two teams. 500 is the fill (moonlit blue, TV yellow); 400, the
+  // dark-mode primary used for text and rules, is lifted for the blue only.
+  'p3-blue': {
+    50: '#eef4ff',
+    100: '#dbe8ff',
+    200: '#bfd6ff',
+    300: '#a0c4ff',
+    400: '#7fb0ff',
+    500: '#1f6bff',
+    600: '#1a5de6',
+    700: '#164cba',
+    800: '#123b8f',
+    900: '#0e2c69',
+    950: '#081a40',
+  },
+  'p4-gold': {
+    50: '#fffbe5',
+    100: '#fff3b8',
+    200: '#ffea85',
+    300: '#ffdf52',
+    400: '#ffd21f',
+    500: '#ffd21f',
+    600: '#e8ae00',
+    700: '#b08400',
+    800: '#7a5b00',
+    900: '#4d3a00',
+    950: '#2b2000',
+  },
 } as const;
 
 /**
@@ -121,7 +150,7 @@ export function gamePreset(theme: GameTheme): Preset {
  * run. A bare `/` or unknown path falls back to the default game; the shell
  * corrects it on the first `NavigationEnd` if the router redirects elsewhere.
  */
-export function bootTheme(): GameTheme {
+export function bootTheme(): ActiveTheme {
   let id: string | undefined;
   if (typeof document !== 'undefined') {
     const base = new URL(document.baseURI).pathname;
@@ -130,7 +159,8 @@ export function bootTheme(): GameTheme {
       : location.pathname;
     id = path.split('/').filter(Boolean)[0];
   }
-  return (getGame(id ?? '') ?? getGame(DEFAULT_GAME_ID) ?? GAMES[0]).theme;
+  const game = getGame(id ?? '') ?? getGame(DEFAULT_GAME_ID) ?? GAMES[0];
+  return resolveTheme(game, storedVariant(game.id));
 }
 
 /**

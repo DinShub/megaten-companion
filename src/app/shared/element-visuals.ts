@@ -87,6 +87,11 @@ export const SKILL_ELEMENT_CLS: Readonly<Record<string, string>> = {
   slash: 'el-phys',
   strike: 'el-phys',
   pierce: 'el-phys',
+  // Persona Q's names for the same three, and its navigator skills.
+  cut: 'el-phys',
+  bash: 'el-phys',
+  stab: 'el-phys',
+  navigation: 'el-special',
 };
 
 export const SKILL_ELEMENT_LABEL: Readonly<Record<string, string>> = {
@@ -118,4 +123,8 @@ export const SKILL_ELEMENT_LABEL: Readonly<Record<string, string>> = {
   slash: 'Slash',
   strike: 'Strike',
   pierce: 'Pierce',
+  cut: 'Cut',
+  bash: 'Bash',
+  stab: 'Stab',
+  navigation: 'Navigation',
 };

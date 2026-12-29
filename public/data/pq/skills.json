@@ -1,0 +1,4914 @@
+[
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Drains Elec dmg taken",
+    "element": "passive",
+    "id": "absorb-elec",
+    "name": "Absorb Elec",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Drains Fire dmg taken",
+    "element": "passive",
+    "id": "absorb-fire",
+    "name": "Absorb Fire",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Drains Ice dmg taken",
+    "element": "passive",
+    "id": "absorb-ice",
+    "name": "Absorb Ice",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Drains Wind dmg taken",
+    "element": "passive",
+    "id": "absorb-wind",
+    "name": "Absorb Wind",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "50% chance to nullify elemental dmg against user's row",
+    "element": "passive",
+    "id": "aegis-shield",
+    "name": "Aegis Shield",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "triglav"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 134
+    },
+    "description": "144 pwr, 70% acc",
+    "element": "stab",
+    "id": "aeon-rain",
+    "name": "Aeon Rain",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 8
+    },
+    "description": "42 pwr",
+    "element": "fire",
+    "id": "agi",
+    "name": "Agi",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "black-frost"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 46
+    },
+    "description": "152 pwr",
+    "element": "fire",
+    "id": "agidyne",
+    "name": "Agidyne",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "phoenix"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 28
+    },
+    "description": "85 pwr",
+    "element": "fire",
+    "id": "agilao",
+    "name": "Agilao",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "parvati"
+    ],
+    "cost": null,
+    "description": "1% HP restore for each step on map",
+    "element": "navigation",
+    "id": "alleys-of-light",
+    "name": "Alleys of Light",
+    "target": "All allies",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 40
+    },
+    "description": "Diarahan + Patra + Mutudi",
+    "element": "recovery",
+    "id": "amrita",
+    "name": "Amrita",
+    "target": "1 ally",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 160
+    },
+    "description": "202 pwr, 3 hits, 70% acc",
+    "element": "bash",
+    "id": "angelic-trumpet",
+    "name": "Angelic Trumpet",
+    "target": "Random foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "tsuchigumo"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 64
+    },
+    "description": "68 pwr, 70% acc",
+    "element": "stab",
+    "id": "arrow-rain",
+    "name": "Arrow Rain",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 48
+    },
+    "description": "99 pwr, 50% knockdown",
+    "element": "bash",
+    "id": "assault-dive",
+    "name": "Assault Dive",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "berith"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 56
+    },
+    "description": "88 pwr",
+    "element": "stab",
+    "id": "assault-shot",
+    "name": "Assault Shot",
+    "target": "1 col",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 10
+    },
+    "description": "55 pwr, 60% Curse",
+    "element": "cut",
+    "id": "bane-slice",
+    "name": "Bane Slice",
+    "target": "1 random foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Normal Bash attack",
+    "element": "bash",
+    "id": "bash",
+    "name": "Bash",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 18
+    },
+    "description": "Mutudi, only usable in battle",
+    "element": "recovery",
+    "id": "becalm",
+    "name": "Becalm",
+    "target": "1 row",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "nue"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 16
+    },
+    "description": "Act first + phys x1.3 for 3 turns",
+    "element": "support",
+    "id": "bestial-roar",
+    "name": "Bestial Roar",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "40% Paralysis",
+    "element": "ailment",
+    "id": "binding-cry",
+    "name": "Binding Cry",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "belphegor"
+    ],
+    "cost": null,
+    "description": "Bind affliction rate +30%",
+    "element": "passive",
+    "id": "binding-hands",
+    "name": "Binding Hands",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 99
+    },
+    "description": "360 pwr",
+    "element": "almighty",
+    "id": "black-viper",
+    "name": "Black Viper",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "tam-lin"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 126
+    },
+    "description": "165 pwr, 80% acc",
+    "element": "cut",
+    "id": "blade-of-fury",
+    "name": "Blade of Fury",
+    "target": "1 row",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "kartikeya"
+    ],
+    "cost": null,
+    "description": "Dmg dealt by allies against foes user attacked that same turn x1.2",
+    "element": "passive",
+    "id": "bloody-vanguard",
+    "name": "Bloody Vanguard",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "ananta"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 18
+    },
+    "description": "Dmg taken x0.7 + takes attacks in place of targets",
+    "element": "support",
+    "id": "body-shield",
+    "name": "Body Shield",
+    "target": "1 row",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "mezuki"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 48
+    },
+    "description": "40 pwr, deals Cut dmg, activates again when same foe is attacked",
+    "element": "elec",
+    "id": "bolt-link",
+    "name": "Bolt Link",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 12
+    },
+    "description": "42 pwr, Bash-based",
+    "element": "elec",
+    "id": "bolt-strike",
+    "name": "Bolt Strike",
+    "target": "1 random foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "siegfried"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 112
+    },
+    "description": "194 pwr, 60% Sleep",
+    "element": "bash",
+    "id": "brain-shake",
+    "name": "Brain Shake",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 24
+    },
+    "description": "54 pwr, 80% acc",
+    "element": "stab",
+    "id": "broadshot",
+    "name": "Broadshot",
+    "target": "1 row",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "mahakala"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 134
+    },
+    "description": "226 pwr",
+    "element": "cut",
+    "id": "brutal-slash",
+    "name": "Brutal Slash",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 18
+    },
+    "description": "66 pwr",
+    "element": "bash",
+    "id": "buchikamashi",
+    "name": "Buchikamashi",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 8
+    },
+    "description": "42 pwr",
+    "element": "ice",
+    "id": "bufu",
+    "name": "Bufu",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "skadi"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 46
+    },
+    "description": "152 pwr",
+    "element": "ice",
+    "id": "bufudyne",
+    "name": "Bufudyne",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "jack-frost"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 28
+    },
+    "description": "85 pwr",
+    "element": "ice",
+    "id": "bufula",
+    "name": "Bufula",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 100
+    },
+    "description": "75 pwr, 3-6 hits, 70% acc, activates each turn for 3 turns",
+    "element": "cut",
+    "id": "calamity-seed",
+    "name": "Calamity Seed",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "100% chance of safely gathering from Power Spots",
+    "element": "navigation",
+    "id": "calming-lull",
+    "name": "Calming Lull",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "206 pwr",
+    "element": "stab",
+    "id": "charge-shot",
+    "name": "Charge Shot",
+    "target": "1 col",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "anubis"
+    ],
+    "cost": null,
+    "description": "12 pwr HP restore when a Circle skill is active",
+    "element": "passive",
+    "id": "circle-recovery",
+    "name": "Circle Recovery",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "yatagarasu"
+    ],
+    "cost": null,
+    "description": "Reveals nearby chests + FOEs + shortcuts",
+    "element": "navigation",
+    "id": "clairvoyance",
+    "name": "Clairvoyance",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 28
+    },
+    "description": "74 pwr",
+    "element": "cut",
+    "id": "cleave",
+    "name": "Cleave",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "warrior-zeus"
+    ],
+    "cost": null,
+    "description": "30% splash for single-target skills",
+    "element": "passive",
+    "id": "colossal-swing",
+    "name": "Colossal Swing",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Crit rate +30%",
+    "element": "passive",
+    "id": "conqueror-title",
+    "name": "Conqueror Title",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "20% chance of rare material + gathering multiple times from Power Spots",
+    "element": "navigation",
+    "id": "cornucopia",
+    "name": "Cornucopia",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "182 pwr, 5-7 hits, 70% acc",
+    "element": "cut",
+    "id": "crazed-slash",
+    "name": "Crazed Slash",
+    "target": "Random foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "ose"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 28
+    },
+    "description": "Crit rate x1.3 for 3 turns",
+    "element": "support",
+    "id": "critical-eye",
+    "name": "Critical Eye",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Normal Cut attack",
+    "element": "cut",
+    "id": "cut",
+    "name": "Cut",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 18
+    },
+    "description": "15 pwr, 2-3 hits",
+    "element": "wind",
+    "id": "cyclone",
+    "name": "Cyclone",
+    "target": "Random in 1 row",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 176
+    },
+    "description": "80 pwr, 5-7 hits, 70% acc",
+    "element": "cut",
+    "id": "danse-macabre",
+    "name": "Danse Macabre",
+    "target": "Random foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "mot"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 16
+    },
+    "description": "Adds Dark resistance for 3 turns",
+    "element": "support",
+    "id": "dark-wall",
+    "name": "Dark Wall",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Dmg dealt by allies against foes user attacked that same turn x1.3",
+    "element": "passive",
+    "id": "deadly-vanguard",
+    "name": "Deadly Vanguard",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "100% knockdown",
+    "element": "ailment",
+    "id": "deafening-roar",
+    "name": "Deafening Roar",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "suparna"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 124
+    },
+    "description": "Normal attack when user's row attacks for 3 turns",
+    "element": "support",
+    "id": "death-chaser",
+    "name": "Death Chaser",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "yaksini"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 54
+    },
+    "description": "Normal attack when user's row is attacked for 3 turns",
+    "element": "support",
+    "id": "death-counter",
+    "name": "Death Counter",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 121
+    },
+    "description": "200 pwr, 30% instakill, 70% instakill against foes with ailments",
+    "element": "stab",
+    "id": "death-needle",
+    "name": "Death Needle",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "kali"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 145
+    },
+    "description": "187 pwr, 70% acc",
+    "element": "cut",
+    "id": "deathbound",
+    "name": "Deathbound",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "chernobog"
+    ],
+    "cost": null,
+    "description": "Dmg dealt x1.4 against foe with ailments",
+    "element": "passive",
+    "id": "deaths-scythe",
+    "name": "Death's Scythe",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 30
+    },
+    "description": "Dmg dealt + dmg taken + accuracy + evasion x0.6 for 3 turns",
+    "element": "support",
+    "id": "debilitate",
+    "name": "Debilitate",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "ippon-datara"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 24
+    },
+    "description": "30% Strength Bind each turn for 3 turns",
+    "element": "ailment",
+    "id": "decay-circle",
+    "name": "Decay Circle",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "vasuki"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 24
+    },
+    "description": "Removes -kaja effects",
+    "element": "support",
+    "id": "dekaja",
+    "name": "Dekaja",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "kingu"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 24
+    },
+    "description": "Removes -kunda effects",
+    "element": "support",
+    "id": "dekunda",
+    "name": "Dekunda",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Bash dmg dealt x1.2",
+    "element": "passive",
+    "id": "demons-bash",
+    "name": "Demon's Bash",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Cut dmg dealt x1.2",
+    "element": "passive",
+    "id": "demons-cut",
+    "name": "Demon's Cut",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Stab dmg dealt x1.2",
+    "element": "passive",
+    "id": "demons-stab",
+    "name": "Demon's Stab",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "pixie"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 6
+    },
+    "description": "52 pwr, HP restore",
+    "element": "recovery",
+    "id": "dia",
+    "name": "Dia",
+    "target": "1 ally",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "norn"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 36
+    },
+    "description": "100% HP restore",
+    "element": "recovery",
+    "id": "diarahan",
+    "name": "Diarahan",
+    "target": "1 ally",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "unicorn"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 18
+    },
+    "description": "115 pwr, HP restore",
+    "element": "recovery",
+    "id": "diarama",
+    "name": "Diarama",
+    "target": "1 ally",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 74
+    },
+    "description": "70% instakill",
+    "element": "dark",
+    "id": "die-for-me",
+    "name": "Die For Me!",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 8
+    },
+    "description": "70% Strength Bind",
+    "element": "ailment",
+    "id": "disarm",
+    "name": "Disarm",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 78
+    },
+    "description": "100 pwr, 70% acc, 40% instakill, activates each turn for 3 turns",
+    "element": "almighty",
+    "id": "door-of-hades",
+    "name": "Door of Hades",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 8
+    },
+    "description": "70% Sleep",
+    "element": "ailment",
+    "id": "dormina",
+    "name": "Dormina",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "30% chance to act again",
+    "element": "passive",
+    "id": "double-action",
+    "name": "Double Action",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "60% chance to act again",
+    "element": "passive",
+    "id": "double-action-ii",
+    "name": "Double Action II",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "turdak"
+    ],
+    "cost": null,
+    "description": "58 pwr, 2 Links possible after using a Link skill",
+    "element": "passive",
+    "id": "double-link",
+    "name": "Double Link",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 12
+    },
+    "description": "32 pwr, 2 hits",
+    "element": "stab",
+    "id": "double-shot",
+    "name": "Double Shot",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "kohryu"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 28
+    },
+    "description": "Act first + phys x1.5 for 3 turns",
+    "element": "support",
+    "id": "dragon-cry",
+    "name": "Dragon Cry",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "110 pwr, 100% dmg dealt restored as HP",
+    "element": "bash",
+    "id": "drain-touch",
+    "name": "Drain Touch",
+    "target": "1 random foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "90 pwr, 5 hits",
+    "element": "bash",
+    "id": "drastic-measure",
+    "name": "Drastic Measure",
+    "target": "Random foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 10
+    },
+    "description": "55 pwr, 60% Sleep",
+    "element": "cut",
+    "id": "dream-slice",
+    "name": "Dream Slice",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Elec dmg dealt x1.4",
+    "element": "passive",
+    "id": "elec-amp",
+    "name": "Elec Amp",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Elec dmg dealt x1.2",
+    "element": "passive",
+    "id": "elec-boost",
+    "name": "Elec Boost",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Lowers Elec resistance for 3 turns",
+    "element": "support",
+    "id": "elec-corrosion",
+    "name": "Elec Corrosion",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "50 pwr",
+    "element": "elec",
+    "id": "elec-dance",
+    "name": "Elec Dance",
+    "target": "1 row",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "hachiman"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 16
+    },
+    "description": "Adds Elec resistance for 3 turns",
+    "element": "support",
+    "id": "elec-wall",
+    "name": "Elec Wall",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "niddhoggr"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 138
+    },
+    "description": "240 pwr, activates at end of turn",
+    "element": "stab",
+    "id": "end-shot",
+    "name": "End Shot",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "40% chance of rare material from foes",
+    "element": "navigation",
+    "id": "endless-bounty",
+    "name": "Endless Bounty",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "satan"
+    ],
+    "cost": null,
+    "description": "Survive with 1 HP once per battle after a mortal blow",
+    "element": "passive",
+    "id": "endure",
+    "name": "Endure",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "genbu"
+    ],
+    "cost": {
+      "type": "gauge",
+      "value": 3
+    },
+    "description": "Extends -kaja effects by 3 turns",
+    "element": "navigation",
+    "id": "eternal-melody",
+    "name": "Eternal Melody",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "legion"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 16
+    },
+    "description": "40% Curse",
+    "element": "ailment",
+    "id": "evil-smile",
+    "name": "Evil Smile",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 8
+    },
+    "description": "70% Curse",
+    "element": "ailment",
+    "id": "evil-touch",
+    "name": "Evil Touch",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "koropokkur"
+    ],
+    "cost": null,
+    "description": "Reveals nearby shortcuts",
+    "element": "navigation",
+    "id": "faeries-vigil",
+    "name": "Faerie's Vigil",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "oni"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 62
+    },
+    "description": "102 pwr, dmg dealt by target x0.7 for 3 turns",
+    "element": "bash",
+    "id": "fang-smash",
+    "name": "Fang Smash",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Reveals faraway chests + FOEs + shortcuts",
+    "element": "navigation",
+    "id": "farsight",
+    "name": "Farsight",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "red-rider"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 76
+    },
+    "description": "149 pwr, activates at end of turn",
+    "element": "cut",
+    "id": "fatal-end",
+    "name": "Fatal End",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Fire dmg dealt x1.4",
+    "element": "passive",
+    "id": "fire-amp",
+    "name": "Fire Amp",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Fire dmg dealt x1.2",
+    "element": "passive",
+    "id": "fire-boost",
+    "name": "Fire Boost",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Lowers Fire resistance for 3 turns",
+    "element": "support",
+    "id": "fire-corrosion",
+    "name": "Fire Corrosion",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "50 pwr, 50% splash",
+    "element": "fire",
+    "id": "fire-dance",
+    "name": "Fire Dance",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 16
+    },
+    "description": "30 pwr, 25% splash",
+    "element": "fire",
+    "id": "fire-spray",
+    "name": "Fire Spray",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "mada"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 16
+    },
+    "description": "Adds Fire resistance for 3 turns",
+    "element": "support",
+    "id": "fire-wall",
+    "name": "Fire Wall",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "neko-shogun"
+    ],
+    "cost": null,
+    "description": "Dmg dealt x1.2 when attacking before all foes act",
+    "element": "passive",
+    "id": "first-star",
+    "name": "First Star",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "yatsufusa"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 48
+    },
+    "description": "40 pwr, deals Cut dmg, activates again when same foe is attacked",
+    "element": "fire",
+    "id": "flame-link",
+    "name": "Flame Link",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "seiten-taisei",
+      "orpheus-telos"
+    ],
+    "cost": null,
+    "description": "50% chance of normal attack activating twice",
+    "element": "passive",
+    "id": "forked-spear",
+    "name": "Forked Spear",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Reveals faraway chests",
+    "element": "navigation",
+    "id": "fortune-hunter",
+    "name": "Fortune Hunter",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "alraune"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 18
+    },
+    "description": "Mutudi at end of turn for 3 turns",
+    "element": "recovery",
+    "id": "free-memento",
+    "name": "Free Memento",
+    "target": "User's row",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 16
+    },
+    "description": "52 pwr, Cut-based",
+    "element": "ice",
+    "id": "frost-edge",
+    "name": "Frost Edge",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "gozuki"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 48
+    },
+    "description": "40 pwr, deals Cut dmg, activates again when same foe is attacked",
+    "element": "ice",
+    "id": "frost-link",
+    "name": "Frost Link",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 12
+    },
+    "description": "30 pwr",
+    "element": "ice",
+    "id": "frozen-spear",
+    "name": "Frozen Spear",
+    "target": "1 col",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Crit dmg dealt x1.4",
+    "element": "passive",
+    "id": "furious-fists",
+    "name": "Furious Fists",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 12
+    },
+    "description": "42 pwr, Bash-based",
+    "element": "fire",
+    "id": "fusion-blast",
+    "name": "Fusion Blast",
+    "target": "1 random foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "cu-chulainn"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 48
+    },
+    "description": "40 pwr, deals Cut dmg, activates again when same foe is attacked",
+    "element": "wind",
+    "id": "gale-link",
+    "name": "Gale Link",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 8
+    },
+    "description": "42 pwr",
+    "element": "wind",
+    "id": "garu",
+    "name": "Garu",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "garuda"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 46
+    },
+    "description": "152 pwr",
+    "element": "wind",
+    "id": "garudyne",
+    "name": "Garudyne",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "titania"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 28
+    },
+    "description": "85 pwr",
+    "element": "wind",
+    "id": "garula",
+    "name": "Garula",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "2-5 hits, 100% Countdown",
+    "element": "almighty",
+    "id": "gears-of-time",
+    "name": "Gears of Time",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "abaddon"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 110
+    },
+    "description": "143 pwr, 50% splash",
+    "element": "bash",
+    "id": "gigantic-fist",
+    "name": "Gigantic Fist",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "eligor"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 38
+    },
+    "description": "78 pwr, Cut-based",
+    "element": "ice",
+    "id": "glacial-edge",
+    "name": "Glacial Edge",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Bash dmg dealt x1.4",
+    "element": "passive",
+    "id": "gods-bash",
+    "name": "God's Bash",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Cut dmg dealt x1.4",
+    "element": "passive",
+    "id": "gods-cut",
+    "name": "God's Cut",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "zaou-gongen"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 172
+    },
+    "description": "284 pwr",
+    "element": "bash",
+    "id": "gods-hand",
+    "name": "God's Hand",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Stab dmg dealt x1.4",
+    "element": "passive",
+    "id": "gods-stab",
+    "name": "God's Stab",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "flauros"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 92
+    },
+    "description": "123 pwr, Cut-based",
+    "element": "fire",
+    "id": "gokuentou",
+    "name": "Gokuentou",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "50% chance of attack skill activating twice",
+    "element": "passive",
+    "id": "golden-gemini",
+    "name": "Golden Gemini",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "ardha"
+    ],
+    "cost": null,
+    "description": "Dmg dealt by Link skills +20% for each time activated",
+    "element": "passive",
+    "id": "golden-link",
+    "name": "Golden Link",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 16
+    },
+    "description": "Rakukaja",
+    "element": "support",
+    "id": "guarding-staff",
+    "name": "Guarding Staff",
+    "target": "1 row",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 16
+    },
+    "description": "Tarukaja",
+    "element": "support",
+    "id": "guiding-sword",
+    "name": "Guiding Sword",
+    "target": "1 row",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "white-rider"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 87
+    },
+    "description": "152 pwr, dmg dealt x1.4 against foes with ailments",
+    "element": "cut",
+    "id": "guillotine",
+    "name": "Guillotine",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 24
+    },
+    "description": "57 pwr, Cut-based",
+    "element": "fire",
+    "id": "gurentou",
+    "name": "Gurentou",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "succubus"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 84
+    },
+    "description": "92 pwr, 70% acc",
+    "element": "stab",
+    "id": "hailstorm",
+    "name": "Hailstorm",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 12
+    },
+    "description": "40% instakill",
+    "element": "light",
+    "id": "hama",
+    "name": "Hama",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "virtue"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 24
+    },
+    "description": "60% instakill",
+    "element": "light",
+    "id": "hamaon",
+    "name": "Hamaon",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "107 pwr",
+    "element": "cut",
+    "id": "hard-slash",
+    "name": "Hard Slash",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "dis"
+    ],
+    "cost": null,
+    "description": "10% chance of rare material + gathering multiple times from Power Spots",
+    "element": "navigation",
+    "id": "harvest-prayer",
+    "name": "Harvest Prayer",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 164
+    },
+    "description": "60 pwr, 8 hits, 70% acc",
+    "element": "cut",
+    "id": "hassou-tobi",
+    "name": "Hassou Tobi",
+    "target": "Random foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "gauge",
+      "value": 1
+    },
+    "description": "20 pwr HP restore, activates each turn for 3 turns",
+    "element": "navigation",
+    "id": "healing-breeze",
+    "name": "Healing Breeze",
+    "target": "All allies",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "gabriel"
+    ],
+    "cost": null,
+    "description": "HP restore x1.4 for Recovery skills",
+    "element": "passive",
+    "id": "healing-hand",
+    "name": "Healing Hand",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 68
+    },
+    "description": "100 pwr, HP restore, Patra, activates each turn for 3 turns",
+    "element": "recovery",
+    "id": "healing-harp",
+    "name": "Healing Harp",
+    "target": "All allies",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "gauge",
+      "value": 3
+    },
+    "description": "70 pwr HP restore, activates each turn for 3 turns",
+    "element": "navigation",
+    "id": "healing-tide",
+    "name": "Healing Tide",
+    "target": "All allies",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 30
+    },
+    "description": "Dmg dealt + dmg taken + accuracy + evasion x1.4 for 3 turns",
+    "element": "support",
+    "id": "heat-riser",
+    "name": "Heat Riser",
+    "target": "1 ally",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "hitokotonusi"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 92
+    },
+    "description": "121 pwr, 50% splash",
+    "element": "bash",
+    "id": "heat-wave",
+    "name": "Heat Wave",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 182
+    },
+    "description": "310 pwr",
+    "element": "cut",
+    "id": "heavens-blade",
+    "name": "Heaven's Blade",
+    "target": "1 random foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "rangda"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 98
+    },
+    "description": "127 pwr",
+    "element": "stab",
+    "id": "heavy-shot",
+    "name": "Heavy Shot",
+    "target": "1 col",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "yoshitsune"
+    ],
+    "cost": null,
+    "description": "30% chance of attack skill activating twice",
+    "element": "passive",
+    "id": "heroic-gemini",
+    "name": "Heroic Gemini",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "leanan-sidhe"
+    ],
+    "cost": null,
+    "description": "5% HP restore, activates each turn",
+    "element": "navigation",
+    "id": "heroic-wind",
+    "name": "Heroic Wind",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 92
+    },
+    "description": "165 pwr, 60% Curse",
+    "element": "cut",
+    "id": "hex-slice",
+    "name": "Hex Slice",
+    "target": "1 random foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "surt"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 135
+    },
+    "description": "200 pwr, Cut-based",
+    "element": "fire",
+    "id": "hientou",
+    "name": "Hientou",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 28
+    },
+    "description": "Nullifies one ailment or bind for 3 turns",
+    "element": "recovery",
+    "id": "holy-blessing",
+    "name": "Holy Blessing",
+    "target": "All allies",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "dominion"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 88
+    },
+    "description": "168 pwr",
+    "element": "bash",
+    "id": "holy-touch",
+    "name": "Holy Touch",
+    "target": "1 random foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "120 pwr, counters with Strength + Magic + Agility Binds against vow breakers",
+    "element": "almighty",
+    "id": "holy-wrath",
+    "name": "Holy Wrath",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "azumi"
+    ],
+    "cost": null,
+    "description": "20% chance of rare material from foes",
+    "element": "navigation",
+    "id": "hunting-prayer",
+    "name": "Hunting Prayer",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Ice dmg dealt x1.4",
+    "element": "passive",
+    "id": "ice-amp",
+    "name": "Ice Amp",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Ice dmg dealt x1.2",
+    "element": "passive",
+    "id": "ice-boost",
+    "name": "Ice Boost",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Lowers Ice resistance for 3 turns",
+    "element": "support",
+    "id": "ice-corrosion",
+    "name": "Ice Corrosion",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "50 pwr",
+    "element": "ice",
+    "id": "ice-dance",
+    "name": "Ice Dance",
+    "target": "1 col",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "king-frost"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 16
+    },
+    "description": "Adds Ice resistance for 3 turns",
+    "element": "support",
+    "id": "ice-wall",
+    "name": "Ice Wall",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 58
+    },
+    "description": "120 pwr, 2-4 hits",
+    "element": "ice",
+    "id": "icy-paradise",
+    "name": "Icy Paradise",
+    "target": "Random foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "alilat"
+    ],
+    "cost": null,
+    "description": "50% chance to nullify phys dmg against user",
+    "element": "passive",
+    "id": "immunity-buffer",
+    "name": "Immunity Buffer",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "incubus"
+    ],
+    "cost": null,
+    "description": "Ailment affliction rate +30%",
+    "element": "passive",
+    "id": "impure-reach",
+    "name": "Impure Reach",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Fire dmg dealt x1.5",
+    "element": "passive",
+    "id": "inferno-boost",
+    "name": "Inferno Boost",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "chi-you",
+      "thanatos"
+    ],
+    "cost": null,
+    "description": "88 pwr, 8 Links possible after using a Link skill",
+    "element": "passive",
+    "id": "infinite-link",
+    "name": "Infinite Link",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "gauge",
+      "value": 5
+    },
+    "description": "Nullifies dmg taken for 1 turn",
+    "element": "navigation",
+    "id": "into-the-void",
+    "name": "Into the Void",
+    "target": "All allies",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 24
+    },
+    "description": "57 pwr, Cut-based",
+    "element": "wind",
+    "id": "jinpugeki",
+    "name": "Jinpugeki",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "metatron"
+    ],
+    "cost": null,
+    "description": "Normal attack when a foe is inflicted with a bind",
+    "element": "passive",
+    "id": "judgement-sword",
+    "name": "Judgement Sword",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "cybele"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 135
+    },
+    "description": "200 pwr, Cut-based",
+    "element": "wind",
+    "id": "kamikaze-strike",
+    "name": "Kamikaze Strike",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 96
+    },
+    "description": "70 pwr, 6 hits",
+    "element": "elec",
+    "id": "keraunos",
+    "name": "Keraunos",
+    "target": "Random foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "xiezhai"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 62
+    },
+    "description": "102 pwr, magic dmg dealt by target x0.7 for 3 turns",
+    "element": "bash",
+    "id": "kidney-smash",
+    "name": "Kidney Smash",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Elemental magic dmg dealt x6",
+    "element": "passive",
+    "id": "king-card",
+    "name": "King Card",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Elemental magic dmg dealt x3",
+    "element": "passive",
+    "id": "knight-card",
+    "name": "Knight Card",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "belial"
+    ],
+    "cost": null,
+    "description": "Summon skills dmg dealt x1.5",
+    "element": "passive",
+    "id": "lemegeton",
+    "name": "Lemegeton",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "pabilsag"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 24
+    },
+    "description": "30% Agility Bind each turn for 3 turns",
+    "element": "ailment",
+    "id": "lethargy-circle",
+    "name": "Lethargy Circle",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "archangel"
+    ],
+    "cost": null,
+    "description": "20% max HP restore after battle",
+    "element": "navigation",
+    "id": "life-aid",
+    "name": "Life Aid",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 32
+    },
+    "description": "140 pwr HP restore, only usable in battle",
+    "element": "recovery",
+    "id": "life-goblet",
+    "name": "Life Goblet",
+    "target": "1 row",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "arahabaki"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 24
+    },
+    "description": "Dmg taken x0.7 + takes attacks in place of targets",
+    "element": "support",
+    "id": "life-wall",
+    "name": "Life Wall",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "helel"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 16
+    },
+    "description": "Adds Light resistance for 3 turns",
+    "element": "support",
+    "id": "light-wall",
+    "name": "Light Wall",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 186
+    },
+    "description": "320 pwr",
+    "element": "bash",
+    "id": "light-wave",
+    "name": "Light Wave",
+    "target": "1 random foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "oumitsunu"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 102
+    },
+    "description": "135 pwr, Bash-based",
+    "element": "elec",
+    "id": "lightning-smash",
+    "name": "Lightning Smash",
+    "target": "1 random foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "lilith"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 16
+    },
+    "description": "40% Sleep",
+    "element": "ailment",
+    "id": "lullaby-song",
+    "name": "Lullaby Song",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 87
+    },
+    "description": "Nullifies one attack, activates each turn for 3 turns",
+    "element": "support",
+    "id": "lunar-blessing",
+    "name": "Lunar Blessing",
+    "target": "All allies",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "137 pwr",
+    "element": "stab",
+    "id": "lunge",
+    "name": "Lunge",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "sarasvati"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 14
+    },
+    "description": "42 pwr",
+    "element": "ice",
+    "id": "mabufu",
+    "name": "Mabufu",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "shiki-ouji"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 64
+    },
+    "description": "152 pwr",
+    "element": "ice",
+    "id": "mabufudyne",
+    "name": "Mabufudyne",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "seiryu"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 36
+    },
+    "description": "85 pwr",
+    "element": "ice",
+    "id": "mabufula",
+    "name": "Mabufula",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "alp"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 14
+    },
+    "description": "42 pwr",
+    "element": "wind",
+    "id": "magaru",
+    "name": "Magaru",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "jatayu"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 64
+    },
+    "description": "152 pwr",
+    "element": "wind",
+    "id": "magarudyne",
+    "name": "Magarudyne",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "kurama-tengu"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 36
+    },
+    "description": "85 pwr",
+    "element": "wind",
+    "id": "magarula",
+    "name": "Magarula",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Magic dmg dealt x1.3",
+    "element": "passive",
+    "id": "magic-boost",
+    "name": "Magic Boost",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Magic dmg dealt x1.7",
+    "element": "passive",
+    "id": "magic-boost-ii",
+    "name": "Magic Boost II",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "40% chance of rare material from Power Spots",
+    "element": "navigation",
+    "id": "magic-mallet",
+    "name": "Magic Mallet",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "power"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 18
+    },
+    "description": "30% instakill",
+    "element": "light",
+    "id": "mahama",
+    "name": "Mahama",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "trumpeter"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 32
+    },
+    "description": "50% instakill",
+    "element": "light",
+    "id": "mahamaon",
+    "name": "Mahamaon",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 8
+    },
+    "description": "70% Magic Bind",
+    "element": "ailment",
+    "id": "makajam",
+    "name": "Makajam",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "gorgon"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 18
+    },
+    "description": "30% instakill",
+    "element": "dark",
+    "id": "mamudo",
+    "name": "Mamudo",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "astaroth"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 32
+    },
+    "description": "50% instakill",
+    "element": "dark",
+    "id": "mamudoon",
+    "name": "Mamudoon",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "orobas"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 14
+    },
+    "description": "42 pwr",
+    "element": "fire",
+    "id": "maragi",
+    "name": "Maragi",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "ophanim"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 64
+    },
+    "description": "152 pwr",
+    "element": "fire",
+    "id": "maragidyne",
+    "name": "Maragidyne",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "pyro-jack"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 36
+    },
+    "description": "85 pwr",
+    "element": "fire",
+    "id": "maragion",
+    "name": "Maragion",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "lachesis"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 18
+    },
+    "description": "Rakukaja",
+    "element": "support",
+    "id": "marakukaja",
+    "name": "Marakukaja",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "hariti"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 18
+    },
+    "description": "Rakunda",
+    "element": "support",
+    "id": "marakunda",
+    "name": "Marakunda",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "atropos"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 18
+    },
+    "description": "Sukukaja",
+    "element": "support",
+    "id": "masukukaja",
+    "name": "Masukukaja",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "queen-mab"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 18
+    },
+    "description": "Sukunda",
+    "element": "support",
+    "id": "masukunda",
+    "name": "Masukunda",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "clotho"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 18
+    },
+    "description": "Tarukaja",
+    "element": "support",
+    "id": "matarukaja",
+    "name": "Matarukaja",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "hell-biker"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 18
+    },
+    "description": "Tarunda",
+    "element": "support",
+    "id": "matarunda",
+    "name": "Matarunda",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "oberon"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 14
+    },
+    "description": "42 pwr",
+    "element": "elec",
+    "id": "mazio",
+    "name": "Mazio",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "tzitzimitl"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 64
+    },
+    "description": "152 pwr",
+    "element": "elec",
+    "id": "maziodyne",
+    "name": "Maziodyne",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "thoth"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 36
+    },
+    "description": "85 pwr",
+    "element": "elec",
+    "id": "mazionga",
+    "name": "Mazionga",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "moh-shuvuu"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 12
+    },
+    "description": "Patra",
+    "element": "recovery",
+    "id": "me-patra",
+    "name": "Me Patra",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "high-pixie"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 12
+    },
+    "description": "52 pwr, HP restore",
+    "element": "recovery",
+    "id": "media",
+    "name": "Media",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "laksmi"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 42
+    },
+    "description": "100% HP restore",
+    "element": "recovery",
+    "id": "mediarahan",
+    "name": "Mediarahan",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "kikuri-hime"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 24
+    },
+    "description": "115 pwr, HP restore",
+    "element": "recovery",
+    "id": "mediarama",
+    "name": "Mediarama",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "124 pwr, 50% knockdown",
+    "element": "bash",
+    "id": "megaton-press",
+    "name": "Megaton Press",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "182 pwr",
+    "element": "bash",
+    "id": "megaton-slam",
+    "name": "Megaton Slam",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "mithra"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 54
+    },
+    "description": "160 pwr, 30% knockdown",
+    "element": "almighty",
+    "id": "megido",
+    "name": "Megido",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "decarabia"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 68
+    },
+    "description": "200 pwr, 30% knockdown",
+    "element": "almighty",
+    "id": "megidola",
+    "name": "Megidola",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "vishnu"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 82
+    },
+    "description": "280 pwr, 30% knockdown",
+    "element": "almighty",
+    "id": "megidolaon",
+    "name": "Megidolaon",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "ikusa"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 56
+    },
+    "description": "88 pwr, 50% splash",
+    "element": "cut",
+    "id": "mighty-swing",
+    "name": "Mighty Swing",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "alice"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 40
+    },
+    "description": "Dmg dealt by next magic attack within 3 turns x2.8",
+    "element": "support",
+    "id": "mind-charge",
+    "name": "Mind Charge",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "lucifer"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 68
+    },
+    "description": "Crit rate x1.3 for 3 turns",
+    "element": "support",
+    "id": "minds-eye",
+    "name": "Mind's Eye",
+    "target": "All allies",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "ganesha"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 92
+    },
+    "description": "158 pwr, dmg dealt by allies against target x1.2 for 1 turn",
+    "element": "bash",
+    "id": "moondrop",
+    "name": "Moondrop",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 99
+    },
+    "description": "320 pwr",
+    "element": "almighty",
+    "id": "morning-star",
+    "name": "Morning Star",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "45 pwr",
+    "element": "cut",
+    "id": "mow-down",
+    "name": "Mow Down",
+    "target": "1 row",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 12
+    },
+    "description": "40% instakill",
+    "element": "dark",
+    "id": "mudo",
+    "name": "Mudo",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "pazuzu"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 24
+    },
+    "description": "60% instakill",
+    "element": "dark",
+    "id": "mudoon",
+    "name": "Mudoon",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "40% Strength Bind",
+    "element": "ailment",
+    "id": "muscle-down",
+    "name": "Muscle Down",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "angel"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 6
+    },
+    "description": "Removes binds",
+    "element": "recovery",
+    "id": "mutudi",
+    "name": "Mutudi",
+    "target": "1 ally",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "seth"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 130
+    },
+    "description": "82 pwr, 6-8 hits, 30% acc",
+    "element": "stab",
+    "id": "myriad-arrows",
+    "name": "Myriad Arrows",
+    "target": "Random foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 84
+    },
+    "description": "310 pwr",
+    "element": "ice",
+    "id": "niflheim",
+    "name": "Niflheim",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "suzaku"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 102
+    },
+    "description": "135 pwr, Bash-based",
+    "element": "fire",
+    "id": "nuclear-blast",
+    "name": "Nuclear Blast",
+    "target": "1 random foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Prevents Agility Bind",
+    "element": "passive",
+    "id": "null-a-bind",
+    "name": "Null A-Bind",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Prevents Curse",
+    "element": "passive",
+    "id": "null-curse",
+    "name": "Null Curse",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Prevents Magic Bind",
+    "element": "passive",
+    "id": "null-m-bind",
+    "name": "Null M-Bind",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Prevents Panic",
+    "element": "passive",
+    "id": "null-panic",
+    "name": "Null Panic",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Prevents Paralysis",
+    "element": "passive",
+    "id": "null-paralysis",
+    "name": "Null Paralysis",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Prevents Petrification",
+    "element": "passive",
+    "id": "null-petrify",
+    "name": "Null Petrify",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Prevents Poison",
+    "element": "passive",
+    "id": "null-poison",
+    "name": "Null Poison",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Prevents Strength Bind",
+    "element": "passive",
+    "id": "null-s-bind",
+    "name": "Null S-Bind",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Prevents Sleep",
+    "element": "passive",
+    "id": "null-sleep",
+    "name": "Null Sleep",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "gauge",
+      "value": 5
+    },
+    "description": "Random beneficial effect",
+    "element": "navigation",
+    "id": "oracle",
+    "name": "Oracle",
+    "target": "All allies",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "ganga"
+    ],
+    "cost": {
+      "type": "gauge",
+      "value": 2
+    },
+    "description": "Sukukaja",
+    "element": "navigation",
+    "id": "orb-of-haste",
+    "name": "Orb of Haste",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "chimera"
+    ],
+    "cost": {
+      "type": "gauge",
+      "value": 2
+    },
+    "description": "Tarukaja",
+    "element": "navigation",
+    "id": "orb-of-power",
+    "name": "Orb of Power",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "onmoraki"
+    ],
+    "cost": {
+      "type": "gauge",
+      "value": 2
+    },
+    "description": "Rakukaja",
+    "element": "navigation",
+    "id": "orb-of-resolve",
+    "name": "Orb of Resolve",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "mokoi"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 6
+    },
+    "description": "Dmg taken x0.8 + raises chances of being targeted",
+    "element": "support",
+    "id": "pain-eater",
+    "name": "Pain-Eater",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "70% chance of Pain-Eater at start of battle",
+    "element": "passive",
+    "id": "pain-watcher",
+    "name": "Pain Watcher",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "ukobach"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 18
+    },
+    "description": "30% Panic each turn for 3 turns",
+    "element": "ailment",
+    "id": "panic-circle",
+    "name": "Panic Circle",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 88
+    },
+    "description": "286 pwr, 50% splash",
+    "element": "wind",
+    "id": "panta-rhei",
+    "name": "Panta Rhei",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "uriel"
+    ],
+    "cost": null,
+    "description": "2% HP restore for each step on map",
+    "element": "navigation",
+    "id": "paths-of-light",
+    "name": "Paths of Light",
+    "target": "All allies",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "apsaras"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 6
+    },
+    "description": "Removes ailments",
+    "element": "recovery",
+    "id": "patra",
+    "name": "Patra",
+    "target": "1 ally",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "futsunushi"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 154
+    },
+    "description": "256 pwr",
+    "element": "almighty",
+    "id": "photon-edge",
+    "name": "Photon Edge",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Phys dmg dealt x1.3",
+    "element": "passive",
+    "id": "phys-boost",
+    "name": "Phys Boost",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Phys dmg dealt x1.8",
+    "element": "passive",
+    "id": "phys-boost-ii",
+    "name": "Phys Boost II",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "50% chance to nullify binds + ailments against user's row",
+    "element": "passive",
+    "id": "platinum-coin",
+    "name": "Platinum Coin",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 8
+    },
+    "description": "70% Poison",
+    "element": "ailment",
+    "id": "poisma",
+    "name": "Poisma",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "mothman"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 16
+    },
+    "description": "40% Poison",
+    "element": "ailment",
+    "id": "poison-breath",
+    "name": "Poison Breath",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "basilisk"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 18
+    },
+    "description": "30% Poison each turn for 3 turns",
+    "element": "ailment",
+    "id": "poison-circle",
+    "name": "Poison Circle",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "ouyamatsumi"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 40
+    },
+    "description": "Dmg dealt by next phys attack within 3 turns x2.8",
+    "element": "support",
+    "id": "power-charge",
+    "name": "Power Charge",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Knockdown rate +20%",
+    "element": "passive",
+    "id": "powerhouse",
+    "name": "Powerhouse",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 198
+    },
+    "description": "290 pwr, 70% acc, 40% instakill",
+    "element": "almighty",
+    "id": "pralaya",
+    "name": "Pralaya",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 188
+    },
+    "description": "320 pwr, 70% acc",
+    "element": "almighty",
+    "id": "prana",
+    "name": "Prana",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "gauge",
+      "value": 4
+    },
+    "description": "100% HP restore + Patra + Mutudi",
+    "element": "navigation",
+    "id": "prayer",
+    "name": "Prayer",
+    "target": "All allies",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "sandalphon"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 178
+    },
+    "description": "264 pwr, 80% acc, ignores foe resistances + buffs",
+    "element": "stab",
+    "id": "primal-force",
+    "name": "Primal Force",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 6
+    },
+    "description": "70% Panic",
+    "element": "ailment",
+    "id": "pulinpa",
+    "name": "Pulinpa",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "michael"
+    ],
+    "cost": null,
+    "description": "Crit rate +30% against foes with binds",
+    "element": "passive",
+    "id": "punisher",
+    "name": "Punisher",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 121
+    },
+    "description": "200 pwr, dmg dealt x1.4 + Mutudi against foes with binds",
+    "element": "stab",
+    "id": "punishment",
+    "name": "Punishment",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "fortuna"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 18
+    },
+    "description": "Patra at end of turn for 3 turns",
+    "element": "recovery",
+    "id": "pure-memento",
+    "name": "Pure Memento",
+    "target": "User's row",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "kaguya",
+      "daisoujou"
+    ],
+    "cost": {
+      "type": "gauge",
+      "value": 2
+    },
+    "description": "Patra + Mutudi",
+    "element": "navigation",
+    "id": "purifying-rain",
+    "name": "Purifying Rain",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "ongyo-ki"
+    ],
+    "cost": null,
+    "description": "78 pwr, 4 Links possible after using a Link skill",
+    "element": "passive",
+    "id": "quadruple-link",
+    "name": "Quadruple Link",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "90 pwr, 10 hits, 10% acc",
+    "element": "bash",
+    "id": "rabbits-foot",
+    "name": "Rabbit's Foot",
+    "target": "Random foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "zeus"
+    ],
+    "cost": null,
+    "description": "Crit dmg dealt x1.2",
+    "element": "passive",
+    "id": "raging-fists",
+    "name": "Raging Fists",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 84
+    },
+    "description": "310 pwr",
+    "element": "fire",
+    "id": "ragnarok",
+    "name": "Ragnarok",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "baal-zebul"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 135
+    },
+    "description": "200 pwr, Cut-based",
+    "element": "elec",
+    "id": "raijinzan",
+    "name": "Raijinzan",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 24
+    },
+    "description": "57 pwr, Cut-based",
+    "element": "elec",
+    "id": "raikouzan",
+    "name": "Raikouzan",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "hanuman"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 92
+    },
+    "description": "123 pwr, Cut-based",
+    "element": "elec",
+    "id": "raimeizan",
+    "name": "Raimeizan",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 8
+    },
+    "description": "Dmg taken x0.8 for 3 turns",
+    "element": "support",
+    "id": "rakukaja",
+    "name": "Rakukaja",
+    "target": "1 ally",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 8
+    },
+    "description": "Dmg taken x1.2 for 3 turns",
+    "element": "support",
+    "id": "rakunda",
+    "name": "Rakunda",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "154 pwr, 80% acc",
+    "element": "bash",
+    "id": "rampage",
+    "name": "Rampage",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "masakado"
+    ],
+    "cost": null,
+    "description": "Dmg dealt against foes with higher HP x1.3",
+    "element": "passive",
+    "id": "rebel-spirit",
+    "name": "Rebel Spirit",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "hua-po"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 16
+    },
+    "description": "50% HP restore after reviving",
+    "element": "recovery",
+    "id": "recarm",
+    "name": "Recarm",
+    "target": "1 ally",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 16
+    },
+    "description": "58 pwr HP restore, only usable in battle",
+    "element": "recovery",
+    "id": "recovery",
+    "name": "Recovery",
+    "target": "1 row",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 18
+    },
+    "description": "Patra, only usable in battle",
+    "element": "recovery",
+    "id": "refresh",
+    "name": "Refresh",
+    "target": "1 row",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 16
+    },
+    "description": "Dekunda, only usable in battle",
+    "element": "support",
+    "id": "renewal",
+    "name": "Renewal",
+    "target": "1 row",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "throne"
+    ],
+    "cost": {
+      "type": "gauge",
+      "value": 3
+    },
+    "description": "115 pwr HP restore, only usable in battle",
+    "element": "navigation",
+    "id": "renewal-aura",
+    "name": "Renewal Aura",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "ame-no-uzume"
+    ],
+    "cost": {
+      "type": "gauge",
+      "value": 2
+    },
+    "description": "52 pwr HP restore, only usable in battle",
+    "element": "navigation",
+    "id": "renewal-ray",
+    "name": "Renewal Ray",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "oukuninushi"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 92
+    },
+    "description": "123 pwr, Cut-based",
+    "element": "wind",
+    "id": "reppu-strike",
+    "name": "Reppu Strike",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Dark instakill taken x0.5",
+    "element": "passive",
+    "id": "resist-dark",
+    "name": "Resist Dark",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Elec dmg taken x0.5",
+    "element": "passive",
+    "id": "resist-elec",
+    "name": "Resist Elec",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Fire dmg taken x0.5",
+    "element": "passive",
+    "id": "resist-fire",
+    "name": "Resist Fire",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Ice dmg taken x0.5",
+    "element": "passive",
+    "id": "resist-ice",
+    "name": "Resist Ice",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Light instakill taken x0.5",
+    "element": "passive",
+    "id": "resist-light",
+    "name": "Resist Light",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Wind dmg taken x0.5",
+    "element": "passive",
+    "id": "resist-wind",
+    "name": "Resist Wind",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "ares"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 62
+    },
+    "description": "64 pwr, 2-5 hits, 70% acc",
+    "element": "almighty",
+    "id": "resseiha",
+    "name": "Resseiha",
+    "target": "Random foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "slime"
+    ],
+    "cost": null,
+    "description": "Bind + ailment recovery rate +70%",
+    "element": "passive",
+    "id": "restoring-touch",
+    "name": "Restoring Touch",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "barong"
+    ],
+    "cost": null,
+    "description": "50% chance of 140 pwr HP restore when user's HP drops below 30%",
+    "element": "passive",
+    "id": "return-from-yomi",
+    "name": "Return from Yomi",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "black-rider"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 100
+    },
+    "description": "100 pwr, dmg dealt x2 when user takes dmg, activates at end of turn",
+    "element": "bash",
+    "id": "revenge-blow",
+    "name": "Revenge Blow",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "attis"
+    ],
+    "cost": null,
+    "description": "1 SP restore for each step on map",
+    "element": "navigation",
+    "id": "roads-of-light",
+    "name": "Roads of Light",
+    "target": "All allies",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "odin"
+    ],
+    "cost": null,
+    "description": "30% chance to nullify elemental dmg against user's row",
+    "element": "passive",
+    "id": "runic-shield",
+    "name": "Runic Shield",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "valkyrie"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 12
+    },
+    "description": "Dmg taken x0.7 + takes attacks in place of targets",
+    "element": "support",
+    "id": "safeguard",
+    "name": "Safeguard",
+    "target": "1 ally",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "cu-sith"
+    ],
+    "cost": null,
+    "description": "50% chance of safely gathering from Power Spots",
+    "element": "navigation",
+    "id": "safety-prayer",
+    "name": "Safety Prayer",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 64
+    },
+    "description": "60% Strength + Magic + Agility Binds",
+    "element": "ailment",
+    "id": "salomes-kiss",
+    "name": "Salome's Kiss",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "ishtar"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 34
+    },
+    "description": "100% HP restore after reviving",
+    "element": "recovery",
+    "id": "samarecarm",
+    "name": "Samarecarm",
+    "target": "1 ally",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 85
+    },
+    "description": "70% instakill",
+    "element": "light",
+    "id": "samsara",
+    "name": "Samsara",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 8
+    },
+    "description": "70% Agility Bind",
+    "element": "ailment",
+    "id": "scarecrow",
+    "name": "Scarecrow",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "orthrus"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 54
+    },
+    "description": "88 pwr, Bash-based",
+    "element": "fire",
+    "id": "scorching-blast",
+    "name": "Scorching Blast",
+    "target": "1 random foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "122 pwr, 80% acc, kills user",
+    "element": "almighty",
+    "id": "self-destruct",
+    "name": "Self-Destruct",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "2 SP restore for each step on map",
+    "element": "passive",
+    "id": "serene-journey",
+    "name": "Serene Journey",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "sraosha"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 147
+    },
+    "description": "173 pwr, 70% acc",
+    "element": "almighty",
+    "id": "shadow-run",
+    "name": "Shadow Run",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "matador"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 82
+    },
+    "description": "92 pwr, 2 hits",
+    "element": "almighty",
+    "id": "shinkuuha",
+    "name": "Shinkuuha",
+    "target": "1 random foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "asura"
+    ],
+    "cost": null,
+    "description": "50% chance of Shura Tensei at start of battle",
+    "element": "passive",
+    "id": "shura-instincts",
+    "name": "Shura Instincts",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "atavaka"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 8
+    },
+    "description": "50% HP restore + ends Shura Tensei",
+    "element": "support",
+    "id": "shura-revert",
+    "name": "Shura Revert",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "rakshasa"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 24
+    },
+    "description": "Dmg dealt x3 + 50% HP lost each turn",
+    "element": "support",
+    "id": "shura-tensei",
+    "name": "Shura Tensei",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "samael"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 24
+    },
+    "description": "30% Magic Bind each turn for 3 turns",
+    "element": "ailment",
+    "id": "silence-circle",
+    "name": "Silence Circle",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "40% Magic Bind",
+    "element": "ailment",
+    "id": "silent-song",
+    "name": "Silent Song",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "magatsu-izanagi",
+      "shiva"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 164
+    },
+    "description": "238 pwr",
+    "element": "stab",
+    "id": "silent-thrust",
+    "name": "Silent Thrust",
+    "target": "1 col",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 14
+    },
+    "description": "54 pwr",
+    "element": "stab",
+    "id": "single-shot",
+    "name": "Single Shot",
+    "target": "1 col",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "nata-taishi"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 42
+    },
+    "description": "82 pwr, 60% Magic Bind",
+    "element": "bash",
+    "id": "skull-cracker",
+    "name": "Skull Cracker",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "andras"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 18
+    },
+    "description": "30% Sleep each turn for 3 turns",
+    "element": "ailment",
+    "id": "sleep-circle",
+    "name": "Sleep Circle",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 16
+    },
+    "description": "58 pwr, 60% Sleep",
+    "element": "bash",
+    "id": "sleeper-punch",
+    "name": "Sleeper Punch",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "nozuchi"
+    ],
+    "cost": null,
+    "description": "70% chance of preventing preemptive attack",
+    "element": "navigation",
+    "id": "snake-glare",
+    "name": "Snake Glare",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Summons Card Soldiers + steps back",
+    "element": "almighty",
+    "id": "soldier-summon",
+    "name": "Soldier Summon",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "narasimha"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 82
+    },
+    "description": "139 pwr, 60% Sleep",
+    "element": "bash",
+    "id": "sonic-punch",
+    "name": "Sonic Punch",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 120
+    },
+    "description": "219 pwr, 60% Curse",
+    "element": "cut",
+    "id": "soul-slice",
+    "name": "Soul Slice",
+    "target": "1 random foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "40% Agility Bind",
+    "element": "ailment",
+    "id": "spiderweb",
+    "name": "Spiderweb",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "128 pwr, 80% acc",
+    "element": "cut",
+    "id": "spin-slash",
+    "name": "Spin Slash",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "gauge",
+      "value": 1
+    },
+    "description": "Acts first for 1 turn",
+    "element": "navigation",
+    "id": "spotlight",
+    "name": "Spotlight",
+    "target": "1 ally",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "agathion"
+    ],
+    "cost": null,
+    "description": "20% chance of rare material from Power Spots",
+    "element": "navigation",
+    "id": "spotter",
+    "name": "Spotter",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Elemental magic dmg dealt x1.83",
+    "element": "passive",
+    "id": "squire-card",
+    "name": "Squire Card",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Normal Stab attack",
+    "element": "stab",
+    "id": "stab",
+    "name": "Stab",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "60 pwr, 3 hits, 80% acc",
+    "element": "stab",
+    "id": "stab-shower",
+    "name": "Stab Shower",
+    "target": "Random in 1 row",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "mara"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 24
+    },
+    "description": "Extends binds + ailments by 1 turn",
+    "element": "support",
+    "id": "stagnant-air",
+    "name": "Stagnant Air",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "mishaguji"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 124
+    },
+    "description": "202 pwr, dmg dealt by allies against target x1.2 for 1 turn",
+    "element": "bash",
+    "id": "stardrop",
+    "name": "Stardrop",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "70% Petrification",
+    "element": "ailment",
+    "id": "stona",
+    "name": "Stona",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "40% Petrification",
+    "element": "ailment",
+    "id": "stone-mist",
+    "name": "Stone Mist",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "anzu"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 18
+    },
+    "description": "30% Paralysis each turn for 3 turns",
+    "element": "ailment",
+    "id": "stun-circle",
+    "name": "Stun Circle",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 10
+    },
+    "description": "55 pwr, 60% Paralysis",
+    "element": "cut",
+    "id": "stunning-slice",
+    "name": "Stunning Slice",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 8
+    },
+    "description": "Accuracy + evasion x1.2 for 3 turns",
+    "element": "support",
+    "id": "sukukaja",
+    "name": "Sukukaja",
+    "target": "1 ally",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 8
+    },
+    "description": "Accuracy + evasion x0.8 for 3 turns",
+    "element": "support",
+    "id": "sukunda",
+    "name": "Sukunda",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "nebiros"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 72
+    },
+    "description": "240 pwr, only usable when a Circle skill is active",
+    "element": "almighty",
+    "id": "summon-demon",
+    "name": "Summon Demon",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "kaiwan"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 58
+    },
+    "description": "170 pwr, only usable when a Circle skill is active",
+    "element": "almighty",
+    "id": "summon-ghost",
+    "name": "Summon Ghost",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "gauge",
+      "value": 1
+    },
+    "description": "Escapes battle + teleports to floor entrance",
+    "element": "navigation",
+    "id": "sutakora-foot",
+    "name": "Sutakora Foot",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "setanta"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 58
+    },
+    "description": "58 pwr, 3 hits, 80% acc",
+    "element": "stab",
+    "id": "swift-strike",
+    "name": "Swift Strike",
+    "target": "Random in 1 row",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "scathach"
+    ],
+    "cost": null,
+    "description": "50% chance to halve phys dmg against user's row",
+    "element": "passive",
+    "id": "swordbreaker",
+    "name": "Swordbreaker",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Dmg dealt x1.25 when striking a foe weakness",
+    "element": "passive",
+    "id": "target-boost",
+    "name": "Target Boost",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 8
+    },
+    "description": "Dmg dealt x1.2 for 3 turns",
+    "element": "support",
+    "id": "tarukaja",
+    "name": "Tarukaja",
+    "target": "1 ally",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 8
+    },
+    "description": "Dmg dealt x0.8 for 3 turns",
+    "element": "support",
+    "id": "tarunda",
+    "name": "Tarunda",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 16
+    },
+    "description": "58 pwr, dmg dealt by allies against target x1.4 for 1 turn",
+    "element": "bash",
+    "id": "teardrop",
+    "name": "Teardrop",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "orochi"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 48
+    },
+    "description": "58 pwr, 3 hits, 80% acc",
+    "element": "cut",
+    "id": "tempest-slash",
+    "name": "Tempest Slash",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Reveals faraway shortcuts",
+    "element": "navigation",
+    "id": "tengus-vigil",
+    "name": "Tengu's Vigil",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "empusa"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 12
+    },
+    "description": "40% Panic",
+    "element": "ailment",
+    "id": "tentarafoo",
+    "name": "Tentarafoo",
+    "target": "All foes",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "55 pwr, 70% Magic Bind",
+    "element": "stab",
+    "id": "thorn-chains",
+    "name": "Thorn Chains",
+    "target": "1 random foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "55 pwr, 70% Strength Bind",
+    "element": "stab",
+    "id": "thorn-cuffs",
+    "name": "Thorn Cuffs",
+    "target": "1 random foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "55 pwr, 70% Agility Bind",
+    "element": "stab",
+    "id": "thorn-shackles",
+    "name": "Thorn Shackles",
+    "target": "1 random foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 16
+    },
+    "description": "30 pwr",
+    "element": "elec",
+    "id": "thunder-clap",
+    "name": "Thunder Clap",
+    "target": "1 row",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 80
+    },
+    "description": "291 pwr",
+    "element": "elec",
+    "id": "thunder-reign",
+    "name": "Thunder Reign",
+    "target": "1 foe",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "thor"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 158
+    },
+    "description": "220 pwr, Bash-based",
+    "element": "elec",
+    "id": "thunder-smash",
+    "name": "Thunder Smash",
+    "target": "1 random foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "gauge",
+      "value": 4
+    },
+    "description": "Acts first for 1 turn",
+    "element": "navigation",
+    "id": "tidal-wave",
+    "name": "Tidal Wave",
+    "target": "All allies",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "100% HP restore + Dekunda",
+    "element": "support",
+    "id": "time-reversal",
+    "name": "Time Reversal",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Actions +4 for 1 turn",
+    "element": "support",
+    "id": "time-stop",
+    "name": "Time Stop",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Reduces Countdown timers",
+    "element": "almighty",
+    "id": "time-warp",
+    "name": "Time Warp",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Wind dmg dealt x1.5",
+    "element": "passive",
+    "id": "tornado-boost",
+    "name": "Tornado Boost",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "123 pwr, 80% acc",
+    "element": "stab",
+    "id": "torrent-shot",
+    "name": "Torrent Shot",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "byakko"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 135
+    },
+    "description": "200 pwr, Cut-based",
+    "element": "ice",
+    "id": "tousatsujin",
+    "name": "Tousatsujin",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 10
+    },
+    "description": "55 pwr, 60% Poison",
+    "element": "cut",
+    "id": "toxic-slice",
+    "name": "Toxic Slice",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "sandman"
+    ],
+    "cost": null,
+    "description": "Reveals nearby chests",
+    "element": "navigation",
+    "id": "treasure-hunter",
+    "name": "Treasure Hunter",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "loki"
+    ],
+    "cost": null,
+    "description": "Evasion +30%",
+    "element": "passive",
+    "id": "trick-step",
+    "name": "Trick Step",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "pale-rider"
+    ],
+    "cost": null,
+    "description": "68 pwr, 3 Links possible after using a Link skill",
+    "element": "passive",
+    "id": "triple-link",
+    "name": "Triple Link",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 18
+    },
+    "description": "42 pwr, 2 hits",
+    "element": "cut",
+    "id": "twin-slash",
+    "name": "Twin Slash",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Dmg dealt against foes with higher HP x1.5",
+    "element": "passive",
+    "id": "uprising",
+    "name": "Uprising",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "beelzebub"
+    ],
+    "cost": null,
+    "description": "100% max HP restore after battle",
+    "element": "navigation",
+    "id": "victory-cry",
+    "name": "Victory Cry",
+    "target": "All allies",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "raphael"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 94
+    },
+    "description": "178 pwr",
+    "element": "cut",
+    "id": "vorpal-blade",
+    "name": "Vorpal Blade",
+    "target": "1 random foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Forbids an action type",
+    "element": "almighty",
+    "id": "vow",
+    "name": "Vow",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "melchizedek"
+    ],
+    "cost": null,
+    "description": "Crit rate +20%",
+    "element": "passive",
+    "id": "warrior-title",
+    "name": "Warrior Title",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "50% splash for single-target skills",
+    "element": "passive",
+    "id": "whirlwind-swing",
+    "name": "Whirlwind Swing",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "30% splash for single-target skills",
+    "element": "passive",
+    "id": "wide-effect",
+    "name": "Wide Effect",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "60% splash for single-target skills",
+    "element": "passive",
+    "id": "wide-effect-ii",
+    "name": "Wide Effect II",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "90% splash for single-target skills",
+    "element": "passive",
+    "id": "wide-effect-iii",
+    "name": "Wide Effect III",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Wind dmg dealt x1.4",
+    "element": "passive",
+    "id": "wind-amp",
+    "name": "Wind Amp",
+    "target": "Self",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Wind dmg dealt x1.2",
+    "element": "passive",
+    "id": "wind-boost",
+    "name": "Wind Boost",
+    "target": "Self",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "Lowers Wind resistance for 3 turns",
+    "element": "support",
+    "id": "wind-corrosion",
+    "name": "Wind Corrosion",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": null,
+    "description": "30 pwr, 2-3 hits",
+    "element": "wind",
+    "id": "wind-dance",
+    "name": "Wind Dance",
+    "target": "Random foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "jinn"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 16
+    },
+    "description": "Adds Wind resistance for 3 turns",
+    "element": "support",
+    "id": "wind-wall",
+    "name": "Wind Wall",
+    "target": "All allies",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "hp",
+      "value": 188
+    },
+    "description": "330 pwr, 70% acc",
+    "element": "almighty",
+    "id": "worlds-end",
+    "name": "World's End",
+    "target": "All foes",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [
+      "shiisaa"
+    ],
+    "cost": {
+      "type": "gauge",
+      "value": 3
+    },
+    "description": "Recarm",
+    "element": "navigation",
+    "id": "yomi-return",
+    "name": "Yomi Return",
+    "target": "1 ally",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "girimehkala"
+    ],
+    "cost": {
+      "type": "hp",
+      "value": 98
+    },
+    "description": "100 pwr, activates again at end of turn when user takes no dmg",
+    "element": "cut",
+    "id": "zanshinken",
+    "name": "Zanshinken",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "gauge",
+      "value": 4
+    },
+    "description": "Skill costs -100% for 1 turn",
+    "element": "navigation",
+    "id": "zero-set",
+    "name": "Zero Set",
+    "target": "All allies",
+    "unique": true
+  },
+  {
+    "cardPersonaIds": [],
+    "cost": {
+      "type": "sp",
+      "value": 8
+    },
+    "description": "42 pwr",
+    "element": "elec",
+    "id": "zio",
+    "name": "Zio",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "mother-harlot"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 46
+    },
+    "description": "152 pwr",
+    "element": "elec",
+    "id": "ziodyne",
+    "name": "Ziodyne",
+    "target": "1 foe",
+    "unique": false
+  },
+  {
+    "cardPersonaIds": [
+      "raiju"
+    ],
+    "cost": {
+      "type": "sp",
+      "value": 28
+    },
+    "description": "85 pwr",
+    "element": "elec",
+    "id": "zionga",
+    "name": "Zionga",
+    "target": "1 foe",
+    "unique": false
+  }
+]
