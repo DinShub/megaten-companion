@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Map Maker prototype</title>
+<meta name="claude:search" content="Map Maker, a dark design prototype for a Persona Q fusion page. The fusion is drawn as a labyrinth floor on graph paper: two parent rooms, corridors, and a result room. Squares can be painted with a small tool palette.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  /* ------------------------------------------------------------------
+     Map Maker: personality from drawing your own map.
+     Persona Q has you map each floor by hand, so the fusion is a floor:
+     each parent is a room, corridors run out of both, and they meet at
+     the result's room. Everything below is the map's key and notes.
+     Tokens. --floor is the game accent (--p-primary-300, a mint ramp);
+     --mark is skin-only, for icons and the current choice.
+     ------------------------------------------------------------------ */
+  :root {
+    --ground: #211a2b;
+    --sheet: #2b2338;
+    --grid: rgba(214, 196, 240, 0.1);
+    --line: #54476a;
+    --ink: #f3eef8;
+    --dim: #b9adc9;              /* 7.3:1 on --ground */
+    --floor: #8fe0c0;
+    --floor-ink: #12302a;
+    --wall: #f3eef8;
+    --mark: #ff8f6b;
+    --c: clamp(24px, 3.7vw, 48px);
+    --body: 'M PLUS Rounded 1c', system-ui, sans-serif;
+    --dot: 'DotGothic16', 'M PLUS Rounded 1c', monospace;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; min-width: 0; }
+  body { margin: 0; background: var(--ground); color: var(--ink); font: 400 16px/1.5 var(--body); overflow-x: clip; }
+  a { color: inherit; }
+  button, input { font: inherit; color: inherit; }
+  :focus-visible { outline: 3px solid var(--mark); outline-offset: 2px; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 2rem; padding: 0.8rem 3vw; }
+  .brand { font: 400 1.35rem/1 var(--dot); text-decoration: none; }
+  .nav { display: flex; gap: 0.3rem; flex: 1; overflow-x: auto; }
+  .nav a { padding: 0.55rem 0.8rem; border-radius: 6px; color: var(--dim); text-decoration: none; }
+  .nav a { flex: none; }
+  .nav a:hover { color: var(--ink); background: var(--sheet); }
+  .nav a[aria-current] { background: var(--floor); color: var(--floor-ink); font-weight: 700; }
+  .count { color: var(--dim); }
+
+  /* ---------------------------------------------------------------- map */
+  .map { background: var(--sheet); border-block: 2px solid var(--line); }
+  .map__top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.8rem 2rem; padding: 0.9rem 3vw; border-bottom: 2px solid var(--line); }
+  h1 { margin: 0; font: 400 clamp(1.7rem, 3.4vw, 2.4rem)/1.1 var(--dot); }
+  .modes, .tools { display: flex; gap: 0.3rem; }
+  .modes button, .tools button { min-height: 44px; padding: 0 0.9rem; border: 2px solid var(--line); border-radius: 6px; background: var(--ground); cursor: pointer; }
+  .modes button:hover, .tools button:hover { border-color: var(--floor); }
+  .modes button[aria-pressed='true'], .tools button[aria-pressed='true'] { background: var(--floor); border-color: var(--floor); color: var(--floor-ink); font-weight: 700; }
+  .sheet {
+    position: relative; width: 100%; height: calc(var(--rows) * var(--c)); overflow: hidden;
+    background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: var(--c) var(--c); background-position: calc(50% - var(--cols) * var(--c) / 2) 0;
+  }
+  .floor { position: absolute; top: 0; left: calc(50% - var(--cols) * var(--c) / 2); width: calc(var(--cols) * var(--c)); height: 100%; }
+  .floor svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .tile { fill: var(--floor); transition: opacity 0.18s; }
+  .tile.room { fill: #a9ebd2; }
+  .tile.goal { fill: #fff3b8; }
+  .hid { opacity: 0; }
+  .wall { stroke: var(--wall); stroke-width: 0.09; stroke-linecap: square; }
+  .icon { cursor: help; }
+  .cursor { fill: none; stroke: var(--mark); stroke-width: 0.1; pointer-events: none; }
+  .room-label { position: absolute; display: grid; align-content: center; justify-items: center; text-align: center; color: var(--floor-ink); transition: opacity 0.25s; pointer-events: none; padding: 0.3rem; line-height: 1.25; }
+  .room-label * { pointer-events: auto; }
+  .room-label input { width: 100%; border: 0; border-bottom: 2px dashed transparent; background: none; text-align: center; font: 800 clamp(1.05rem, 1.9vw, 1.55rem)/1.3 var(--body); color: inherit; padding: 0; }
+  .room-label input:hover { border-bottom-color: currentColor; }
+  .room-label small { font-size: clamp(0.82rem, 1.1vw, 0.98rem); }
+  .room-label.goal h2 { margin: 0; font: 800 clamp(1.7rem, 3.3vw, 2.9rem)/1.05 var(--body); }
+  .room-label.goal p { margin: 0.35rem 0 0; font-size: clamp(0.9rem, 1.3vw, 1.1rem); }
+  .map__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.7rem 2rem; padding: 0.7rem 3vw; border-top: 2px solid var(--line); }
+  .progress { display: flex; align-items: center; gap: 0.8rem; }
+  .progress b { font: 400 1.5rem/1 var(--dot); min-width: 4ch; }
+  .progress i { display: block; width: clamp(90px, 16vw, 220px); height: 12px; border: 2px solid var(--ink); }
+  .progress i::before { content: ''; display: block; height: 100%; width: var(--pct, 0%); background: var(--floor); }
+
+  /* ---------------------------------------------------------------- notes */
+  main { max-width: 1240px; margin: 0 auto; padding: 2rem 3vw 5rem; }
+  .notes { display: grid; grid-template-columns: 1.2fr 1fr; gap: 2rem 3rem; }
+  h3 { margin: 0 0 0.7rem; font: 400 1.35rem/1.2 var(--dot); }
+  ul { list-style: none; margin: 0; padding: 0; }
+  .skills li { display: grid; grid-template-columns: 1fr auto; gap: 0 1rem; padding: 0.55rem 0; border-top: 2px dotted var(--line); }
+  .skills .when { font-family: var(--dot); color: var(--floor); }
+  .skills .fx { grid-column: 1 / -1; color: var(--dim); font-size: 0.93rem; }
+  .side { display: grid; gap: 1.8rem; align-content: start; }
+  .inh { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.4rem, 1fr)); gap: 3px; }
+  .inh li { padding: 0.45rem 0.5rem; font-size: 0.9rem; text-align: center; }
+  .inh .yes { background: var(--floor); color: var(--floor-ink); font-weight: 700; }
+  .inh .no { color: var(--dim); box-shadow: inset 0 0 0 2px var(--line); text-decoration: line-through; }
+  .hint { margin: 0 0 0.7rem; color: var(--dim); font-size: 0.93rem; max-width: 60ch; }
+  .list { margin-top: 2.6rem; }
+  .list__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.8rem; margin-bottom: 0.8rem; }
+  .list__head h3 { margin: 0; }
+  #q { width: min(20rem, 100%); min-height: 44px; padding: 0 0.8rem; border: 2px solid var(--line); border-radius: 6px; background: var(--sheet); }
+  .scroll { overflow-x: auto; }
+  table { width: 100%; min-width: 41rem; border-collapse: collapse; }
+  th { text-align: left; font-weight: 500; color: var(--dim); font-size: 0.9rem; padding: 0.4rem 0.7rem; }
+  td { padding: 0.55rem 0.7rem; border-top: 2px dotted var(--line); }
+  .lvl { font: 400 1.15rem/1 var(--dot); color: var(--floor); width: 3.5rem; }
+  .pname { font-weight: 700; } .arc { color: var(--dim); } .num { font-variant-numeric: tabular-nums; }
+  .tag { margin-left: 0.6rem; padding: 0.1rem 0.45rem; background: var(--mark); color: #2b0f05; font-size: 0.82rem; border-radius: 3px; }
+  tbody tr:hover td, tbody tr:focus-visible td { background: var(--sheet); }
+  .pips { display: inline-flex; gap: 2px; } .pips i { width: 11px; height: 14px; } .pips .yes { background: var(--floor); } .pips .no { box-shadow: inset 0 0 0 1px var(--line); }
+  .proto { position: fixed; right: 1rem; bottom: 1rem; padding: 0.6rem 0.8rem; background: #000; border-radius: 6px; font-size: 0.85rem; }
+  .is-preview .proto { display: none; }
+  @media (max-width: 760px) { .notes { grid-template-columns: 1fr; } :root { --c: calc(100vw / 13); } .room-label.goal h2 { font-size: 1.7rem; } .count { display: none; } }
+  @media (max-width: 760px) { .nav { order: 3; flex: 1 0 100%; } .proto { position: static; margin: 0 4vw 2rem; display: inline-block; } }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#">PQ Companion</a>
+  <nav class="nav" aria-label="Sections"><a href="#" aria-current="page">Fusion</a><a href="#">Compendium</a><a href="#">Personas</a><a href="#">Shadows</a><a href="#">Skills</a></nav>
+  <span class="count"><span data-total></span> personas</span>
+</header>
+
+<section class="map" aria-label="Fusion">
+  <div class="map__top">
+    <h1>Persona fusion</h1>
+    <div class="modes" role="group" aria-label="Fusion mode"><button type="button" aria-pressed="true">Pair</button><button type="button" aria-pressed="false">Triple</button><button type="button" aria-pressed="false">Reverse</button></div>
+  </div>
+  <div class="sheet" data-sheet><div class="floor" data-floor>
+    <svg data-svg aria-hidden="true"></svg>
+    <div class="room-label" data-room="A"><label class="sr" for="p0">First parent</label><input id="p0" value="Jack Frost" autocomplete="off"><small data-p0-sub></small><small data-p0-bonus></small></div>
+    <div class="room-label" data-room="B"><label class="sr" for="p1">Second parent</label><input id="p1" value="Virtue" autocomplete="off"><small data-p1-sub></small><small data-p1-bonus></small></div>
+    <div class="room-label goal" data-room="R"><h2>King Frost</h2><p>Emperor, Lv 25<br>HP +100, SP +26</p></div>
+  </div></div>
+  <div class="map__foot">
+    <div class="tools" role="group" aria-label="Drawing tool"><button type="button" aria-pressed="true" data-tool="floor">Paint floor</button><button type="button" aria-pressed="false" data-tool="erase">Erase</button><button type="button" data-reset>Reset</button></div>
+    <div class="progress"><span>Floor explored</span><i></i><b data-pct>0%</b></div>
+  </div>
+</section>
+
+<main>
+  <div class="notes">
+    <section><h3>What King Frost learns</h3><ul class="skills" data-r-skills></ul></section>
+    <div class="side">
+      <section><h3>What it can inherit</h3><ul class="inh" data-r-inherit></ul></section>
+      <section><h3>Shadows near Lv 25 that ice hurts</h3><ul class="skills" data-targets></ul></section>
+    </div>
+  </div>
+  <section class="list">
+    <div class="list__head"><h3>Emperor personas and the two parents</h3><input id="q" type="search" placeholder="Search name or arcana" aria-label="Search personas"></div>
+    <div class="scroll"><table><thead><tr><th>Lv</th><th>Persona</th><th>Arcana</th><th>HP</th><th>SP</th><th>Can inherit</th></tr></thead><tbody data-rows></tbody></table></div>
+    <p class="hint" data-none hidden>No persona here matches that search.</p>
+  </section>
+</main>
+<div class="proto"><a href="index.html">All prototypes</a></div>
+
+<script src="pq-data.js"></script>
+<script>
+{
+  PQ.fill();
+  /* A, B, R are rooms; + is corridor; t treasure, s stairs, f FOE stand on corridor squares. */
+  const WIDE = [
+    '..........................', '.AAAAAA...........RRRRRRR.', '.AAAAAA+++++......RRRRRRR.', '.AAAAAA....+..t+..RRRRRRR.',
+    '...+.......+...+..RRRRRRR.', '...f.......+++++++RRRRRRR.', '...+.......+......RRRRRRR.', '.BBBBBB....+......RRRRRRR.',
+    '.BBBBBB+++++.........+....', '.BBBBBB..............+++s.', '..........................'];
+  const TALL = [
+    '.............', '.AAAAA.BBBBB.', '.AAAAA.BBBBB.', '.AAAAA.BBBBB.', '...+.....+...', '...+++f+++...', '.t+...+......', '......+......',
+    '..RRRRRRRRR..', '..RRRRRRRRR..', '..RRRRRRRRR..', '..RRRRRRRRR..', '......+......', '......+++++s.', '.............'];
+  const $ = (s) => document.querySelector(s);
+  const svg = $('[data-svg]'), sheet = $('[data-sheet]');
+  const small = matchMedia('(max-width: 760px)');
+  let grid, start, tool = 'floor', shown = Infinity, order = [];
+  const at = (x, y) => (grid[y] && grid[y][x]) || '.';
+  const isRoom = (c) => 'ABR'.includes(c);
+  const key = (x, y) => `${x},${y}`;
+
+  /* Order squares by walking distance from both parent rooms, so the map draws itself outwards. */
+  const walk = () => {
+    const seen = new Set(), q = [];
+    grid.forEach((r, y) => r.forEach((c, x) => { if (c === 'A' || c === 'B') { seen.add(key(x, y)); q.push([x, y]); } }));
+    for (let i = 0; i < q.length; i++) {
+      const [x, y] = q[i];
+      [[1, 0], [-1, 0], [0, 1], [0, -1]].forEach(([dx, dy]) => { const k = key(x + dx, y + dy); if (at(x + dx, y + dy) !== '.' && !seen.has(k)) { seen.add(k); q.push([x + dx, y + dy]); } });
+    }
+    order = q.map(([x, y]) => key(x, y));
+  };
+
+  const draw = () => {
+    const vis = new Set(shown === Infinity ? null : order.slice(0, shown));
+    const on = (x, y) => at(x, y) !== '.' && (shown === Infinity || vis.has(key(x, y)));
+    let tiles = '', walls = '', icons = '', n = 0;
+    grid.forEach((row, y) => row.forEach((c, x) => {
+      if (!on(x, y)) return;
+      n++;
+      tiles += `<rect class="tile ${c === 'R' ? 'goal' : isRoom(c) ? 'room' : ''}" x="${x}" y="${y}" width="1.02" height="1.02"/>`;
+      [[1, 0, x + 1, y, x + 1, y + 1], [-1, 0, x, y, x, y + 1], [0, 1, x, y + 1, x + 1, y + 1], [0, -1, x, y, x + 1, y]].forEach(([dx, dy, x1, y1, x2, y2]) => {
+        const o = at(x + dx, y + dy);
+        if (o === '.') walls += `<line class="wall" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`;
+        else if (isRoom(c) && !isRoom(o)) { // a door where a corridor leaves a room
+          const mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
+          walls += `<rect x="${mx - (dx ? 0.13 : 0.4)}" y="${my - (dx ? 0.4 : 0.13)}" width="${dx ? 0.26 : 0.8}" height="${dx ? 0.8 : 0.26}" fill="#ff8f6b" stroke="#12302a" stroke-width="0.05"/>`;
+        }
+      });
+      if (c === 't') icons += `<g class="icon" transform="translate(${x} ${y})"><title>Treasure</title><rect x=".18" y=".3" width=".64" height=".48" rx=".06" fill="#12302a"/><path d="M.18 .5H.82M.5 .42v.16" stroke="#fff3b8" stroke-width=".07"/></g>`;
+      if (c === 's') icons += `<g class="icon" transform="translate(${x} ${y})"><title>Stairs down</title><path d="M.15 .22h.24v.2h.2v.2h.2v.2" fill="none" stroke="#12302a" stroke-width=".13"/></g>`;
+      if (c === 'f') icons += `<g class="icon" transform="translate(${x} ${y})"><title>FOE</title><circle cx=".5" cy=".5" r=".34" fill="#e2452b" stroke="#12302a" stroke-width=".07"/><path d="M.3 .42l.14 .1M.7 .42l-.14 .1" stroke="#fff" stroke-width=".07"/></g>`;
+    }));
+    svg.innerHTML = `${tiles}${walls}${icons}<rect class="cursor" width="1" height="1" visibility="hidden"/>`;
+    const pct = Math.round((n / (start + 0)) * 100);
+    $('[data-pct]').textContent = `${pct}%`;
+    document.querySelector('.progress').style.setProperty('--pct', `${Math.min(100, pct)}%`);
+    document.querySelectorAll('[data-room]').forEach((el) => {
+      const cells = []; grid.forEach((r, y) => r.forEach((c, x) => { if (c === el.dataset.room) cells.push([x, y]); }));
+      el.style.opacity = cells.length && cells.every(([x, y]) => on(x, y)) ? 1 : 0;
+    });
+  };
+  const load = () => {
+    grid = (small.matches ? TALL : WIDE).map((r) => [...r]);
+    start = Math.round(grid.flat().filter((c) => c !== '.').length / 0.86); // the sample floor is 86% explored
+    const W = grid[0].length, H = grid.length;
+    sheet.style.setProperty('--cols', W); sheet.style.setProperty('--rows', H);
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    document.querySelectorAll('[data-room]').forEach((el) => {
+      const xs = [], ys = []; grid.forEach((r, y) => r.forEach((c, x) => { if (c === el.dataset.room) { xs.push(x); ys.push(y); } }));
+      const [l, t] = [Math.min(...xs), Math.min(...ys)];
+      el.style.cssText = `left:${(l / W) * 100}%;top:${(t / H) * 100}%;width:${((Math.max(...xs) - l + 1) / W) * 100}%;height:${((Math.max(...ys) - t + 1) / H) * 100}%`;
+    });
+    walk(); draw();
+  };
+
+  /* Drawing on the map. Rooms are fixed; everything else is yours. */
+  const cellOf = (e) => { const b = svg.getBoundingClientRect(); return [Math.floor((e.clientX - b.left) / b.width * grid[0].length), Math.floor((e.clientY - b.top) / b.height * grid.length)]; };
+  let painting = false;
+  const paint = (e) => {
+    const [x, y] = cellOf(e);
+    if (!grid[y] || grid[y][x] === undefined || isRoom(at(x, y))) return;
+    const next = tool === 'erase' ? '.' : at(x, y) === '.' ? '+' : at(x, y);
+    if (next !== at(x, y)) { grid[y][x] = next; draw(); }
+  };
+  svg.addEventListener('pointerdown', (e) => { if (e.pointerType === 'touch') return; painting = true; paint(e); });
+  svg.addEventListener('click', paint);
+  addEventListener('pointerup', () => { painting = false; });
+  svg.addEventListener('pointermove', (e) => {
+    if (painting) paint(e);
+    const [x, y] = cellOf(e), cur = svg.querySelector('.cursor');
+    cur.setAttribute('x', x); cur.setAttribute('y', y); cur.setAttribute('visibility', isRoom(at(x, y)) ? 'hidden' : 'visible');
+  });
+  svg.addEventListener('pointerleave', () => svg.querySelector('.cursor').setAttribute('visibility', 'hidden'));
+  document.querySelectorAll('[data-tool]').forEach((b) => b.addEventListener('click', () => { tool = b.dataset.tool; document.querySelectorAll('[data-tool]').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); }));
+  $('[data-reset]').addEventListener('click', load);
+  small.addEventListener('change', load);
+
+  load();
+  PQ.moment((at, end) => {
+    const rooms = grid.flat().filter((c) => c === 'A' || c === 'B').length;
+    shown = rooms; draw();
+    const steps = order.length - rooms;
+    for (let i = 1; i <= steps; i++) at(350 + i * 26, () => { shown = rooms + i; draw(); });
+    at(400 + steps * 26, end);
+  }, () => { shown = Infinity; draw(); });
+}
+</script>
+</body>
+</html>

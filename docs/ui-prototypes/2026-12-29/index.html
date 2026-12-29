@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Persona Q: four directions</title>
+<meta name="claude:search" content="A dark gallery of four design directions for a Persona Q section in a game companion app: Map Maker, Clock Tower, Festival Blackboard and Two Teams. Each card has a live preview, a short description and the porting effort, and opens a working mock-up of the fusion page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #16161a;
+    --line: #34343c;
+    --text: #eceef2;
+    --muted: #a6a7b1;
+    --accent: #ff9db8;          /* gallery only: PQ has no game accent yet */
+    color-scheme: dark;         /* single dark look, like the app */
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 400 1rem/1.55 'Familjen Grotesk', system-ui, sans-serif; }
+  main { max-width: 1180px; margin: 0 auto; padding: 3.5rem 1.5rem 4rem; }
+  header { max-width: 62ch; margin-bottom: 2.75rem; }
+  h1 { font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.05; margin: 0 0 1rem; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
+  header p { color: var(--muted); margin: 0 0 0.75rem; }
+  header strong { color: var(--text); font-weight: 500; }
+
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 2rem; }
+  @media (max-width: 820px) { .grid { grid-template-columns: 1fr; } }
+  .dir { display: flex; flex-direction: column; min-width: 0; }
+  .dir__shot {
+    --s: 0.38;
+    position: relative;
+    display: block;
+    aspect-ratio: 16 / 10;
+    max-width: 100%;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: #000;
+    transition: border-color 0.25s, box-shadow 0.25s, transform 0.25s;
+  }
+  .dir__shot iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1440px;
+    height: 900px;
+    border: 0;
+    transform-origin: 0 0;
+    transform: scale(var(--s));
+    pointer-events: none;
+    transition: transform 0.4s ease;
+  }
+  .dir__shot:hover, .dir__shot:focus-visible { border-color: var(--accent); box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.9); transform: translateY(-3px); }
+  .dir__shot:hover iframe { transform: scale(calc(var(--s) * 1.02)); }
+  .dir__shot:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .dir h2 { font-size: 1.5rem; margin: 1.1rem 0 0.15rem; font-weight: 700; letter-spacing: -0.01em; }
+  .dir h2 a { color: inherit; text-decoration: none; }
+  .dir h2 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .dir__lever { color: var(--accent); margin: 0 0 0.6rem; font-weight: 500; }
+  .dir p { margin: 0 0 0.6rem; max-width: 60ch; }
+  .dir__cost { color: var(--muted); font-size: 0.93rem; }
+  .dir__cost b { color: var(--text); font-weight: 500; }
+
+  footer { margin-top: 3.5rem; padding-top: 1.75rem; border-top: 1px solid var(--line); max-width: 70ch; color: var(--muted); }
+  footer p { margin: 0 0 0.75rem; }
+  footer strong { color: var(--text); font-weight: 500; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .dir__shot, .dir__shot iframe { transition: none; }
+    .dir__shot:hover, .dir__shot:focus-visible { transform: none; }
+    .dir__shot:hover iframe { transform: scale(var(--s)); }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Four looks for Persona Q</h1>
+    <p>The app has five games, each with its own dark skin: Calling Card (P5R), Midnight Channel (P4G), Abyss (P3R), COMP (Nocturne) and Guidebook (SMT1). These four stay clear of all of them and start from things only Persona Q has.</p>
+    <p>All four show the <strong>same real fusion</strong>: Jack Frost and Virtue making King Frost. Personas in this game have no stats or affinities of their own. They add HP, SP and skills, so the pages lead with those, plus what can be inherited and which shadows the skills are good against.</p>
+  </header>
+
+  <div class="grid">
+    <article class="dir">
+      <a class="dir__shot" href="map-maker.html" aria-label="Open the Map Maker prototype">
+        <iframe src="map-maker.html#preview" title="Map Maker prototype preview" tabindex="-1" aria-hidden="true" scrolling="no"></iframe>
+      </a>
+      <h2><a href="map-maker.html">Map Maker</a></h2>
+      <p class="dir__lever">Personality from drawing your own map</p>
+      <p>The fusion is a labyrinth floor on graph paper. Each parent is a room, corridors run out of both, and they meet at the result’s room. When the page opens, the map draws itself square by square until it reaches King Frost. You can paint and erase squares yourself, and the “Floor explored” count follows.</p>
+      <p class="dir__cost"><b>Porting effort: medium.</b> The map is one SVG component built from a small text grid. It suits the route finder too, where each fusion step could be another room, and shadow pages could reuse the floor look. Phones need their own grid, which is already in the mock-up. Painting is a toy and can go.</p>
+    </article>
+
+    <article class="dir">
+      <a class="dir__shot" href="clock-tower.html" aria-label="Open the Clock Tower prototype">
+        <iframe src="clock-tower.html#preview" title="Clock Tower prototype preview" tabindex="-1" aria-hidden="true" scrolling="no"></iframe>
+      </a>
+      <h2><a href="clock-tower.html">Clock Tower</a></h2>
+      <p class="dir__lever">Personality from the clock, used to explain the rule</p>
+      <p>A huge dial counts levels from 1 to 99. The parents are its two dark hands, and red notches mark every Emperor. The red hand stops at the parents’ average, 22.5, then ticks on to the next Emperor at 25, which is how the fusion chart picks the result. Point at the dial to see who sits at each level.</p>
+      <p class="dir__cost"><b>Porting effort: medium.</b> The dial is one SVG component fed by the persona list, and it could also sit on persona pages. It fits pair fusion best. Triple fusion needs a third hand, and special recipes ignore levels, so those need a plain version.</p>
+    </article>
+
+    <article class="dir">
+      <a class="dir__shot" href="blackboard.html" aria-label="Open the Festival Blackboard prototype">
+        <iframe src="blackboard.html#preview" title="Festival Blackboard prototype preview" tabindex="-1" aria-hidden="true" scrolling="no"></iframe>
+      </a>
+      <h2><a href="blackboard.html">Festival Blackboard</a></h2>
+      <p class="dir__lever">Personality from the school culture festival</p>
+      <p>A classroom blackboard decorated for the festival, with bunting on top and a chalk tray below. The recipe is drawn as a chalk sum, and each drawing and name writes itself in turn. The parents are on the duty roster at the side, next to the level working.</p>
+      <p class="dir__cost"><b>Porting effort: medium.</b> Bunting, tray and chalk lines are cheap and work on every page. The drawings are the open question: 190 personas can’t each have one, so the app would use one per arcana, 21 in all. The two handwriting fonts need Latin subsets.</p>
+    </article>
+
+    <article class="dir">
+      <a class="dir__shot" href="two-teams.html" aria-label="Open the Two Teams prototype">
+        <iframe src="two-teams.html#preview" title="Two Teams prototype preview" tabindex="-1" aria-hidden="true" scrolling="no"></iframe>
+      </a>
+      <h2><a href="two-teams.html">Two Teams</a></h2>
+      <p class="dir__lever">Personality from the crossover, and your choice</p>
+      <p>The game has a Persona 3 campaign and a Persona 4 campaign, so the page splits into a blue side and a yellow side with the result on the seam. The switch at the top right picks your team. The split moves your way and the whole page takes that colour.</p>
+      <p class="dir__cost"><b>Porting effort: low to medium.</b> Both fonts are already in the app and most of it is colour tokens. The new part is a second accent for one game: today a game has a single accent, so the theme and the settings page would need to hold the choice.</p>
+    </article>
+  </div>
+
+  <footer>
+    <p><strong>Mixing works too.</strong> For example, the Two Teams colour switch could sit on any of the others, and the Clock Tower dial could be the level chart on Map Maker’s persona pages.</p>
+    <p>These are mock-ups. The opening moments, search boxes, map painting, dial and team switch work, but no fusion logic is wired: changing a parent’s name changes nothing. The data comes from the same source and pinned version as the other games, and the recipe follows its fusion chart. I haven’t checked it against the game itself.</p>
+  </footer>
+</main>
+<script>
+  // Scale each 1440 × 900 live preview to its card's width.
+  const ro = new ResizeObserver((entries) => {
+    for (const e of entries) e.target.style.setProperty('--s', String(e.contentRect.width / 1440));
+  });
+  document.querySelectorAll('.dir__shot').forEach((el) => ro.observe(el));
+</script>
+</body>
+</html>
