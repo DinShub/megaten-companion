@@ -34,6 +34,8 @@ describe('GoogleAuth', () => {
   let auth: GoogleAuth;
 
   beforeEach(() => {
+    // Spec files share a document, and any that renders the backup panel preloads the script.
+    scripts().forEach((s) => s.remove());
     auth = TestBed.inject(GoogleAuth);
   });
 
