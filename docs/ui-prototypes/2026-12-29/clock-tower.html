@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clock Tower prototype</title>
+<meta name="claude:search" content="Clock Tower, a dark design prototype for a Persona Q fusion page. A huge ivory clock dial counts persona levels from 1 to 99; two hands mark the parents and a red hand moves to the result.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Gloock&display=swap" rel="stylesheet">
+<style>
+  /* ------------------------------------------------------------------
+     Clock Tower: personality from the clock, used to show the rule.
+     The dial runs from level 1 to 99. The parents are its two dark hands.
+     A pair makes the first persona of the result arcana at or above the
+     parents' average level (plus a half), so the red hand starts at the
+     average and ticks on to the next notch of that arcana.
+     Tokens. --red is the game accent (--p-primary-500); --face is a paper
+     context for the dial only.
+     ------------------------------------------------------------------ */
+  :root {
+    --ground: #2a1220;
+    --deep: #1c0b15;
+    --line: #5d3148;
+    --ink: #f8ecef;
+    --dim: #cfaebb;              /* 8:1 on --ground */
+    --face: #f4ead9;
+    --face-2: #e2d2b8;
+    --face-ink: #2a1220;
+    --red: #e0314b;
+    --rose: #ff8d9c;             /* the accent as text on dark */
+    --display: 'Gloock', 'Times New Roman', serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; min-width: 0; }
+  body { margin: 0; background: var(--ground); color: var(--ink); font: 400 17px/1.5 'Alegreya Sans', system-ui, sans-serif; overflow-x: clip; }
+  a { color: inherit; }
+  button, input { font: inherit; color: inherit; }
+  :focus-visible { outline: 3px solid var(--rose); outline-offset: 2px; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .bar { position: relative; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 2rem; padding: 0.9rem 4vw; }
+  .brand { font: 400 1.4rem/1 var(--display); text-decoration: none; }
+  .nav { display: flex; gap: 1.3rem; flex: 1; overflow-x: auto; }
+  .nav a { padding: 0.5rem 0; color: var(--dim); text-decoration: none; border-bottom: 2px solid transparent; }
+  .nav a { flex: none; }
+  .nav a:hover { color: var(--ink); } .nav a[aria-current] { color: var(--ink); border-color: var(--red); }
+  .count { color: var(--dim); }
+
+  /* ---------------------------------------------------------------- tower */
+  .tower { position: relative; display: grid; grid-template-columns: minmax(0, 47%) minmax(0, 1fr); align-items: center; padding: 0 4vw 0 0; min-height: min(760px, 88vh); overflow: hidden; }
+  .dialbox { position: relative; align-self: stretch; }
+  .dial { position: absolute; top: 50%; right: 0; width: min(760px, 56vw); aspect-ratio: 1; translate: 0 -50%; }
+  .dial svg { width: 100%; height: 100%; display: block; overflow: visible; }
+  .hand { transform: rotate(var(--a, 0deg)); transition: transform 0.7s cubic-bezier(0.3, 1.5, 0.6, 1); }
+  .hand.fast { transition-duration: 0.16s; }
+  .ghost { opacity: 0; transition: transform 0.3s, opacity 0.2s; } .ghost.on { opacity: 1; }
+  .ghost.on ~ .dim-me { opacity: 0.35; }
+  .notch text { font: 400 17px var(--display); fill: var(--red); }
+  .answer { position: relative; padding: 2rem 0 2rem clamp(1.2rem, 3vw, 3rem); }
+  .answer h1 { margin: 0; color: var(--dim); font-size: 1.25rem; font-weight: 500; line-height: 1.2; }
+  .answer h2 { margin: 0.2rem 0 0; font: 400 clamp(3rem, 6.6vw, 5.8rem)/0.95 var(--display); text-wrap: balance; }
+  .answer .sub { margin: 0.7rem 0 0; font-size: 1.3rem; }
+  .why { margin: 0.9rem 0 0; max-width: 42ch; color: var(--dim); }
+  .why b { color: var(--ink); font-weight: 700; }
+  .parents { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; margin: 1.6rem 0 1.4rem; max-width: 34rem; }
+  .parents div { border-top: 3px solid var(--face); padding-top: 0.5rem; }
+  .parents label { color: var(--dim); }
+  .parents input { width: 100%; min-height: 44px; border: 0; border-bottom: 1px dashed var(--line); background: none; font: 400 1.6rem/1.2 var(--display); padding: 0; }
+  .parents input:hover { border-bottom-color: var(--ink); }
+  .parents p { margin: 0.35rem 0 0; color: var(--dim); }
+  .modes { display: inline-flex; border: 1px solid var(--line); border-radius: 99px; padding: 3px; background: var(--deep); }
+  .modes button { min-height: 44px; padding: 0 1.2rem; border: 0; border-radius: 99px; background: none; cursor: pointer; }
+  .modes button:hover { color: var(--rose); } .modes button[aria-pressed='true'] { background: var(--red); color: #fff; font-weight: 700; }
+
+  main { background: var(--deep); padding: 3rem 4vw 5rem; }
+  .wrap { max-width: 1240px; margin: 0 auto; }
+  .cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.4rem; }
+  h3 { margin: 0 0 0.7rem; font: 400 1.5rem/1.15 var(--display); }
+  ul { list-style: none; margin: 0; padding: 0; }
+  .skills li { display: grid; grid-template-columns: 1fr auto; gap: 0 1rem; padding: 0.55rem 0; border-top: 1px solid var(--line); }
+  .skills b { font-size: 1.08rem; } .skills .when { color: var(--rose); } .skills .fx { grid-column: 1 / -1; color: var(--dim); font-size: 0.98rem; line-height: 1.35; }
+  .inh li { display: flex; justify-content: space-between; padding: 0.24rem 0; border-top: 1px solid var(--line); }
+  .inh .yes::after { content: 'yes'; color: var(--rose); } .inh .no { color: var(--dim); } .inh .no::after { content: 'no'; }
+  .list { margin-top: 3rem; }
+  .list__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.8rem; margin-bottom: 0.8rem; } .list__head h3 { margin: 0; }
+  .read { min-height: 3em; margin: 1rem 0 0; max-width: 46ch; color: var(--dim); }
+  #q { width: min(20rem, 100%); min-height: 44px; padding: 0 1rem; border: 1px solid var(--line); border-radius: 99px; background: var(--ground); }
+  .scroll { overflow-x: auto; }
+  table { width: 100%; min-width: 41rem; border-collapse: collapse; }
+  th { text-align: left; color: var(--dim); font-weight: 500; padding: 0.4rem 0.7rem; }
+  td { padding: 0.5rem 0.7rem; border-top: 1px solid var(--line); }
+  .lvl { font: 400 1.35rem/1 var(--display); width: 4rem; } .pname { font-weight: 700; font-size: 1.08rem; } .arc { color: var(--dim); }
+  .tag { margin-left: 0.6rem; color: var(--rose); font-weight: 500; font-size: 0.95rem; }
+  tbody tr:hover td, tbody tr:focus-visible td { background: var(--ground); }
+  .pips { display: inline-flex; gap: 4px; } .pips i { width: 9px; height: 9px; border-radius: 50%; } .pips .yes { background: var(--rose); } .pips .no { box-shadow: inset 0 0 0 1px var(--dim); }
+  .hint { color: var(--dim); }
+  .proto { position: fixed; right: 1rem; bottom: 1rem; padding: 0.6rem 0.8rem; background: #000; border-radius: 6px; font-size: 0.9rem; z-index: 5; }
+  .is-preview .proto { display: none; }
+  @media (max-width: 860px) {
+    .tower { grid-template-columns: 1fr; padding: 0; min-height: 0; } .dialbox { height: 88vw; } .dial { width: 88vw; right: 6vw; }
+    .answer { padding: 1.4rem 5vw 2.4rem; } .cols { grid-template-columns: 1fr; } .count { display: none; }
+  }
+  @media (max-width: 760px) { .nav { order: 3; flex: 1 0 100%; } .proto { position: static; margin: 0 4vw 2rem; display: inline-block; } }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#">PQ Companion</a>
+  <nav class="nav" aria-label="Sections"><a href="#" aria-current="page">Fusion</a><a href="#">Compendium</a><a href="#">Personas</a><a href="#">Shadows</a><a href="#">Skills</a></nav>
+  <span class="count"><span data-total></span> personas</span>
+</header>
+<section class="tower" aria-label="Fusion">
+  <div class="dialbox"><div class="dial" data-dial role="img" aria-label="Level dial. Jack Frost at 16, Virtue at 29, their average at 22.5, King Frost at 25."></div></div>
+  <div class="answer">
+    <h1>Persona fusion makes</h1>
+    <h2>King Frost</h2>
+    <p class="sub">Emperor, Lv 25. Adds 100 HP and 26 SP.</p>
+    <p class="why">Magician and Justice make Emperor. The parents average <b>22.5</b>, and the next Emperor on the dial is at <b>25</b>.</p>
+    <div class="parents">
+      <div><label for="p0">First parent</label><input id="p0" value="Jack Frost" autocomplete="off"><p><span data-p0-sub></span><br><span data-p0-bonus></span></p></div>
+      <div><label for="p1">Second parent</label><input id="p1" value="Virtue" autocomplete="off"><p><span data-p1-sub></span><br><span data-p1-bonus></span></p></div>
+    </div>
+    <div class="modes" role="group" aria-label="Fusion mode"><button type="button" aria-pressed="true">Pair</button><button type="button" aria-pressed="false">Triple</button><button type="button" aria-pressed="false">Reverse</button></div>
+    <p class="read" data-read>Point at the dial to see who sits at each level. Red notches are Emperors.</p>
+  </div>
+</section>
+<main><div class="wrap">
+  <div class="cols">
+    <section><h3>Skills by level</h3><ul class="skills" data-r-skills></ul></section>
+    <section><h3>Can inherit</h3><ul class="inh" data-r-inherit></ul></section>
+    <section><h3>Weak to its ice, near Lv 25</h3><ul class="skills" data-targets></ul></section>
+  </div>
+  <section class="list">
+    <div class="list__head"><h3>Emperor personas and the two parents</h3><input id="q" type="search" placeholder="Search name or arcana" aria-label="Search personas"></div>
+    <div class="scroll"><table><thead><tr><th>Lv</th><th>Persona</th><th>Arcana</th><th>HP</th><th>SP</th><th>Can inherit</th></tr></thead><tbody data-rows></tbody></table></div>
+    <p class="hint" data-none hidden>No persona here matches that search.</p>
+  </section>
+</div></main>
+<div class="proto"><a href="index.html">All prototypes</a></div>
+<script src="pq-data.js"></script>
+<script>
+{
+  PQ.fill();
+  const deg = (lv) => lv * 3.6; // 100 levels to a turn, 0 at the top
+  const pt = (lv, r) => { const a = (deg(lv) - 90) * Math.PI / 180; return [(Math.cos(a) * r).toFixed(2), (Math.sin(a) * r).toFixed(2)]; };
+  const line = (lv, r1, r2, w, col) => { const [a, b] = pt(lv, r1), [c, d] = pt(lv, r2); return `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="${col}" stroke-width="${w}"/>`; };
+  let s = '';
+  for (let i = 1; i < 100; i++) s += line(i, 318, i % 10 ? 326 : 338, i % 10 ? 1.4 : 4, '#2a1220');
+  for (const [l, who] of Object.entries(PQ.BY_LEVEL)) s += line(+l, 312 - who.length * 7, 312, 4, '#b9a283'); // how many personas sit at each level
+  for (let i = 0; i < 100; i += 10) { const [x, y] = pt(i, 246); s += `<text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="central" font-family="Gloock, serif" font-size="42" fill="#2a1220">${i || 'Q'}</text>`; }
+  const emperors = PQ.LIST.filter((p) => p.arcana === 'Emperor');
+  s += emperors.map((p) => { const [x, y] = pt(p.lv, 357); return `<g transform="translate(${x} ${y}) rotate(${deg(p.lv)})"><title>${p.name}, Lv ${p.lv}</title><path d="M0 12L-7 -5L0 -9L7 -5Z" fill="#e0314b"/></g>`; }).join('');
+  const gear = (cx, cy, r, n, col) => { let d = ''; for (let i = 0; i < n * 2; i++) for (const k of [0, 1]) { const a = (i + k) * Math.PI / n, q = i % 2 ? r : r * 0.86; d += `${d ? 'L' : 'M'}${(cx + Math.cos(a) * q).toFixed(1)} ${(cy + Math.sin(a) * q).toFixed(1)}`; } return `<path d="${d}Z" fill="${col}"/><circle cx="${cx}" cy="${cy}" r="${r * 0.62}" fill="#f4ead9"/><circle cx="${cx}" cy="${cy}" r="${r * 0.2}" fill="${col}"/>${[0, 60, 120].map((a) => `<rect x="${cx - r * 0.66}" y="${cy - r * 0.05}" width="${r * 1.32}" height="${r * 0.1}" fill="${col}" transform="rotate(${a} ${cx} ${cy})"/>`).join('')}`; };
+  const hand = (cls, len, w, col, label) => `<g class="hand ${cls}"><path d="M${-w / 2} 46L${-w / 2} ${-len * 0.6}L${-w * 1.15} ${-len * 0.72}L0 ${-len}L${w * 1.15} ${-len * 0.72}L${w / 2} ${-len * 0.6}L${w / 2} 46Z" fill="${col}"/>${label ? `<text transform="translate(${w / 2 - 1} -34) rotate(-90)" font-family="'Alegreya Sans', sans-serif" font-weight="700" font-size="17" fill="#f4ead9" dominant-baseline="central" y="${-w / 2 + 1}">${label}</text>` : ''}</g>`;
+  document.querySelector('[data-dial]').innerHTML = `<svg viewBox="-400 -400 800 800">
+    <circle r="398" fill="#1c0b15"/><circle r="386" fill="#5d3148"/><circle r="372" fill="#f4ead9"/><path d="M-372 0A372 372 0 0 0 372 0A372 340 0 0 1 -372 0" fill="#e2d2b8"/>
+    <g opacity="0.55">${gear(-86, 74, 104, 18, '#e2d2b8')}${gear(38, 142, 62, 11, '#d8c5a5')}${gear(-128, -78, 58, 10, '#d8c5a5')}</g>
+    <circle r="300" fill="none" stroke="#cdb996" stroke-width="1.5"/>${s}
+    <g class="hand ghost" data-h="ghost"><line y1="0" y2="-330" stroke="#7a5a68" stroke-width="5" stroke-dasharray="12 8"/></g>
+    ${hand('dim-me" data-h="p0', 214, 24, '#2a1220', 'Jack Frost')}${hand('dim-me" data-h="p1', 214, 24, '#2a1220', 'Virtue')}
+    ${hand('" data-h="r', 344, 9, '#e0314b')}<circle r="22" fill="#e0314b"/><circle r="8" fill="#f4ead9"/></svg>`;
+  const h = (k) => document.querySelector(`[data-h="${k}"]`);
+  const set = (k, lv) => h(k).style.setProperty('--a', `${deg(lv)}deg`);
+  const [a, b] = PQ.PARENTS, r = PQ.RESULT;
+  const done = () => { set('p0', a.lv); set('p1', b.lv); set('r', r.lv); };
+  /* Point at (or tap) the dial: a dashed hand goes to that level and the line under the buttons names who is there. */
+  const dial = document.querySelector('[data-dial]'), read = document.querySelector('[data-read]'), idle = read.textContent;
+  const look = (e) => {
+    const box = dial.getBoundingClientRect(), x = e.clientX - box.left - box.width / 2, y = e.clientY - box.top - box.height / 2;
+    const lv = Math.round(((Math.atan2(x, -y) * 180 / Math.PI + 360) % 360) / 3.6) || 1;
+    if (Math.hypot(x, y) > box.width / 2) return;
+    const who = PQ.BY_LEVEL[lv];
+    set('ghost', lv); h('ghost').classList.add('on');
+    read.textContent = who ? `Lv ${lv}: ${who.join(', ')}` : `Lv ${lv}: nobody`;
+  };
+  dial.addEventListener('pointermove', look); dial.addEventListener('click', look);
+  dial.addEventListener('pointerleave', () => { h('ghost').classList.remove('on'); read.textContent = idle; });
+  PQ.moment((at, end) => {
+    set('p0', 0); set('p1', 0); set('r', 0);
+    at(350, () => { set('p0', a.lv); set('p1', b.lv); });
+    at(1150, () => set('r', 22.5));
+    at(2100, () => { h('r').classList.add('fast'); set('r', 23); });
+    at(2350, () => set('r', 24)); at(2600, end);
+  }, done);
+}
+</script>
+</body>
+</html>
