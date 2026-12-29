@@ -1,0 +1,69 @@
+[
+  {
+    "ingredientIds": [
+      "nebiros",
+      "belial"
+    ],
+    "resultId": "alice"
+  },
+  {
+    "ingredientIds": [
+      "shiva",
+      "parvati"
+    ],
+    "resultId": "ardha"
+  },
+  {
+    "ingredientIds": [
+      "astaroth",
+      "baal-zebul"
+    ],
+    "resultId": "beelzebub"
+  },
+  {
+    "ingredientIds": [
+      "jack-frost",
+      "pyro-jack",
+      "king-frost"
+    ],
+    "resultId": "black-frost"
+  },
+  {
+    "ingredientIds": [
+      "uriel",
+      "raphael",
+      "gabriel"
+    ],
+    "resultId": "michael"
+  },
+  {
+    "ingredientIds": [
+      "clotho",
+      "lachesis",
+      "atropos"
+    ],
+    "resultId": "norn"
+  },
+  {
+    "ingredientIds": [
+      "white-rider",
+      "black-rider",
+      "red-rider"
+    ],
+    "resultId": "pale-rider"
+  },
+  {
+    "ingredientIds": [
+      "rangda",
+      "barong"
+    ],
+    "resultId": "shiva"
+  },
+  {
+    "ingredientIds": [
+      "warrior-zeus",
+      "seth"
+    ],
+    "resultId": "zeus"
+  }
+]

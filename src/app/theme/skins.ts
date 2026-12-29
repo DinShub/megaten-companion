@@ -120,4 +120,24 @@ export const SKINS: Readonly<Record<GameSkin, SkinTokens>> = {
     },
     radius: { none: '0', xs: '2px', sm: '3px', md: '4px', lg: '6px', xl: '14px' },
   },
+  // Two flat colours on black: a neutral page so the blue and the yellow carry
+  // everything. Text (0) is pure white, muted text (300/400) a cool grey that
+  // clears AA on the 900 page, and the radii are large, for pills and big cards.
+  'two-teams': {
+    surface: {
+      0: '#ffffff',
+      50: '#f4f4f7',
+      100: '#e6e6ec',
+      200: '#d0d0d9',
+      300: '#b9b9c4',
+      400: '#a3a3b0',
+      500: '#75757f',
+      600: '#53535e',
+      700: '#3a3a44',
+      800: '#1b1b21',
+      900: '#101014',
+      950: '#08080a',
+    },
+    radius: { none: '0', xs: '4px', sm: '8px', md: '12px', lg: '18px', xl: '28px' },
+  },
 };

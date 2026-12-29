@@ -391,10 +391,10 @@ code {
   background: var(--p-text-muted-color);
 }
 .el-dot[data-el='phys'] { background: #f87171; }
-/* P3R splits physical damage three ways; three shades of the same red. */
-.el-dot[data-el='slash'] { background: #f87171; }
-.el-dot[data-el='strike'] { background: #fca5a5; }
-.el-dot[data-el='pierce'] { background: #ef4444; }
+/* P3R and PQ split physical damage three ways; three shades of the same red. */
+.el-dot[data-el='slash'], .el-dot[data-el='cut'] { background: #f87171; }
+.el-dot[data-el='strike'], .el-dot[data-el='bash'] { background: #fca5a5; }
+.el-dot[data-el='pierce'], .el-dot[data-el='stab'] { background: #ef4444; }
 .el-dot[data-el='gun'] { background: #fbbf24; }
 .el-dot[data-el='fire'] { background: #fb7185; }
 .el-dot[data-el='ice'] { background: #38bdf8; }
@@ -414,7 +414,7 @@ code {
 .el-dot[data-el='death'] { background: #a855f7; }
 .el-dot[data-el='mind'] { background: #f0abfc; }
 .el-dot[data-el='nerve'] { background: #fb923c; }
-.el-dot[data-el='special'] { background: #2dd4bf; }
+.el-dot[data-el='special'], .el-dot[data-el='navigation'] { background: #2dd4bf; }
 .el-dot[data-el='talk'] { background: #f9a8d4; }
 
 /* ---- Fill-height list page ---------------------------------------------- *

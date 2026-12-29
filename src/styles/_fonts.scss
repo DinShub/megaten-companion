@@ -17,7 +17,7 @@ $latin: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U
   }
 }
 
-/* Calling Card (P5R) */
+/* Calling Card (P5R); Dela Gothic One is also Two Teams' (PQ) display face */
 @include face('Dela Gothic One', 'dela-gothic-one-normal-400.woff2');
 @include face('Archivo', 'archivo-variable.woff2', 400 800);
 @include face('Archivo', 'archivo-italic-800.woff2', 800, italic);

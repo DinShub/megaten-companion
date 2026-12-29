@@ -1,0 +1,863 @@
+/* Two Teams skin (Persona Q): the crossover, and the side you pick. Flat blue for
+   Persona 3 and flat yellow for Persona 4 meet at a slanted black seam, and the
+   fusion result sits over it on a black card with a white rim. The team switch
+   (GameTheme.variants, `data-variant` on <html>) sets the accent and slides the
+   seam so the chosen side is the bigger one.
+
+   Every PQ page wears this skin and nothing else does, so the page rules target
+   the game's own `.pq .pq-*` vocabulary directly. They live here, not in the
+   game's style hosts, because those are capped by the 4 kB per-component budget.
+
+   Motion: the parents slide in from their own side and the card pops over the
+   seam, once per fusion; the seam slides on a team switch. Off under reduced
+   motion. */
+
+@use '../mixins' as *;
+
+/* Self-hosted, already in the repo for SMT1's skin (SIL OFL 1.1, licences in
+   public/licenses/fonts/). Declared here, in the lazy sheet. */
+@mixin tt-face($weight) {
+  @font-face {
+    font-family: 'Zen Kaku Gothic New';
+    font-style: normal;
+    font-weight: $weight;
+    font-display: swap;
+    src: url('../fonts/zen-kaku-gothic-new-#{$weight}.woff2') format('woff2');
+  }
+}
+@include tt-face(400);
+@include tt-face(500);
+@include tt-face(700);
+
+/* The one loud state: a pill in your team's colour. */
+%tt-on {
+  background: var(--tt-mine);
+  color: var(--tt-mine-ink);
+  font-weight: 700;
+}
+
+/* A rounded control with a thick quiet rim. */
+%tt-control {
+  border: 2px solid var(--tt-line);
+  border-radius: 999px;
+  background: var(--tt-raise);
+  color: var(--tt-ink);
+  font-family: var(--app-font-body);
+}
+
+@mixin tt-display($size, $leading: 1.1) {
+  font-family: var(--app-font-display);
+  font-size: $size;
+  font-weight: 400;
+  line-height: $leading;
+}
+
+/* Blue to the left of --tt-cut, yellow to the right, a black seam between, all on
+   the slant. For thin strips, where the slant is a short step. */
+@mixin tt-strip {
+  background: linear-gradient(
+    115deg,
+    var(--tt-blue) calc(var(--tt-cut) - 5px),
+    var(--tt-black) 0 calc(var(--tt-cut) + 5px),
+    var(--tt-gold) 0
+  );
+}
+
+/* Animatable, so a team switch slides the seam. */
+@property --tt-cut {
+  syntax: '<percentage>';
+  inherits: true;
+  initial-value: 58%;
+}
+
+@include skin('two-teams') {
+  /* ---- Tokens ----------------------------------------------------------- */
+  --app-font-body: 'Zen Kaku Gothic New', 'Hiragino Sans', 'Yu Gothic', system-ui, sans-serif;
+  --app-font-display: 'Dela Gothic One', system-ui, sans-serif;
+  --app-font-data: var(--app-font-body);
+
+  --tt-blue: #1f6bff;
+  --tt-gold: #ffd21f;
+  --tt-black: var(--p-surface-900);
+  --tt-raise: var(--p-surface-800);
+  --tt-line: var(--p-surface-700);
+  --tt-ink: var(--p-surface-0);
+  --tt-dim: var(--p-surface-300);
+  /* Your side. --p-primary-color is the same accent, lifted to read as text. */
+  --tt-mine: var(--tt-blue);
+  --tt-mine-ink: #fff;
+  --tt-cut: 58%;
+
+  --app-border: var(--tt-line);
+  --app-panel: var(--tt-raise);
+  --app-panel-2: color-mix(in srgb, var(--tt-ink) 9%, var(--tt-raise));
+  --app-success: #7fe3a4;
+  --app-warn: #ffc46b;
+  --app-danger: #ff8a8f;
+
+  color-scheme: dark;
+  scrollbar-color: var(--tt-line) transparent;
+
+  &[data-variant='p4'] {
+    --tt-mine: var(--tt-gold);
+    --tt-mine-ink: #101014;
+    --tt-cut: 42%;
+  }
+
+  body {
+    background: var(--tt-black);
+    color: var(--tt-ink);
+    overflow-x: clip; /* the fusion stage runs edge to edge */
+  }
+
+  ::selection {
+    @extend %tt-on;
+  }
+
+  :focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 2px;
+  }
+
+  /* ---- Shell ------------------------------------------------------------ */
+  .app-bar {
+    border-bottom: 0;
+    background: var(--tt-black);
+
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 100% 0 auto;
+      height: 6px;
+      @include tt-strip;
+    }
+  }
+
+  .app-bar__brand {
+    @include tt-display(1.15rem);
+    color: var(--tt-ink);
+
+    .pi {
+      display: none;
+    }
+  }
+
+  .app-gameswitch {
+    @extend %tt-control;
+  }
+
+  .app-iconbtn:hover {
+    background: var(--tt-raise);
+    color: var(--p-primary-color);
+  }
+
+  .app-nav__link {
+    padding: 0.45rem 0.8rem;
+    border-radius: 999px;
+    color: var(--tt-dim);
+    font-weight: 700;
+
+    .pi {
+      display: none;
+    }
+    &:hover {
+      background: var(--tt-raise);
+      color: var(--tt-ink);
+    }
+    &.is-active {
+      @extend %tt-on;
+    }
+  }
+
+  .app-tabbar {
+    border-top: 0;
+    background: var(--tt-black);
+
+    &::before {
+      content: '';
+      position: absolute;
+      inset: auto 0 100%;
+      height: 5px;
+      @include tt-strip;
+    }
+  }
+
+  .app-tabbar__item.is-active {
+    color: var(--p-primary-color);
+    font-weight: 700;
+  }
+
+  .app-drawer {
+    border-left: 0;
+    background: var(--tt-black);
+
+    .variant-switch {
+      align-self: flex-start;
+      margin: 0.25rem 0 0.75rem;
+    }
+  }
+
+  .app-drawer__title,
+  .modal__title {
+    @include tt-display(1.15rem);
+  }
+
+  .app-drawer__section {
+    text-transform: none;
+    letter-spacing: 0;
+    font-size: 0.85rem;
+  }
+
+  .app-drawer__link {
+    padding-inline: 0.9rem;
+    border-radius: 999px;
+
+    &.is-active {
+      @extend %tt-on;
+    }
+  }
+
+  .modal__panel {
+    border: 3px solid #fff;
+    border-radius: 24px;
+    background: var(--tt-black);
+  }
+
+  /* The switch: both sides always show their own colour when picked. */
+  .variant-switch {
+    display: inline-flex;
+    overflow: hidden;
+    border: 2px solid #fff;
+    border-radius: 999px;
+
+    button {
+      min-height: 2.2rem;
+      padding: 0 0.95rem;
+      border: 0;
+      background: var(--tt-black);
+      color: var(--tt-ink);
+      font: 700 0.9rem/1 var(--app-font-body);
+      white-space: nowrap;
+      cursor: pointer;
+
+      &:hover {
+        background: var(--tt-raise);
+      }
+      &:focus-visible {
+        outline-offset: -5px;
+      }
+      &[aria-pressed='true'] {
+        background: var(--tt-blue);
+        color: #fff;
+      }
+      &[data-variant-option='p4'][aria-pressed='true'] {
+        background: var(--tt-gold);
+        color: #101014;
+      }
+    }
+  }
+
+  /* ---- Shared components ------------------------------------------------ */
+  .section-tabs {
+    gap: 0.25rem;
+    border-bottom: 0;
+    scrollbar-width: none;
+  }
+
+  .section-tabs .section-tabs__tab {
+    margin-bottom: 0;
+    padding: 0.45rem 0.95rem;
+    border: 0;
+    border-radius: 999px;
+    color: var(--tt-dim);
+    font-weight: 700;
+
+    &:hover {
+      background: var(--tt-raise);
+      color: var(--tt-ink);
+    }
+    &.is-active {
+      background: #fff;
+      color: #101014;
+    }
+  }
+
+  /* Damage: weakness is the signal, a block in your colour plus its code, never
+     colour alone. Null and drain are ringed. */
+  .grid .cell {
+    border-radius: 6px;
+    background: color-mix(in srgb, var(--tt-ink) 7%, transparent);
+
+    .cell__el {
+      color: var(--tt-dim);
+      text-transform: none;
+      letter-spacing: 0;
+    }
+    .cell__aff {
+      color: var(--tt-ink);
+    }
+    &.aff-neutral .cell__aff {
+      color: var(--tt-dim);
+      font-weight: 400;
+    }
+    &.aff-weak {
+      @extend %tt-on;
+
+      .cell__el,
+      .cell__aff {
+        color: var(--tt-mine-ink);
+      }
+    }
+    &:is(.aff-null, .aff-repel, .aff-drain) {
+      box-shadow: inset 0 0 0 2px var(--tt-ink);
+    }
+  }
+
+  .mask .mask__cell {
+    border-radius: 6px;
+    background: transparent;
+    opacity: 1;
+
+    .mask__el {
+      color: var(--tt-dim);
+      text-transform: none;
+      font-size: 0.62rem;
+    }
+    &.is-allowed {
+      background: color-mix(in srgb, var(--tt-ink) 10%, transparent);
+
+      .mask__el {
+        color: var(--tt-ink);
+      }
+      .mask__mark {
+        color: var(--p-primary-color);
+      }
+    }
+  }
+
+  .chip,
+  .badge,
+  .chips__chip,
+  .picker__toggle {
+    border: 2px solid var(--tt-line);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--tt-ink);
+  }
+
+  .badge--owned {
+    border-color: color-mix(in srgb, var(--app-success) 50%, transparent);
+    color: var(--app-success);
+  }
+
+  .chips .chips__chip {
+    &:hover {
+      border-color: var(--tt-dim);
+    }
+    &.is-on {
+      @extend %tt-on;
+      border-color: var(--tt-mine);
+    }
+  }
+
+  .picker .picker__field,
+  .range .range__input {
+    @extend %tt-control;
+  }
+
+  .picker {
+    .picker__field:focus-within {
+      border-color: #fff;
+    }
+    .picker__input:focus-visible {
+      outline: none;
+    }
+    .picker__list {
+      border: 2px solid #fff;
+      border-radius: 18px;
+      background: var(--tt-black);
+      color: var(--tt-ink);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+    }
+    .picker__opt {
+      border-radius: 10px;
+
+      &:hover,
+      &.is-active {
+        background: var(--app-panel-2);
+      }
+    }
+  }
+
+  .load .load__retry {
+    @extend %tt-control;
+  }
+
+  .not-found .not-found__code {
+    @include tt-display(6rem, 1);
+    color: var(--p-primary-color);
+  }
+
+  .p-button {
+    border-radius: 999px;
+    font-family: var(--app-font-body);
+    font-weight: 700;
+  }
+
+  /* ---- PQ pages ----------------------------------------------------------- */
+  .pq {
+    a {
+      text-underline-offset: 3px;
+    }
+
+    h1 {
+      @include tt-display(clamp(1.5rem, 3vw, 2.2rem));
+      text-wrap: balance;
+    }
+
+    .pq-count,
+    .pq-muted,
+    .pq-note,
+    .pq-eyebrow,
+    .pq-plus,
+    .pq-back {
+      color: var(--tt-dim);
+    }
+
+    .pq-panel,
+    .pq-filters {
+      border: 0;
+      border-radius: 24px;
+      background: var(--tt-raise);
+    }
+
+    .pq-panel {
+      padding: 1.2rem 1.4rem;
+
+      > h2 {
+        @include tt-display(1.1rem);
+        margin: 0 0 0.8rem;
+        color: var(--tt-ink);
+        text-transform: none;
+        letter-spacing: 0;
+      }
+      > h2:not(:first-child) {
+        margin-top: 1.6rem;
+      }
+      /* Controls sit on a raised panel, so they step back down to the page. */
+      .pq-search,
+      .pq-select,
+      .pq-input,
+      .pq-btn:not(.is-on, .pq-btn--primary),
+      .pq-seg {
+        background: var(--tt-black);
+      }
+    }
+
+    .pq-filters__label {
+      color: var(--tt-dim);
+      font-size: 0.9rem;
+    }
+
+    .pq-search,
+    .pq-select,
+    .pq-input,
+    .pq-btn {
+      @extend %tt-control;
+    }
+
+    .pq-search {
+      padding: 0.45rem 0.95rem;
+
+      &:focus-within {
+        border-color: #fff;
+      }
+      input:focus-visible {
+        outline: none;
+      }
+    }
+
+    .pq-select {
+      padding: 0.45rem 0.8rem;
+    }
+
+    .pq-btn {
+      font-weight: 700;
+
+      &:hover:not(:disabled, .pq-btn--owned, .pq-btn--primary, .is-on) {
+        border-color: #fff;
+      }
+      &.is-on,
+      &--primary {
+        @extend %tt-on;
+        border-color: var(--tt-mine);
+      }
+      &--owned {
+        border-color: color-mix(in srgb, var(--app-success) 50%, transparent);
+        color: var(--app-success);
+      }
+    }
+
+    .pq-seg {
+      gap: 0.2rem;
+      padding: 0.2rem;
+      border: 2px solid var(--tt-line);
+      border-radius: 999px;
+      background: var(--tt-raise);
+
+      button {
+        color: var(--tt-dim);
+        font-weight: 700;
+
+        &:hover {
+          color: var(--tt-ink);
+        }
+        &.is-on {
+          background: #fff;
+          color: #101014;
+        }
+      }
+    }
+
+    .pq-row--head {
+      border-bottom: 2px solid var(--tt-line);
+      background: var(--tt-black);
+      color: var(--tt-dim);
+      font-size: 0.85rem;
+      text-transform: none;
+      letter-spacing: 0;
+
+      button.is-sort {
+        color: var(--p-primary-color);
+        font-weight: 700;
+      }
+      button.pq-num {
+        text-align: right;
+      }
+    }
+
+    .pq-row--body {
+      border-bottom-color: var(--tt-line);
+
+      &:hover {
+        background: var(--tt-raise);
+        box-shadow: inset 5px 0 0 var(--tt-mine);
+      }
+      &:focus-visible {
+        outline-offset: -3px;
+      }
+    }
+
+    .pq-row .pq-strong {
+      font-weight: 700;
+    }
+
+    .pq-tag,
+    .pq-pill {
+      border: 2px solid var(--tt-line);
+      border-radius: 999px;
+      background: transparent;
+      color: var(--tt-ink);
+
+      &--accent {
+        @extend %tt-on;
+        border-color: var(--tt-mine);
+      }
+    }
+
+    a.pq-pill:hover {
+      border-color: #fff;
+      color: var(--tt-ink);
+    }
+
+    .pq-statcells > div {
+      align-items: flex-start;
+      padding: 0 1.2rem 0 0;
+      border-radius: 0;
+      background: transparent;
+
+      strong {
+        @include tt-display(1.5rem, 1.2);
+        color: var(--p-primary-color);
+      }
+      small {
+        color: var(--tt-dim);
+        font-size: 0.85rem;
+      }
+    }
+
+    .pq-list > li {
+      border-top: 2px solid var(--tt-line);
+    }
+
+    .pq-list .pq-side.is-accent {
+      font-weight: 700;
+    }
+
+    .pq-warn,
+    .pq-invalid,
+    .pq-info {
+      padding: 0.7rem 1.1rem;
+      border-radius: 18px;
+    }
+
+    .pq-empty,
+    .pq-missing {
+      padding: 1.6rem 1rem;
+      border: 2px dashed var(--tt-line);
+      border-radius: 24px;
+      text-align: center;
+    }
+
+    /* A page about one thing opens on the result card's black and white rim. */
+    .pq-detail-head {
+      padding: 1.4rem 1.6rem;
+      border: 5px solid #fff;
+      border-radius: 28px;
+
+      h1 {
+        font-size: clamp(1.9rem, 5vw, 3.2rem);
+        overflow-wrap: anywhere;
+      }
+    }
+
+    .pq-gs__panel {
+      border: 3px solid #fff;
+      border-radius: 24px;
+      background: var(--tt-black);
+    }
+
+    .pq-gs__item:is(:hover, :focus-visible) {
+      background: var(--tt-raise);
+    }
+
+    /* ---- The stage ---------------------------------------------------------- */
+    .calc__stage {
+      isolation: isolate;
+      min-height: 27rem;
+      overflow-x: clip; /* the parents slide in from outside; a picker list may still hang below */
+      margin-inline: calc(50% - 50vw);
+      padding: 2rem max(1.25rem, calc(50vw - 34.75rem));
+
+      &.is-reverse {
+        min-height: 19rem;
+      }
+    }
+
+    /* Moon on the blue side; the slanted seam; halftone and a TV on the yellow. */
+    .calc__art {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 176px 60px, #1a5de6 0 26px, transparent 27px),
+        radial-gradient(circle at 62px 172px, #1a5de6 0 46px, transparent 47px),
+        radial-gradient(circle at 100px 100px, #3d7dfa 0 215px, transparent 216px),
+        var(--tt-blue);
+
+      &::before,
+      &::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+      }
+      &::before {
+        background: #101014;
+        clip-path: polygon(calc(var(--tt-cut) + 5%) 0, 100% 0, 100% 100%, calc(var(--tt-cut) - 9%) 100%);
+      }
+      &::after {
+        background:
+          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 430 300'%3E%3Cpath d='M150 60L96 4M210 60L282 0' stroke='%23d99f00' stroke-width='10' stroke-linecap='round'/%3E%3Crect x='20' y='56' width='380' height='260' rx='34' fill='%23e8ae00'/%3E%3Crect x='48' y='84' width='256' height='216' rx='44' fill='%23ffe680'/%3E%3Cpath d='M48 128Q48 84 92 84H190L74 292Q48 280 48 256Z' fill='%23fff0ad'/%3E%3Ccircle cx='352' cy='124' r='20' fill='%23ffd21f'/%3E%3Ccircle cx='352' cy='180' r='20' fill='%23ffd21f'/%3E%3C/svg%3E")
+            right -40px bottom -70px / 240px auto no-repeat,
+          radial-gradient(#f2bd00 22%, transparent 23%) 0 0 / 26px 26px,
+          var(--tt-gold);
+        clip-path: polygon(calc(var(--tt-cut) + 6.4%) 0, 100% 0, 100% 100%, calc(var(--tt-cut) - 7.6%) 100%);
+      }
+    }
+
+    .calc__label,
+    .calc__meta {
+      font-weight: 700;
+    }
+
+    .calc__pick {
+      @include tt-display(clamp(1.35rem, 2.6vw, 2.1rem), 1.15);
+      color: inherit;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+
+      &:hover {
+        text-decoration: underline;
+        text-decoration-thickness: 3px;
+      }
+    }
+
+    .calc__par {
+      position: relative;
+      z-index: 1; /* an open picker list hangs over the card */
+      color: #fff;
+
+      &:focus-within {
+        z-index: 2;
+      }
+
+      .badge {
+        border-color: currentColor;
+        color: inherit;
+      }
+      .pq-btn {
+        border-color: #101014;
+        background: #fff;
+        color: #101014;
+
+        &:hover {
+          background: #dbe8ff;
+        }
+      }
+    }
+
+    .calc__par--b {
+      align-items: flex-end;
+      color: #101014;
+      text-align: right;
+
+      .calc__tools {
+        justify-content: flex-end;
+      }
+
+      app-persona-picker {
+        text-align: left;
+      }
+      .pq-btn:hover {
+        background: #fff3b8;
+      }
+      :focus-visible {
+        outline-color: #101014;
+      }
+      .picker :focus-visible {
+        outline-color: #fff;
+      }
+    }
+
+    /* The third persona belongs to neither side, so it brings its own black. */
+    .calc__par--c {
+      padding: 0.9rem 1.2rem;
+      border-radius: 24px;
+      background: #101014;
+      text-align: center;
+
+      app-persona-picker {
+        text-align: left;
+      }
+    }
+
+    .calc__card {
+      padding: 1.6rem 1.4rem 1.4rem;
+      border: 5px solid #fff;
+      border-radius: 28px;
+      background: #101014;
+    }
+
+    .calc__arcana {
+      @extend %tt-on;
+      padding: 0.15rem 1rem;
+      border-radius: 999px;
+    }
+
+    .calc__name {
+      @include tt-display(clamp(2.3rem, 5vw, 4.1rem), 1);
+
+      &.is-long {
+        font-size: clamp(1.7rem, 3.4vw, 2.7rem);
+      }
+      a {
+        color: #fff;
+        text-decoration: none;
+
+        &:hover {
+          text-decoration: underline;
+          text-decoration-thickness: 4px;
+        }
+      }
+    }
+
+    .calc__nums {
+      dt {
+        color: var(--tt-dim);
+      }
+      dd {
+        @include tt-display(1.9rem, 1.1);
+        color: var(--p-primary-color);
+      }
+    }
+
+    @media (max-width: 767.98px) {
+      .calc__stage {
+        gap: 1.25rem 2.5rem;
+        padding-block: 1.25rem;
+      }
+      .calc__par {
+        align-self: start;
+      }
+      /* Two narrow halves: the picker's own padding is what gives. */
+      .calc__par .picker__toggle {
+        padding-inline: 0.4rem;
+      }
+      .calc__art::after {
+        background-size:
+          0 0,
+          26px 26px,
+          auto;
+      }
+      .pq-detail-head {
+        padding: 1.1rem 1.1rem;
+      }
+    }
+  }
+
+  /* On a phone the parents share the width, so the seam stays near the middle. */
+  @media (max-width: 767.98px) {
+    --tt-cut: 52%;
+
+    &[data-variant='p4'] {
+      --tt-cut: 48%;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    & {
+      transition: --tt-cut 0.55s cubic-bezier(0.2, 1.2, 0.4, 1);
+    }
+    .calc__par--a {
+      animation: tt-from-left 0.5s cubic-bezier(0.2, 1.3, 0.4, 1) both;
+    }
+    .calc__par--b {
+      animation: tt-from-right 0.5s cubic-bezier(0.2, 1.3, 0.4, 1) both;
+    }
+    .calc__card {
+      animation: tt-pop 0.45s cubic-bezier(0.2, 1.7, 0.4, 1) 0.15s backwards;
+    }
+  }
+}
+
+@keyframes tt-from-left {
+  from {
+    transform: translateX(-60%);
+    opacity: 0;
+  }
+}
+
+@keyframes tt-from-right {
+  from {
+    transform: translateX(60%);
+    opacity: 0;
+  }
+}
+
+@keyframes tt-pop {
+  from {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+}

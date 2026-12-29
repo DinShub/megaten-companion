@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Validates the committed P5R, P4G, P3R and SMT III datasets against the §8.4 invariants, independent
+// Validates the committed P5R, P4G, P3R, PQ and SMT III datasets against the §8.4 invariants, independent
 // of the (gitignored) importer, so CI catches data rot in `public/data/p5r/`
 // without re-running the import. Exits non-zero on any failure.
 //
@@ -309,6 +309,57 @@ const smt1 = {
   }
 }
 
+// ---- Persona Q (public/data/pq/) ---------------------------------------------
+const PQ_DIR = new URL('../public/data/pq/', import.meta.url);
+const loadPq = (name) => JSON.parse(readFileSync(new URL(`${name}.json`, PQ_DIR), 'utf8'));
+const pq = {
+  personas: loadPq('personas'),
+  skills: loadPq('skills'),
+  shadows: loadPq('shadows'),
+  fusion: loadPq('fusion-chart'),
+  special: loadPq('special-recipes'),
+};
+{
+  const personaById = new Map(pq.personas.map((p) => [p.id, p]));
+  const pqSkillIds = idSet(pq.skills);
+  const elements = new Set(pq.skills.map((s) => s.element));
+  for (const [list, label] of [[pq.personas, 'pq persona'], [pq.skills, 'pq skill'], [pq.shadows, 'pq shadow']]) {
+    const seen = new Set();
+    for (const x of list) {
+      if (seen.has(x.id)) fail(`duplicate ${label} id "${x.id}"`);
+      seen.add(x.id);
+    }
+  }
+  const personaRef = (id, where) => {
+    if (!personaById.has(id)) fail(`${where}: unresolved pq persona "${id}"`);
+  };
+  for (const p of pq.personas) {
+    for (const ls of p.learnedSkills) ref(pqSkillIds, ls.skillId, `pq persona ${p.id} learnedSkills`);
+    if (!(p.hp > 0 && p.sp > 0)) fail(`pq persona ${p.id}: HP ${p.hp}, SP ${p.sp}`);
+    if (!p.inherits.length) fail(`pq persona ${p.id}: can inherit nothing`);
+    for (const e of p.inherits) if (!elements.has(e)) fail(`pq persona ${p.id}: inherits unknown element ${e}`);
+    if (!pq.fusion.arcana.includes(p.arcana)) fail(`pq persona ${p.id}: arcana ${p.arcana} not on the chart`);
+    if (p.kind === 'special' && !pq.special.some((r) => r.resultId === p.id)) fail(`pq special persona ${p.id} has no recipe`);
+  }
+  for (const s of pq.skills) for (const id of s.cardPersonaIds) personaRef(id, `pq skill ${s.id} card`);
+  for (const s of pq.shadows) {
+    for (const id of s.skillIds) ref(pqSkillIds, id, `pq shadow ${s.id} skillIds`);
+    if (Object.keys(s.damage).length !== 9) fail(`pq shadow ${s.id}: ${Object.keys(s.damage).length} damage axes`);
+    if (Object.keys(s.ailments).length !== 10) fail(`pq shadow ${s.id}: ${Object.keys(s.ailments).length} ailment axes`);
+  }
+  for (const [name, chart] of [['pair', pq.fusion.normal], ['triple', pq.fusion.triple]]) {
+    for (const [a, row] of Object.entries(chart)) {
+      for (const [b, r] of Object.entries(row)) {
+        if (chart[b]?.[a] !== r) fail(`pq ${name} chart asymmetric at ${a} × ${b}`);
+      }
+    }
+  }
+  for (const r of pq.special) {
+    if (personaById.get(r.resultId)?.kind !== 'special') fail(`pq special recipe → ${r.resultId}: not a special persona`);
+    for (const id of r.ingredientIds) personaRef(id, `pq special recipe → ${r.resultId}`);
+  }
+}
+
 // ---- Report -----------------------------------------------------------------
 if (errors.length) {
   console.error(`✗ data validation FAILED — ${errors.length} error(s):`);
@@ -324,5 +375,6 @@ console.log(
     `SMT III: ${smt3.demons.length} demons, ${smt3.skills.length} skills, ${smt3.magatama.length} magatama; charts symmetric, recipes resolve. ` +
     `P4G: ${p4g.personas.length} personas, ${p4g.skills.length} skills, ${p4g.shadows.length} shadows; charts symmetric, recipes resolve. ` +
     `P3R: ${p3r.personas.length} personas, ${p3r.skills.length} skills, ${p3r.shadows.length} shadows; chart symmetric, recipes resolve. ` +
+    `PQ: ${pq.personas.length} personas, ${pq.skills.length} skills, ${pq.shadows.length} shadows; charts symmetric, recipes resolve. ` +
     `SMT1: ${smt1.demons.length} demons, ${smt1.skills.length} skills; charts resolve, recipes resolve.`,
 );
