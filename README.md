@@ -152,7 +152,7 @@ node --test scripts/import/smt3/test/smt3.test.mjs
 node scripts/import/p4g/import.mjs         # Persona 4 Golden: same upstream, same pinned commit
 node --test scripts/import/p4g/test/p4g.test.mjs
 
-node scripts/import/pq/import.mjs --from <folder of upstream pq files>   # Persona Q: same pinned commit
+node scripts/import/pq/import.mjs          # Persona Q: same upstream, same pinned commit
 node scripts/import/p3r/import.mjs         # Persona 3 Reload: same upstream, same pinned commit
 node --test scripts/import/p3r/test/p3r.test.mjs
 ```
