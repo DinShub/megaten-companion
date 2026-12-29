@@ -28,8 +28,10 @@ jobs:
       - name: Validate committed datasets (§8.4)
         run: node scripts/validate-data.mjs
 
+      # Isolated: by default spec files share one document per worker, so a file
+      # that leaves something behind can fail another, depending on the order.
       - name: Unit tests
-        run: npx ng test --no-watch
+        run: npx ng test --no-watch --isolate
 
       - name: Production build
         run: npm run build
